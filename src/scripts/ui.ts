@@ -1,3 +1,5 @@
+import type { Station } from './house';
+
 const $ = <T extends Element>(s: string, r: ParentNode = document) => r.querySelector<T>(s);
 const $$ = <T extends Element>(s: string, r: ParentNode = document) => [...r.querySelectorAll<T>(s)];
 
@@ -37,25 +39,38 @@ if (scene) {
   const start = async () => {
     try {
       const { createHouse } = await import('./house');
-      const phone = matchMedia('(max-width: 899px)');
       const house = createHouse(scene, () => scene.classList.add('live'));
+      // Même condition que dans global.css : texte à côté de la maison, ou au-dessus.
+      const side = matchMedia('(min-width: 900px), (min-width: 640px) and (orientation: landscape)');
       const steps = $$<HTMLElement>('[data-station]');
       const journey = $<HTMLElement>('.journey');
-      const place = (step?: HTMLElement) => {
+      const slot = $<HTMLElement>('.slot');
+      let current: HTMLElement | undefined;
+      const follow = () => house.setScroll(!side.matches && current?.contains(slot) ? -scrollY : 0);
+      const place = (step = current) => {
+        current = step;
+        const w = scene.clientWidth, h = scene.clientHeight;
         const night = (step?.dataset.night ?? scene.dataset.night) === '1';
-        house.go((step?.dataset.station ?? scene.dataset.scene) as Parameters<typeof house.go>[0]);
+        house.go((step?.dataset.station ?? scene.dataset.scene) as Station);
         house.setNight(night ? 1 : 0);
-        house.setShift(phone.matches ? 0 : 0.23, !phone.matches ? 0.02 : !journey ? 0 : step?.dataset.night === '1' ? -0.2 : 0.3);
         journey?.classList.toggle('night', night);
+        const text = step && $<HTMLElement>('.step-text, h2', step);
+        if (side.matches) house.setRegion(w * 0.45, h * 0.05, w * 0.53, h * 0.88);
+        else if (slot && step?.contains(slot)) {
+          const top = slot.getBoundingClientRect().top + scrollY - journey!.offsetTop;
+          house.setRegion(slot.offsetLeft, top, slot.offsetWidth, slot.offsetHeight);
+        } else if (text) house.setRegion(0, 12, w, step.clientHeight - text.offsetHeight - 24);
+        else house.setRegion(w * 0.03, h * 0.08, w * 0.94, h * 0.84);
+        follow();
       };
-      place();
+      place(steps[0]);
       house.jump();
-      phone.addEventListener('change', () => place(steps.find((s) => s.classList.contains('on'))));
+      addEventListener('scroll', follow, { passive: true });
+      new ResizeObserver(() => place()).observe(scene);
+      side.addEventListener('change', () => place());
+      void document.fonts?.ready.then(() => place());
       const seen = new IntersectionObserver((entries) => {
-        for (const e of entries) {
-          e.target.classList.toggle('on', e.isIntersecting);
-          if (e.isIntersecting) place(e.target as HTMLElement);
-        }
+        for (const e of entries) if (e.isIntersecting) place(e.target as HTMLElement);
       }, { rootMargin: '-50% 0px -50% 0px' });
       steps.forEach((s) => seen.observe(s));
     } catch (error) {
@@ -69,7 +84,7 @@ if (scene) {
 // Apparition des blocs et ligne de courant des étapes.
 const reveal = new IntersectionObserver((entries) => {
   for (const e of entries) if (e.isIntersecting) { e.target.classList.add('in'); reveal.unobserve(e.target); }
-}, { rootMargin: '0px 0px -12% 0px' });
+}, { rootMargin: innerWidth < 900 ? '0px 0px 8% 0px' : '0px 0px -12% 0px' });
 $$('[data-reveal], .steps').forEach((el) => reveal.observe(el));
 
 // Avis Google : le widget du site actuel, chargé seulement à l'approche de la section.
