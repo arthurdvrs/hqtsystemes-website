@@ -1,0 +1,679 @@
+{
+ "slug": "borne-de-recharge-voisins-le-bretonneux",
+ "title": "Borne de recharge Voisins-le-Bretonneux | HQT Systèmes",
+ "description": "Installation de borne de recharge à Voisins-le-Bretonneux et Saint-Quentin-en-Yvelines par un électricien certifié IRVE. TVA 5,5 %, prime Advenir.",
+ "ld": [
+  {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "Organization",
+     "@id": "https://www.hqtsystemes.fr/#organization",
+     "name": "HQT Systèmes",
+     "url": "https://www.hqtsystemes.fr/",
+     "logo": "https://images.squarespace-cdn.com/content/v1/6a31ade540a720118634aa19/1781640684497-MVIWLAFLVYULC2DJ2071/LogoHQTSyst%C3%A8mes_v0.png",
+     "image": "https://images.squarespace-cdn.com/content/v1/6a31ade540a720118634aa19/1781640684497-MVIWLAFLVYULC2DJ2071/LogoHQTSyst%C3%A8mes_v0.png",
+     "email": "hqt@hqtsystemes.com",
+     "telephone": "+33743538448",
+     "foundingDate": "2026",
+     "founder": {
+      "@id": "https://www.hqtsystemes.fr/#founder"
+     },
+     "description": "Électricien certifié Legrand et installateur Tesla, spécialisé en installation de bornes de recharge IRVE, climatisation réversible (PAC air-air), domotique, gestion technique du bâtiment (GTB) et infrastructures réseaux. Intervention dans les Yvelines (45 min autour de Voisins-le-Bretonneux) et en Seine-Maritime (45 min autour du Havre)",
+     "sameAs": [
+      "https://www.pagesjaunes.fr/pros/65281142",
+      "https://ringtwice.fr/fr/listworkers/535938-jeremie-h",
+      "https://fr.trustpilot.com/review/hqtsystemes.fr",
+      "https://www.linkedin.com/company/hqt-systemes/",
+      "https://www.societe.com/societe/hqt-systemes-103867735.html",
+      "https://www.google.com/maps?cid=14452813097013271619",
+      "https://www.bing.com/maps?ss=ypid.YN71C2DE08350F7DF3"
+     ],
+     "subOrganization": [
+      {
+       "@id": "https://www.hqtsystemes.fr/#agence-yvelines"
+      },
+      {
+       "@id": "https://www.hqtsystemes.fr/#agence-havre"
+      }
+     ]
+    },
+    {
+     "@type": "Person",
+     "@id": "https://www.hqtsystemes.fr/#founder",
+     "name": "Jérémie Haquet",
+     "jobTitle": "Fondateur et dirigeant",
+     "worksFor": {
+      "@id": "https://www.hqtsystemes.fr/#organization"
+     },
+     "description": "Jérémie Haquet a passé 25 ans en ingénierie automobile — logiciels de contrôle moteur, développement de véhicules électriques — avant de se former comme électricien du bâtiment et de fonder HQT Systèmes en 2026. Propriétaire d'un véhicule électrique, il est sociétaire de la coopérative climat Team for the Planet et actionnaire du fabricant de véhicules utilitaires électriques Midipile.",
+     "memberOf": {
+      "@type": "Organization",
+      "name": "Team for the Planet"
+     },
+     "hasCredential": [
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "diplôme",
+       "name": "Titre professionnel Électricien d'équipement du bâtiment",
+       "recognizedBy": {
+        "@type": "GovernmentOrganization",
+        "name": "Ministère du Travail et des Solidarités"
+       },
+       "dateCreated": "2026-03-06",
+       "educationalLevel": "Niveau 3 du cadre national des certifications professionnelles"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "formation",
+       "name": "Formation IRVE niveau 1 (P1) : bornes de recharge non communicantes, référentiel EV Ready 1.4",
+       "recognizedBy": {
+        "@type": "Organization",
+        "name": "Legrand (formation clients)",
+        "url": "https://www.legrand.fr/"
+       },
+       "dateCreated": "2025-10-21"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "formation",
+       "name": "Formation IRVE niveau 2 (P2) : bornes communicantes, habitat collectif et tertiaire, pilotage de puissance",
+       "recognizedBy": {
+        "@type": "Organization",
+        "name": "Legrand (formation clients)",
+        "url": "https://www.legrand.fr/"
+       },
+       "dateCreated": "2025-10-23"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "formation",
+       "name": "Formation maintenance des infrastructures de recharge jusqu'à 22 kW (MA1, NF X 60-000)",
+       "recognizedBy": {
+        "@type": "Organization",
+        "name": "Legrand (formation clients)",
+        "url": "https://www.legrand.fr/"
+       },
+       "dateCreated": "2025-12-12"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "formation",
+       "name": "Formation Dimensionner et sélectionner une pompe à chaleur air/air réversible (CLM1-01)",
+       "recognizedBy": {
+        "@type": "Organization",
+        "name": "Groupe Atlantic (CESC, centre de formation de Maxéville)",
+        "url": "https://www.atlantic.fr/"
+       },
+       "dateCreated": "2026-10-19"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "formation",
+       "name": "Formation Installer et préparer la mise en service d'une pompe à chaleur air/air réversible (CLM1-13)",
+       "recognizedBy": {
+        "@type": "Organization",
+        "name": "Groupe Atlantic (CESC, centre de formation de Maxéville)",
+        "url": "https://www.atlantic.fr/"
+       },
+       "dateCreated": "2026-11-05"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "habilitation",
+       "name": "Formation à l'habilitation électrique B2V / B2 basse tension (NF C 18-510)",
+       "recognizedBy": {
+        "@type": "Organization",
+        "name": "Certalis"
+       },
+       "dateCreated": "2026-03-24"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "habilitation",
+       "name": "Formation à l'habilitation électrique BR photovoltaïque (NF C 18-510)",
+       "dateCreated": "2026-03-02"
+      }
+     ]
+    },
+    {
+     "@type": "OfferCatalog",
+     "@id": "https://www.hqtsystemes.fr/#services",
+     "name": "Domaines d'expertise HQT Systèmes",
+     "itemListElement": [
+      {
+       "@type": "Offer",
+       "itemOffered": {
+        "@type": "Service",
+        "name": "Électricité & Rénovation",
+        "url": "https://www.hqtsystemes.fr/renovationsmiseauxnormes"
+       }
+      },
+      {
+       "@type": "Offer",
+       "itemOffered": {
+        "@type": "Service",
+        "name": "Infrastructures IRVE (bornes de recharge)",
+        "url": "https://www.hqtsystemes.fr/borne-de-recharge"
+       }
+      },
+      {
+       "@type": "Offer",
+       "itemOffered": {
+        "@type": "Service",
+        "name": "Domotique & Connecté",
+        "url": "https://www.hqtsystemes.fr/domoconnect"
+       }
+      },
+      {
+       "@type": "Offer",
+       "itemOffered": {
+        "@type": "Service",
+        "name": "Autoconsommation & Énergie",
+        "url": "https://www.hqtsystemes.fr/optimisation-energetique"
+       }
+      },
+      {
+       "@type": "Offer",
+       "itemOffered": {
+        "@type": "Service",
+        "name": "Infrastructures Réseaux",
+        "url": "https://www.hqtsystemes.fr/reseau"
+       }
+      },
+      {
+       "@type": "Offer",
+       "itemOffered": {
+        "@type": "Service",
+        "name": "Gestion Technique du Bâtiment (GTB)",
+        "url": "https://www.hqtsystemes.fr/gtb"
+       }
+      },
+      {
+       "@type": "Offer",
+       "itemOffered": {
+        "@type": "Service",
+        "name": "Installation de cuisines",
+        "url": "https://www.hqtsystemes.fr/autres-chantiers"
+       }
+      },
+      {
+       "@type": "Offer",
+       "itemOffered": {
+        "@type": "Service",
+        "name": "Climatisation réversible",
+        "url": "https://www.hqtsystemes.fr/climatisation-reversible-atlantic"
+       }
+      }
+     ]
+    },
+    {
+     "@type": "Electrician",
+     "@id": "https://www.hqtsystemes.fr/#agence-yvelines",
+     "name": "HQT Systèmes — Agence Yvelines",
+     "url": "https://www.hqtsystemes.fr/",
+     "parentOrganization": {
+      "@id": "https://www.hqtsystemes.fr/#organization"
+     },
+     "image": "https://images.squarespace-cdn.com/content/v1/6a31ade540a720118634aa19/1781640684497-MVIWLAFLVYULC2DJ2071/LogoHQTSyst%C3%A8mes_v0.png",
+     "description": "Électricien certifié Legrand et installateur Tesla, spécialisé en installation de bornes de recharge IRVE, climatisation réversible (PAC air-air), domotique, gestion technique du bâtiment (GTB) et infrastructures réseaux. Intervention dans les Yvelines (45 min autour de Voisins-le-Bretonneux) et en Seine-Maritime (45 min autour du Havre)",
+     "email": "hqt@hqtsystemes.com",
+     "telephone": "+33743538448",
+     "priceRange": "$$",
+     "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "2 Rue Rachel Carson",
+      "postalCode": "78960",
+      "addressLocality": "Voisins-le-Bretonneux",
+      "addressRegion": "Île-de-France",
+      "addressCountry": "FR"
+     },
+     "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 48.7630455,
+      "longitude": 2.0416964
+     },
+     "areaServed": [
+      {
+       "@type": "AdministrativeArea",
+       "name": "Yvelines"
+      },
+      {
+       "@type": "AdministrativeArea",
+       "name": "Essonne"
+      },
+      {
+       "@type": "AdministrativeArea",
+       "name": "Hauts-de-Seine"
+      }
+     ],
+     "openingHoursSpecification": {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday",
+       "Saturday"
+      ],
+      "opens": "08:00",
+      "closes": "19:00"
+     },
+     "hasCredential": [
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "certification",
+       "name": "Qualification Qualifelec IRVE indices 1, 2 et maintenance 1 (probatoire), certificat n° 167489 valable jusqu'au 06/07/2027",
+       "recognizedBy": {
+        "@type": "Organization",
+        "name": "Qualifelec",
+        "url": "https://www.qualifelec.fr/"
+       },
+       "url": "https://www.qualifelec.fr/certifmoteur/62928/1046447.pdf"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "référencement",
+       "name": "Installateur référencé Advenir (bornes de recharge)",
+       "recognizedBy": {
+        "@type": "Organization",
+        "name": "Programme Advenir (Avere-France)",
+        "url": "https://advenir.mobi/"
+       },
+       "url": "https://advenir.mobi/trouver-un-installateur/?data=HQT&postcode=78"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "certification",
+       "name": "Électricien certifié Legrand"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "certification",
+       "name": "Installateur certifié Tesla"
+      }
+     ],
+     "sameAs": [
+      "https://maps.app.goo.gl/VVk9mPWPA2rG8Exr9",
+      "https://share.google/sjsGGPWWroimJM58m",
+      "https://www.google.com/maps?cid=14452813097013271619"
+     ],
+     "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": 5,
+      "bestRating": 5,
+      "reviewCount": 26
+     },
+     "hasOfferCatalog": {
+      "@id": "https://www.hqtsystemes.fr/#services"
+     }
+    },
+    {
+     "@type": "Electrician",
+     "@id": "https://www.hqtsystemes.fr/#agence-havre",
+     "name": "HQT Systèmes — Agence Le Havre",
+     "url": "https://www.hqtsystemes.fr/",
+     "parentOrganization": {
+      "@id": "https://www.hqtsystemes.fr/#organization"
+     },
+     "image": "https://images.squarespace-cdn.com/content/v1/6a31ade540a720118634aa19/1781640684497-MVIWLAFLVYULC2DJ2071/LogoHQTSyst%C3%A8mes_v0.png",
+     "description": "Agence HQT Systèmes au Havre : électricien certifié Legrand et installateur Tesla, spécialisé en bornes de recharge IRVE, climatisation réversible (PAC air-air), domotique, GTB et infrastructures réseaux. Intervention dans un rayon de 45 minutes autour du Havre (Seine-Maritime).",
+     "email": "hqt@hqtsystemes.com",
+     "telephone": "+33743538448",
+     "priceRange": "$$",
+     "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "9 rue Louis Leprevost",
+      "postalCode": "76620",
+      "addressLocality": "Le Havre",
+      "addressRegion": "Normandie",
+      "addressCountry": "FR"
+     },
+     "areaServed": [
+      {
+       "@type": "AdministrativeArea",
+       "name": "Seine-Maritime"
+      }
+     ],
+     "openingHoursSpecification": {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday",
+       "Saturday"
+      ],
+      "opens": "08:00",
+      "closes": "19:00"
+     },
+     "hasCredential": [
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "certification",
+       "name": "Qualification Qualifelec IRVE indices 1, 2 et maintenance 1 (probatoire), certificat n° 167489 valable jusqu'au 06/07/2027",
+       "recognizedBy": {
+        "@type": "Organization",
+        "name": "Qualifelec",
+        "url": "https://www.qualifelec.fr/"
+       },
+       "url": "https://www.qualifelec.fr/certifmoteur/62928/1046447.pdf"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "référencement",
+       "name": "Installateur référencé Advenir (bornes de recharge)",
+       "recognizedBy": {
+        "@type": "Organization",
+        "name": "Programme Advenir (Avere-France)",
+        "url": "https://advenir.mobi/"
+       },
+       "url": "https://advenir.mobi/trouver-un-installateur/?data=HQT&postcode=78"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "certification",
+       "name": "Électricien certifié Legrand"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "certification",
+       "name": "Installateur certifié Tesla"
+      }
+     ],
+     "hasOfferCatalog": {
+      "@id": "https://www.hqtsystemes.fr/#services"
+     }
+    }
+   ]
+  },
+  {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "Service",
+     "name": "Installation de borne de recharge à Voisins-le-Bretonneux",
+     "serviceType": "Installation de borne de recharge IRVE",
+     "provider": {
+      "@id": "https://www.hqtsystemes.fr/#organization"
+     },
+     "areaServed": [
+      "Voisins-le-Bretonneux",
+      "Montigny-le-Bretonneux",
+      "Guyancourt",
+      "Magny-les-Hameaux",
+      "Élancourt",
+      "Maurepas",
+      "Plaisir",
+      "Versailles",
+      "Saint-Cyr-l'École",
+      "Saint-Quentin-en-Yvelines"
+     ],
+     "url": "https://www.hqtsystemes.fr/borne-de-recharge-voisins-le-bretonneux"
+    },
+    {
+     "@type": "FAQPage",
+     "mainEntity": [
+      {
+       "@type": "Question",
+       "name": "Intervenez-vous à Guyancourt, Montigny ou Versailles ?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Oui. Nous couvrons tout Saint-Quentin-en-Yvelines et les communes voisines, dans un rayon d'environ 45 minutes autour de Voisins-le-Bretonneux."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Combien coûte une borne à Voisins-le-Bretonneux ?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "En maison, comptez environ 1 500 € TTC quand le tableau et le compteur Linky sont proches de la borne. Le prix exact est fixé après la visite technique."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "J'habite en copropriété, puis-je installer une borne ?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Oui, grâce au droit à la prise : vous informez le syndic, puis nous installons un point de charge relié à un compteur dédié. La prime Advenir peut couvrir jusqu'à 1 000 € HT."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Faut-il changer mon abonnement électrique ?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Pas forcément. La borne peut être réglée pour n'utiliser que la puissance disponible, grâce au câble de télé-information du Linky ou à une mesure dans le tableau."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Une prise renforcée suffit-elle ?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Pour une hybride rechargeable ou peu de kilomètres par jour, souvent oui. Pour une voiture 100 % électrique, une borne de 7,4 kW recharge environ deux fois plus vite."
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "sections": [
+  {
+   "kind": "free",
+   "nodes": [
+    {
+     "t": "p",
+     "html": "Électricien certifié IRVE à Voisins-le-Bretonneux"
+    },
+    {
+     "t": "h",
+     "l": 1,
+     "html": "Installation de borne de recharge à Voisins-le-Bretonneux et dans Saint-Quentin-en-Yvelines"
+    },
+    {
+     "t": "p",
+     "html": "Basé à Voisins-le-Bretonneux, HQT Systèmes installe votre borne de recharge en maison, en copropriété ou en entreprise, dans tout Saint-Quentin-en-Yvelines. Visite technique sur place, devis détaillé, pose certifiée IRVE et mise en service."
+    },
+    {
+     "t": "cta",
+     "html": "Appeler le 07 43 53 84 48",
+     "href": "tel:+33743538448"
+    },
+    {
+     "t": "cta",
+     "html": "Demander un devis",
+     "href": "/contact"
+    },
+    {
+     "t": "h",
+     "l": 2,
+     "html": "Communes desservies"
+    },
+    {
+     "t": "p",
+     "html": "Nous intervenons dans un rayon d'environ 45 minutes autour de Voisins-le-Bretonneux, notamment à :"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Voisins-le-Bretonneux",
+      "Montigny-le-Bretonneux",
+      "Guyancourt",
+      "Magny-les-Hameaux",
+      "Élancourt",
+      "Maurepas",
+      "Plaisir",
+      "Versailles",
+      "Saint-Cyr-l'École"
+     ]
+    },
+    {
+     "t": "p",
+     "html": "Votre commune n'apparaît pas ? Appelez-nous : si elle est dans notre zone, nous nous déplaçons pour la visite technique."
+    },
+    {
+     "t": "h",
+     "l": 2,
+     "html": "Ce que nous installons"
+    },
+    {
+     "t": "p",
+     "html": "<strong>En maison individuelle.</strong> Prise renforcée (type Legrand Green'Up Access) ou borne murale de 7,4 kW en monophasé, jusqu'à 11 ou 22 kW en triphasé. Nous vérifions votre tableau, votre terre et la place disponible, puis nous réglons la borne pour qu'elle n'utilise que la puissance disponible : vous gardez votre abonnement sans risque de disjonction."
+    },
+    {
+     "t": "p",
+     "html": "<strong>En copropriété.</strong> Les résidences sont nombreuses à Voisins, Montigny ou Guyancourt : nous installons votre point de charge individuel sur votre place de parking, avec coffret, compteur dédié et passage du Consuel. Le droit à la prise vous permet de l'installer à vos frais après en avoir informé le syndic. Pour un projet collectif voté en assemblée générale, découvrez nos <a href=\"/points-de-charge\">réalisations de points de charge</a>."
+    },
+    {
+     "t": "p",
+     "html": "<strong>En entreprise.</strong> Bornes pour véhicules de service ou de salariés, pilotables et suivies avec la <a href=\"/gtb\">gestion technique du bâtiment (GTB)</a>."
+    },
+    {
+     "t": "p",
+     "html": "Marques posées : Legrand (Green'Up) et Tesla."
+    },
+    {
+     "t": "h",
+     "l": 2,
+     "html": "Comment se passe votre installation"
+    },
+    {
+     "t": "ol",
+     "items": [
+      "<strong>Premier contact</strong> par téléphone, WhatsApp ou email : votre véhicule, vos trajets, votre logement.",
+      "<strong>Visite technique chez vous</strong> : tableau électrique, terre, présence du câble de télé-information Linky, chemin du câble jusqu'à la borne, connexion internet.",
+      "<strong>Devis détaillé</strong>, avec TVA à 5,5 % appliquée directement et, en copropriété, le montage de la prime Advenir.",
+      "<strong>Pose et mise en service</strong> par un électricien certifié IRVE, réglage des heures creuses et du pilotage.",
+      "<strong>Suivi</strong> : nous restons votre interlocuteur pour la maintenance de la borne."
+     ]
+    },
+    {
+     "t": "h",
+     "l": 2,
+     "html": "Prix indicatifs et aides en 2026"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Situation",
+      "Budget indicatif",
+      "Aide"
+     ],
+     "rows": [
+      [
+       "Borne en maison, tableau et Linky proches",
+       "environ 1 500 € TTC",
+       "TVA à 5,5 % sur facture"
+      ],
+      [
+       "Borne en copropriété (installateur, Consuel inclus)",
+       "environ 2 500 € TTC + 400 € TTC Enedis",
+       "TVA à 5,5 % + prime Advenir jusqu'à 1 000 € HT par point de charge (50 % du coût maximum)"
+      ],
+      [
+       "Prise renforcée",
+       "sur devis",
+       "TVA à 10 %"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "html": "Le crédit d'impôt de 500 € pour les particuliers a pris fin le 31/12/2025. Le prix exact dépend de la distance entre votre tableau et la borne : il est fixé après la visite technique. Tous les détails sur notre page <a href=\"/borne-de-recharge\">borne de recharge</a>."
+    },
+    {
+     "t": "h",
+     "l": 2,
+     "html": "Pourquoi choisir HQT Systèmes"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "<strong>Un électricien local</strong> : basé à Voisins-le-Bretonneux, à quelques minutes de chez vous pour la visite et le suivi.",
+      "<strong>Certifié Qualifelec IRVE</strong> et référencé Advenir : condition pour la TVA à 5,5 % et la prime Advenir.",
+      "<strong>Électricien Certifié Legrand</strong> et installateur Tesla.",
+      "<strong>Clients satisfaits</strong> : 5,0/5 sur Google, avis également sur Trustpilot.",
+      "<strong>Un seul interlocuteur</strong> de la visite à la mise en service, puis pour la maintenance."
+     ]
+    },
+    {
+     "t": "h",
+     "l": 2,
+     "html": "Questions fréquentes"
+    },
+    {
+     "t": "h",
+     "l": 3,
+     "html": "Intervenez-vous à Guyancourt, Montigny ou Versailles ?"
+    },
+    {
+     "t": "p",
+     "html": "Oui. Nous couvrons tout Saint-Quentin-en-Yvelines et les communes voisines, dans un rayon d'environ 45 minutes autour de Voisins-le-Bretonneux."
+    },
+    {
+     "t": "h",
+     "l": 3,
+     "html": "Combien coûte une borne à Voisins-le-Bretonneux ?"
+    },
+    {
+     "t": "p",
+     "html": "En maison, comptez environ 1 500 € TTC quand le tableau et le compteur Linky sont proches de la borne. Le prix exact est fixé après la visite technique."
+    },
+    {
+     "t": "h",
+     "l": 3,
+     "html": "J'habite en copropriété, puis-je installer une borne ?"
+    },
+    {
+     "t": "p",
+     "html": "Oui, grâce au droit à la prise : vous informez le syndic, puis nous installons un point de charge relié à un compteur dédié. La prime Advenir peut couvrir jusqu'à 1 000 € HT."
+    },
+    {
+     "t": "h",
+     "l": 3,
+     "html": "Faut-il changer mon abonnement électrique ?"
+    },
+    {
+     "t": "p",
+     "html": "Pas forcément. La borne peut être réglée pour n'utiliser que la puissance disponible, grâce au câble de télé-information du Linky ou à une mesure dans le tableau."
+    },
+    {
+     "t": "h",
+     "l": 3,
+     "html": "Une prise renforcée suffit-elle ?"
+    },
+    {
+     "t": "p",
+     "html": "Pour une hybride rechargeable ou peu de kilomètres par jour, souvent oui. Pour une voiture 100 % électrique, une borne de 7,4 kW recharge environ deux fois plus vite."
+    },
+    {
+     "t": "p",
+     "html": "<strong>Votre projet de borne à Voisins-le-Bretonneux ou dans Saint-Quentin-en-Yvelines ?</strong>"
+    },
+    {
+     "t": "p",
+     "html": "Appelez-nous ou envoyez un message : nous fixons ensemble la visite technique."
+    },
+    {
+     "t": "cta",
+     "html": "Appeler le 07 43 53 84 48",
+     "href": "tel:+33743538448"
+    },
+    {
+     "t": "cta",
+     "html": "Écrire sur WhatsApp",
+     "href": "https://wa.me/33743538448"
+    },
+    {
+     "t": "cta",
+     "html": "Demander un devis",
+     "href": "/contact"
+    }
+   ]
+  }
+ ]
+}

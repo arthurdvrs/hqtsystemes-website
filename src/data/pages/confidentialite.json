@@ -1,0 +1,548 @@
+{
+ "slug": "confidentialite",
+ "title": "Politique de confidentialité | HQT Systèmes",
+ "description": "Politique de confidentialité d'HQT Systèmes : données collectées, finalités, durées de conservation, cookies et exercice de vos droits RGPD.",
+ "ld": [
+  {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "Organization",
+     "@id": "https://www.hqtsystemes.fr/#organization",
+     "name": "HQT Systèmes",
+     "url": "https://www.hqtsystemes.fr/",
+     "logo": "https://images.squarespace-cdn.com/content/v1/6a31ade540a720118634aa19/1781640684497-MVIWLAFLVYULC2DJ2071/LogoHQTSyst%C3%A8mes_v0.png",
+     "image": "https://images.squarespace-cdn.com/content/v1/6a31ade540a720118634aa19/1781640684497-MVIWLAFLVYULC2DJ2071/LogoHQTSyst%C3%A8mes_v0.png",
+     "email": "hqt@hqtsystemes.com",
+     "telephone": "+33743538448",
+     "foundingDate": "2026",
+     "founder": {
+      "@id": "https://www.hqtsystemes.fr/#founder"
+     },
+     "description": "Électricien certifié Legrand et installateur Tesla, spécialisé en installation de bornes de recharge IRVE, climatisation réversible (PAC air-air), domotique, gestion technique du bâtiment (GTB) et infrastructures réseaux. Intervention dans les Yvelines (45 min autour de Voisins-le-Bretonneux) et en Seine-Maritime (45 min autour du Havre)",
+     "sameAs": [
+      "https://www.pagesjaunes.fr/pros/65281142",
+      "https://ringtwice.fr/fr/listworkers/535938-jeremie-h",
+      "https://fr.trustpilot.com/review/hqtsystemes.fr",
+      "https://www.linkedin.com/company/hqt-systemes/",
+      "https://www.societe.com/societe/hqt-systemes-103867735.html",
+      "https://www.google.com/maps?cid=14452813097013271619",
+      "https://www.bing.com/maps?ss=ypid.YN71C2DE08350F7DF3"
+     ],
+     "subOrganization": [
+      {
+       "@id": "https://www.hqtsystemes.fr/#agence-yvelines"
+      },
+      {
+       "@id": "https://www.hqtsystemes.fr/#agence-havre"
+      }
+     ]
+    },
+    {
+     "@type": "Person",
+     "@id": "https://www.hqtsystemes.fr/#founder",
+     "name": "Jérémie Haquet",
+     "jobTitle": "Fondateur et dirigeant",
+     "worksFor": {
+      "@id": "https://www.hqtsystemes.fr/#organization"
+     },
+     "description": "Jérémie Haquet a passé 25 ans en ingénierie automobile — logiciels de contrôle moteur, développement de véhicules électriques — avant de se former comme électricien du bâtiment et de fonder HQT Systèmes en 2026. Propriétaire d'un véhicule électrique, il est sociétaire de la coopérative climat Team for the Planet et actionnaire du fabricant de véhicules utilitaires électriques Midipile.",
+     "memberOf": {
+      "@type": "Organization",
+      "name": "Team for the Planet"
+     },
+     "hasCredential": [
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "diplôme",
+       "name": "Titre professionnel Électricien d'équipement du bâtiment",
+       "recognizedBy": {
+        "@type": "GovernmentOrganization",
+        "name": "Ministère du Travail et des Solidarités"
+       },
+       "dateCreated": "2026-03-06",
+       "educationalLevel": "Niveau 3 du cadre national des certifications professionnelles"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "formation",
+       "name": "Formation IRVE niveau 1 (P1) : bornes de recharge non communicantes, référentiel EV Ready 1.4",
+       "recognizedBy": {
+        "@type": "Organization",
+        "name": "Legrand (formation clients)",
+        "url": "https://www.legrand.fr/"
+       },
+       "dateCreated": "2025-10-21"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "formation",
+       "name": "Formation IRVE niveau 2 (P2) : bornes communicantes, habitat collectif et tertiaire, pilotage de puissance",
+       "recognizedBy": {
+        "@type": "Organization",
+        "name": "Legrand (formation clients)",
+        "url": "https://www.legrand.fr/"
+       },
+       "dateCreated": "2025-10-23"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "formation",
+       "name": "Formation maintenance des infrastructures de recharge jusqu'à 22 kW (MA1, NF X 60-000)",
+       "recognizedBy": {
+        "@type": "Organization",
+        "name": "Legrand (formation clients)",
+        "url": "https://www.legrand.fr/"
+       },
+       "dateCreated": "2025-12-12"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "formation",
+       "name": "Formation Dimensionner et sélectionner une pompe à chaleur air/air réversible (CLM1-01)",
+       "recognizedBy": {
+        "@type": "Organization",
+        "name": "Groupe Atlantic (CESC, centre de formation de Maxéville)",
+        "url": "https://www.atlantic.fr/"
+       },
+       "dateCreated": "2026-10-19"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "formation",
+       "name": "Formation Installer et préparer la mise en service d'une pompe à chaleur air/air réversible (CLM1-13)",
+       "recognizedBy": {
+        "@type": "Organization",
+        "name": "Groupe Atlantic (CESC, centre de formation de Maxéville)",
+        "url": "https://www.atlantic.fr/"
+       },
+       "dateCreated": "2026-11-05"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "habilitation",
+       "name": "Formation à l'habilitation électrique B2V / B2 basse tension (NF C 18-510)",
+       "recognizedBy": {
+        "@type": "Organization",
+        "name": "Certalis"
+       },
+       "dateCreated": "2026-03-24"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "habilitation",
+       "name": "Formation à l'habilitation électrique BR photovoltaïque (NF C 18-510)",
+       "dateCreated": "2026-03-02"
+      }
+     ]
+    },
+    {
+     "@type": "OfferCatalog",
+     "@id": "https://www.hqtsystemes.fr/#services",
+     "name": "Domaines d'expertise HQT Systèmes",
+     "itemListElement": [
+      {
+       "@type": "Offer",
+       "itemOffered": {
+        "@type": "Service",
+        "name": "Électricité & Rénovation",
+        "url": "https://www.hqtsystemes.fr/renovationsmiseauxnormes"
+       }
+      },
+      {
+       "@type": "Offer",
+       "itemOffered": {
+        "@type": "Service",
+        "name": "Infrastructures IRVE (bornes de recharge)",
+        "url": "https://www.hqtsystemes.fr/borne-de-recharge"
+       }
+      },
+      {
+       "@type": "Offer",
+       "itemOffered": {
+        "@type": "Service",
+        "name": "Domotique & Connecté",
+        "url": "https://www.hqtsystemes.fr/domoconnect"
+       }
+      },
+      {
+       "@type": "Offer",
+       "itemOffered": {
+        "@type": "Service",
+        "name": "Autoconsommation & Énergie",
+        "url": "https://www.hqtsystemes.fr/optimisation-energetique"
+       }
+      },
+      {
+       "@type": "Offer",
+       "itemOffered": {
+        "@type": "Service",
+        "name": "Infrastructures Réseaux",
+        "url": "https://www.hqtsystemes.fr/reseau"
+       }
+      },
+      {
+       "@type": "Offer",
+       "itemOffered": {
+        "@type": "Service",
+        "name": "Gestion Technique du Bâtiment (GTB)",
+        "url": "https://www.hqtsystemes.fr/gtb"
+       }
+      },
+      {
+       "@type": "Offer",
+       "itemOffered": {
+        "@type": "Service",
+        "name": "Installation de cuisines",
+        "url": "https://www.hqtsystemes.fr/autres-chantiers"
+       }
+      },
+      {
+       "@type": "Offer",
+       "itemOffered": {
+        "@type": "Service",
+        "name": "Climatisation réversible",
+        "url": "https://www.hqtsystemes.fr/climatisation-reversible-atlantic"
+       }
+      }
+     ]
+    },
+    {
+     "@type": "Electrician",
+     "@id": "https://www.hqtsystemes.fr/#agence-yvelines",
+     "name": "HQT Systèmes — Agence Yvelines",
+     "url": "https://www.hqtsystemes.fr/",
+     "parentOrganization": {
+      "@id": "https://www.hqtsystemes.fr/#organization"
+     },
+     "image": "https://images.squarespace-cdn.com/content/v1/6a31ade540a720118634aa19/1781640684497-MVIWLAFLVYULC2DJ2071/LogoHQTSyst%C3%A8mes_v0.png",
+     "description": "Électricien certifié Legrand et installateur Tesla, spécialisé en installation de bornes de recharge IRVE, climatisation réversible (PAC air-air), domotique, gestion technique du bâtiment (GTB) et infrastructures réseaux. Intervention dans les Yvelines (45 min autour de Voisins-le-Bretonneux) et en Seine-Maritime (45 min autour du Havre)",
+     "email": "hqt@hqtsystemes.com",
+     "telephone": "+33743538448",
+     "priceRange": "$$",
+     "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "2 Rue Rachel Carson",
+      "postalCode": "78960",
+      "addressLocality": "Voisins-le-Bretonneux",
+      "addressRegion": "Île-de-France",
+      "addressCountry": "FR"
+     },
+     "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 48.7630455,
+      "longitude": 2.0416964
+     },
+     "areaServed": [
+      {
+       "@type": "AdministrativeArea",
+       "name": "Yvelines"
+      },
+      {
+       "@type": "AdministrativeArea",
+       "name": "Essonne"
+      },
+      {
+       "@type": "AdministrativeArea",
+       "name": "Hauts-de-Seine"
+      }
+     ],
+     "openingHoursSpecification": {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday",
+       "Saturday"
+      ],
+      "opens": "08:00",
+      "closes": "19:00"
+     },
+     "hasCredential": [
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "certification",
+       "name": "Qualification Qualifelec IRVE indices 1, 2 et maintenance 1 (probatoire), certificat n° 167489 valable jusqu'au 06/07/2027",
+       "recognizedBy": {
+        "@type": "Organization",
+        "name": "Qualifelec",
+        "url": "https://www.qualifelec.fr/"
+       },
+       "url": "https://www.qualifelec.fr/certifmoteur/62928/1046447.pdf"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "référencement",
+       "name": "Installateur référencé Advenir (bornes de recharge)",
+       "recognizedBy": {
+        "@type": "Organization",
+        "name": "Programme Advenir (Avere-France)",
+        "url": "https://advenir.mobi/"
+       },
+       "url": "https://advenir.mobi/trouver-un-installateur/?data=HQT&postcode=78"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "certification",
+       "name": "Électricien certifié Legrand"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "certification",
+       "name": "Installateur certifié Tesla"
+      }
+     ],
+     "sameAs": [
+      "https://maps.app.goo.gl/VVk9mPWPA2rG8Exr9",
+      "https://share.google/sjsGGPWWroimJM58m",
+      "https://www.google.com/maps?cid=14452813097013271619"
+     ],
+     "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": 5,
+      "bestRating": 5,
+      "reviewCount": 26
+     },
+     "hasOfferCatalog": {
+      "@id": "https://www.hqtsystemes.fr/#services"
+     }
+    },
+    {
+     "@type": "Electrician",
+     "@id": "https://www.hqtsystemes.fr/#agence-havre",
+     "name": "HQT Systèmes — Agence Le Havre",
+     "url": "https://www.hqtsystemes.fr/",
+     "parentOrganization": {
+      "@id": "https://www.hqtsystemes.fr/#organization"
+     },
+     "image": "https://images.squarespace-cdn.com/content/v1/6a31ade540a720118634aa19/1781640684497-MVIWLAFLVYULC2DJ2071/LogoHQTSyst%C3%A8mes_v0.png",
+     "description": "Agence HQT Systèmes au Havre : électricien certifié Legrand et installateur Tesla, spécialisé en bornes de recharge IRVE, climatisation réversible (PAC air-air), domotique, GTB et infrastructures réseaux. Intervention dans un rayon de 45 minutes autour du Havre (Seine-Maritime).",
+     "email": "hqt@hqtsystemes.com",
+     "telephone": "+33743538448",
+     "priceRange": "$$",
+     "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "9 rue Louis Leprevost",
+      "postalCode": "76620",
+      "addressLocality": "Le Havre",
+      "addressRegion": "Normandie",
+      "addressCountry": "FR"
+     },
+     "areaServed": [
+      {
+       "@type": "AdministrativeArea",
+       "name": "Seine-Maritime"
+      }
+     ],
+     "openingHoursSpecification": {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday",
+       "Saturday"
+      ],
+      "opens": "08:00",
+      "closes": "19:00"
+     },
+     "hasCredential": [
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "certification",
+       "name": "Qualification Qualifelec IRVE indices 1, 2 et maintenance 1 (probatoire), certificat n° 167489 valable jusqu'au 06/07/2027",
+       "recognizedBy": {
+        "@type": "Organization",
+        "name": "Qualifelec",
+        "url": "https://www.qualifelec.fr/"
+       },
+       "url": "https://www.qualifelec.fr/certifmoteur/62928/1046447.pdf"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "référencement",
+       "name": "Installateur référencé Advenir (bornes de recharge)",
+       "recognizedBy": {
+        "@type": "Organization",
+        "name": "Programme Advenir (Avere-France)",
+        "url": "https://advenir.mobi/"
+       },
+       "url": "https://advenir.mobi/trouver-un-installateur/?data=HQT&postcode=78"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "certification",
+       "name": "Électricien certifié Legrand"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "certification",
+       "name": "Installateur certifié Tesla"
+      }
+     ],
+     "hasOfferCatalog": {
+      "@id": "https://www.hqtsystemes.fr/#services"
+     }
+    }
+   ]
+  }
+ ],
+ "sections": [
+  {
+   "kind": "free",
+   "nodes": [
+    {
+     "t": "h",
+     "l": 1,
+     "html": "Politique de confidentialité"
+    },
+    {
+     "t": "p",
+     "html": "Dernière mise à jour : 18 octobre 2026"
+    },
+    {
+     "t": "p",
+     "html": "HQT Systèmes accorde une grande importance à la protection de vos données personnelles. Cette page explique quelles données nous collectons, pourquoi, combien de temps nous les conservons et comment exercer vos droits, conformément au Règlement général sur la protection des données (RGPD) et à la loi Informatique et Libertés."
+    },
+    {
+     "t": "h",
+     "l": 2,
+     "html": "1. Responsable du traitement"
+    },
+    {
+     "t": "p",
+     "html": "HQT Systèmes, SAS au capital de 1 000 €, RCS Versailles 103 867 735, dont le siège est situé 2 rue Rachel Carson, 78960 Voisins-le-Bretonneux, représentée par Jérémie Haquet."
+    },
+    {
+     "t": "p",
+     "html": "Contact : <a href=\"mailto:hqt@hqtsystemes.com\">hqt@hqtsystemes.com</a> – 07 43 53 84 48"
+    },
+    {
+     "t": "h",
+     "l": 2,
+     "html": "2. Données collectées"
+    },
+    {
+     "t": "p",
+     "html": "Nous collectons uniquement les données que vous nous transmettez directement :"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "<strong>Formulaire de contact</strong> : prénom, nom, adresse e-mail et contenu de votre message.",
+      "<strong>Échanges par e-mail, téléphone ou WhatsApp</strong> : vos coordonnées et les informations que vous nous communiquez sur votre projet.",
+      "<strong>Devis et chantiers</strong> : nom, adresse du chantier, coordonnées, informations techniques sur votre installation et, le cas échéant, documents nécessaires aux aides (prime Advenir, etc.).",
+      "<strong>Navigation sur le site</strong> : des données techniques (adresse IP, type de navigateur, pages consultées) peuvent être collectées via des cookies, dans les conditions décrites à l'article 7."
+     ]
+    },
+    {
+     "t": "h",
+     "l": 2,
+     "html": "3. Finalités et bases légales"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "<strong>Répondre à vos demandes de contact et de devis</strong> : mesures précontractuelles prises à votre demande.",
+      "<strong>Réaliser les travaux, facturer et assurer le suivi (garanties, maintenance)</strong> : exécution du contrat.",
+      "<strong>Respecter nos obligations comptables, fiscales et réglementaires</strong> (factures, attestations, Consuel) : obligation légale.",
+      "<strong>Sécuriser le site et le formulaire contre le spam</strong> : intérêt légitime.",
+      "<strong>Mesurer l'audience du site</strong> : votre consentement, recueilli via le bandeau cookies."
+     ]
+    },
+    {
+     "t": "p",
+     "html": "Vos données ne sont jamais vendues ni utilisées à des fins de prospection commerciale par des tiers."
+    },
+    {
+     "t": "h",
+     "l": 2,
+     "html": "4. Destinataires"
+    },
+    {
+     "t": "p",
+     "html": "Vos données sont destinées à HQT Systèmes uniquement. Elles peuvent être traitées par nos prestataires techniques, strictement pour les besoins du service :"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "<strong>Squarespace</strong> (hébergement du site et du formulaire de contact) ;",
+      "<strong>Google</strong> (protection anti-spam reCAPTCHA du formulaire) ;",
+      "nos outils de messagerie, de devis, de facturation et notre banque ;",
+      "le cas échéant, les organismes concernés par votre projet (Enedis, Consuel, programme Advenir), avec votre accord."
+     ]
+    },
+    {
+     "t": "h",
+     "l": 2,
+     "html": "5. Transferts hors de l'Union européenne"
+    },
+    {
+     "t": "p",
+     "html": "Certains prestataires (notamment Squarespace et Google) peuvent traiter des données aux États-Unis. Ces transferts sont encadrés par le cadre de protection des données UE–États-Unis (Data Privacy Framework) et/ou les clauses contractuelles types de la Commission européenne."
+    },
+    {
+     "t": "h",
+     "l": 2,
+     "html": "6. Durées de conservation"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "<strong>Demandes de contact sans suite</strong> : 3 ans à compter du dernier échange.",
+      "<strong>Données clients</strong> : pendant toute la relation contractuelle, puis pendant la durée des garanties applicables aux travaux (jusqu'à 10 ans).",
+      "<strong>Factures et pièces comptables</strong> : 10 ans, conformément au Code de commerce.",
+      "<strong>Cookies de mesure d'audience</strong> : 13 mois maximum."
+     ]
+    },
+    {
+     "t": "h",
+     "l": 2,
+     "html": "7. Cookies"
+    },
+    {
+     "t": "p",
+     "html": "Le site utilise des cookies strictement nécessaires à son fonctionnement et à sa sécurité, qui ne requièrent pas votre consentement. Les cookies de mesure d'audience ne sont déposés qu'avec votre accord, que vous pouvez donner, refuser ou retirer à tout moment via le bandeau cookies affiché lors de votre première visite. Vous pouvez également configurer votre navigateur pour bloquer les cookies."
+    },
+    {
+     "t": "h",
+     "l": 2,
+     "html": "8. Vos droits"
+    },
+    {
+     "t": "p",
+     "html": "Vous disposez d'un droit d'accès, de rectification, d'effacement, de limitation et de portabilité de vos données, ainsi que d'un droit d'opposition au traitement. Vous pouvez également définir des directives relatives au sort de vos données après votre décès."
+    },
+    {
+     "t": "p",
+     "html": "Pour exercer ces droits, écrivez-nous à <a href=\"mailto:hqt@hqtsystemes.com\">hqt@hqtsystemes.com</a> ou au 2 rue Rachel Carson, 78960 Voisins-le-Bretonneux. Nous vous répondrons dans un délai d'un mois."
+    },
+    {
+     "t": "p",
+     "html": "Si vous estimez, après nous avoir contactés, que vos droits ne sont pas respectés, vous pouvez introduire une réclamation auprès de la CNIL (<a href=\"https://www.cnil.fr\">www.cnil.fr</a>)."
+    },
+    {
+     "t": "h",
+     "l": 2,
+     "html": "9. Sécurité"
+    },
+    {
+     "t": "p",
+     "html": "Nous mettons en œuvre des mesures techniques et organisationnelles adaptées pour protéger vos données contre la perte, l'accès non autorisé ou la divulgation : connexion sécurisée (HTTPS), accès restreint aux outils, prestataires reconnus."
+    },
+    {
+     "t": "h",
+     "l": 2,
+     "html": "10. Modification de cette politique"
+    },
+    {
+     "t": "p",
+     "html": "Cette politique peut être mise à jour pour refléter l'évolution de nos pratiques ou de la réglementation. La date de dernière mise à jour figure en haut de cette page."
+    }
+   ]
+  }
+ ]
+}

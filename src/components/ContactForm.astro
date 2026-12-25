@@ -1,0 +1,14 @@
+---
+import { FORM_ENDPOINT, SITE } from '../data/site';
+---
+<form class="form" action={FORM_ENDPOINT || `mailto:${SITE.email}`} method="post" data-endpoint={FORM_ENDPOINT} data-email={SITE.email}>
+  <fieldset>
+    <legend>Nom <small>(obligatoire)</small></legend>
+    <label>Prénom<input name="prenom" autocomplete="given-name" required /></label>
+    <label>Nom<input name="nom" autocomplete="family-name" required /></label>
+  </fieldset>
+  <label><span>E-mail <small>(obligatoire)</small></span><input name="email" type="email" autocomplete="email" required /></label>
+  <label><span>Message <small>(obligatoire)</small></span><textarea name="message" rows="6" required></textarea></label>
+  <button class="btn" type="submit">Envoyer</button>
+  <p class="form-status" role="status"></p>
+</form>

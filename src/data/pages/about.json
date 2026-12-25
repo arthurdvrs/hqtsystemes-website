@@ -1,0 +1,733 @@
+{
+ "slug": "about",
+ "title": "Qui sommes-nous ? Électricien qualifié IRVE | HQT Systèmes",
+ "description": "HQT Systèmes : électricien certifié Legrand. Découvrez notre parcours, nos valeurs et notre engagement personnel pour l'électromobilité et le climat.",
+ "ld": [
+  {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "Organization",
+     "@id": "https://www.hqtsystemes.fr/#organization",
+     "name": "HQT Systèmes",
+     "url": "https://www.hqtsystemes.fr/",
+     "logo": "https://images.squarespace-cdn.com/content/v1/6a31ade540a720118634aa19/1781640684497-MVIWLAFLVYULC2DJ2071/LogoHQTSyst%C3%A8mes_v0.png",
+     "image": "https://images.squarespace-cdn.com/content/v1/6a31ade540a720118634aa19/1781640684497-MVIWLAFLVYULC2DJ2071/LogoHQTSyst%C3%A8mes_v0.png",
+     "email": "hqt@hqtsystemes.com",
+     "telephone": "+33743538448",
+     "foundingDate": "2026",
+     "founder": {
+      "@id": "https://www.hqtsystemes.fr/#founder"
+     },
+     "description": "Électricien certifié Legrand et installateur Tesla, spécialisé en installation de bornes de recharge IRVE, climatisation réversible (PAC air-air), domotique, gestion technique du bâtiment (GTB) et infrastructures réseaux. Intervention dans les Yvelines (45 min autour de Voisins-le-Bretonneux) et en Seine-Maritime (45 min autour du Havre)",
+     "sameAs": [
+      "https://www.pagesjaunes.fr/pros/65281142",
+      "https://ringtwice.fr/fr/listworkers/535938-jeremie-h",
+      "https://fr.trustpilot.com/review/hqtsystemes.fr",
+      "https://www.linkedin.com/company/hqt-systemes/",
+      "https://www.societe.com/societe/hqt-systemes-103867735.html",
+      "https://www.google.com/maps?cid=14452813097013271619",
+      "https://www.bing.com/maps?ss=ypid.YN71C2DE08350F7DF3"
+     ],
+     "subOrganization": [
+      {
+       "@id": "https://www.hqtsystemes.fr/#agence-yvelines"
+      },
+      {
+       "@id": "https://www.hqtsystemes.fr/#agence-havre"
+      }
+     ]
+    },
+    {
+     "@type": "Person",
+     "@id": "https://www.hqtsystemes.fr/#founder",
+     "name": "Jérémie Haquet",
+     "jobTitle": "Fondateur et dirigeant",
+     "worksFor": {
+      "@id": "https://www.hqtsystemes.fr/#organization"
+     },
+     "description": "Jérémie Haquet a passé 25 ans en ingénierie automobile — logiciels de contrôle moteur, développement de véhicules électriques — avant de se former comme électricien du bâtiment et de fonder HQT Systèmes en 2026. Propriétaire d'un véhicule électrique, il est sociétaire de la coopérative climat Team for the Planet et actionnaire du fabricant de véhicules utilitaires électriques Midipile.",
+     "memberOf": {
+      "@type": "Organization",
+      "name": "Team for the Planet"
+     },
+     "hasCredential": [
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "diplôme",
+       "name": "Titre professionnel Électricien d'équipement du bâtiment",
+       "recognizedBy": {
+        "@type": "GovernmentOrganization",
+        "name": "Ministère du Travail et des Solidarités"
+       },
+       "dateCreated": "2026-03-06",
+       "educationalLevel": "Niveau 3 du cadre national des certifications professionnelles"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "formation",
+       "name": "Formation IRVE niveau 1 (P1) : bornes de recharge non communicantes, référentiel EV Ready 1.4",
+       "recognizedBy": {
+        "@type": "Organization",
+        "name": "Legrand (formation clients)",
+        "url": "https://www.legrand.fr/"
+       },
+       "dateCreated": "2025-10-21"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "formation",
+       "name": "Formation IRVE niveau 2 (P2) : bornes communicantes, habitat collectif et tertiaire, pilotage de puissance",
+       "recognizedBy": {
+        "@type": "Organization",
+        "name": "Legrand (formation clients)",
+        "url": "https://www.legrand.fr/"
+       },
+       "dateCreated": "2025-10-23"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "formation",
+       "name": "Formation maintenance des infrastructures de recharge jusqu'à 22 kW (MA1, NF X 60-000)",
+       "recognizedBy": {
+        "@type": "Organization",
+        "name": "Legrand (formation clients)",
+        "url": "https://www.legrand.fr/"
+       },
+       "dateCreated": "2025-12-12"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "formation",
+       "name": "Formation Dimensionner et sélectionner une pompe à chaleur air/air réversible (CLM1-01)",
+       "recognizedBy": {
+        "@type": "Organization",
+        "name": "Groupe Atlantic (CESC, centre de formation de Maxéville)",
+        "url": "https://www.atlantic.fr/"
+       },
+       "dateCreated": "2026-10-19"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "formation",
+       "name": "Formation Installer et préparer la mise en service d'une pompe à chaleur air/air réversible (CLM1-13)",
+       "recognizedBy": {
+        "@type": "Organization",
+        "name": "Groupe Atlantic (CESC, centre de formation de Maxéville)",
+        "url": "https://www.atlantic.fr/"
+       },
+       "dateCreated": "2026-11-05"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "habilitation",
+       "name": "Formation à l'habilitation électrique B2V / B2 basse tension (NF C 18-510)",
+       "recognizedBy": {
+        "@type": "Organization",
+        "name": "Certalis"
+       },
+       "dateCreated": "2026-03-24"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "habilitation",
+       "name": "Formation à l'habilitation électrique BR photovoltaïque (NF C 18-510)",
+       "dateCreated": "2026-03-02"
+      }
+     ]
+    },
+    {
+     "@type": "OfferCatalog",
+     "@id": "https://www.hqtsystemes.fr/#services",
+     "name": "Domaines d'expertise HQT Systèmes",
+     "itemListElement": [
+      {
+       "@type": "Offer",
+       "itemOffered": {
+        "@type": "Service",
+        "name": "Électricité & Rénovation",
+        "url": "https://www.hqtsystemes.fr/renovationsmiseauxnormes"
+       }
+      },
+      {
+       "@type": "Offer",
+       "itemOffered": {
+        "@type": "Service",
+        "name": "Infrastructures IRVE (bornes de recharge)",
+        "url": "https://www.hqtsystemes.fr/borne-de-recharge"
+       }
+      },
+      {
+       "@type": "Offer",
+       "itemOffered": {
+        "@type": "Service",
+        "name": "Domotique & Connecté",
+        "url": "https://www.hqtsystemes.fr/domoconnect"
+       }
+      },
+      {
+       "@type": "Offer",
+       "itemOffered": {
+        "@type": "Service",
+        "name": "Autoconsommation & Énergie",
+        "url": "https://www.hqtsystemes.fr/optimisation-energetique"
+       }
+      },
+      {
+       "@type": "Offer",
+       "itemOffered": {
+        "@type": "Service",
+        "name": "Infrastructures Réseaux",
+        "url": "https://www.hqtsystemes.fr/reseau"
+       }
+      },
+      {
+       "@type": "Offer",
+       "itemOffered": {
+        "@type": "Service",
+        "name": "Gestion Technique du Bâtiment (GTB)",
+        "url": "https://www.hqtsystemes.fr/gtb"
+       }
+      },
+      {
+       "@type": "Offer",
+       "itemOffered": {
+        "@type": "Service",
+        "name": "Installation de cuisines",
+        "url": "https://www.hqtsystemes.fr/autres-chantiers"
+       }
+      },
+      {
+       "@type": "Offer",
+       "itemOffered": {
+        "@type": "Service",
+        "name": "Climatisation réversible",
+        "url": "https://www.hqtsystemes.fr/climatisation-reversible-atlantic"
+       }
+      }
+     ]
+    },
+    {
+     "@type": "Electrician",
+     "@id": "https://www.hqtsystemes.fr/#agence-yvelines",
+     "name": "HQT Systèmes — Agence Yvelines",
+     "url": "https://www.hqtsystemes.fr/",
+     "parentOrganization": {
+      "@id": "https://www.hqtsystemes.fr/#organization"
+     },
+     "image": "https://images.squarespace-cdn.com/content/v1/6a31ade540a720118634aa19/1781640684497-MVIWLAFLVYULC2DJ2071/LogoHQTSyst%C3%A8mes_v0.png",
+     "description": "Électricien certifié Legrand et installateur Tesla, spécialisé en installation de bornes de recharge IRVE, climatisation réversible (PAC air-air), domotique, gestion technique du bâtiment (GTB) et infrastructures réseaux. Intervention dans les Yvelines (45 min autour de Voisins-le-Bretonneux) et en Seine-Maritime (45 min autour du Havre)",
+     "email": "hqt@hqtsystemes.com",
+     "telephone": "+33743538448",
+     "priceRange": "$$",
+     "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "2 Rue Rachel Carson",
+      "postalCode": "78960",
+      "addressLocality": "Voisins-le-Bretonneux",
+      "addressRegion": "Île-de-France",
+      "addressCountry": "FR"
+     },
+     "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 48.7630455,
+      "longitude": 2.0416964
+     },
+     "areaServed": [
+      {
+       "@type": "AdministrativeArea",
+       "name": "Yvelines"
+      },
+      {
+       "@type": "AdministrativeArea",
+       "name": "Essonne"
+      },
+      {
+       "@type": "AdministrativeArea",
+       "name": "Hauts-de-Seine"
+      }
+     ],
+     "openingHoursSpecification": {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday",
+       "Saturday"
+      ],
+      "opens": "08:00",
+      "closes": "19:00"
+     },
+     "hasCredential": [
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "certification",
+       "name": "Qualification Qualifelec IRVE indices 1, 2 et maintenance 1 (probatoire), certificat n° 167489 valable jusqu'au 06/07/2027",
+       "recognizedBy": {
+        "@type": "Organization",
+        "name": "Qualifelec",
+        "url": "https://www.qualifelec.fr/"
+       },
+       "url": "https://www.qualifelec.fr/certifmoteur/62928/1046447.pdf"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "référencement",
+       "name": "Installateur référencé Advenir (bornes de recharge)",
+       "recognizedBy": {
+        "@type": "Organization",
+        "name": "Programme Advenir (Avere-France)",
+        "url": "https://advenir.mobi/"
+       },
+       "url": "https://advenir.mobi/trouver-un-installateur/?data=HQT&postcode=78"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "certification",
+       "name": "Électricien certifié Legrand"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "certification",
+       "name": "Installateur certifié Tesla"
+      }
+     ],
+     "sameAs": [
+      "https://maps.app.goo.gl/VVk9mPWPA2rG8Exr9",
+      "https://share.google/sjsGGPWWroimJM58m",
+      "https://www.google.com/maps?cid=14452813097013271619"
+     ],
+     "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": 5,
+      "bestRating": 5,
+      "reviewCount": 26
+     },
+     "hasOfferCatalog": {
+      "@id": "https://www.hqtsystemes.fr/#services"
+     }
+    },
+    {
+     "@type": "Electrician",
+     "@id": "https://www.hqtsystemes.fr/#agence-havre",
+     "name": "HQT Systèmes — Agence Le Havre",
+     "url": "https://www.hqtsystemes.fr/",
+     "parentOrganization": {
+      "@id": "https://www.hqtsystemes.fr/#organization"
+     },
+     "image": "https://images.squarespace-cdn.com/content/v1/6a31ade540a720118634aa19/1781640684497-MVIWLAFLVYULC2DJ2071/LogoHQTSyst%C3%A8mes_v0.png",
+     "description": "Agence HQT Systèmes au Havre : électricien certifié Legrand et installateur Tesla, spécialisé en bornes de recharge IRVE, climatisation réversible (PAC air-air), domotique, GTB et infrastructures réseaux. Intervention dans un rayon de 45 minutes autour du Havre (Seine-Maritime).",
+     "email": "hqt@hqtsystemes.com",
+     "telephone": "+33743538448",
+     "priceRange": "$$",
+     "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "9 rue Louis Leprevost",
+      "postalCode": "76620",
+      "addressLocality": "Le Havre",
+      "addressRegion": "Normandie",
+      "addressCountry": "FR"
+     },
+     "areaServed": [
+      {
+       "@type": "AdministrativeArea",
+       "name": "Seine-Maritime"
+      }
+     ],
+     "openingHoursSpecification": {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday",
+       "Saturday"
+      ],
+      "opens": "08:00",
+      "closes": "19:00"
+     },
+     "hasCredential": [
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "certification",
+       "name": "Qualification Qualifelec IRVE indices 1, 2 et maintenance 1 (probatoire), certificat n° 167489 valable jusqu'au 06/07/2027",
+       "recognizedBy": {
+        "@type": "Organization",
+        "name": "Qualifelec",
+        "url": "https://www.qualifelec.fr/"
+       },
+       "url": "https://www.qualifelec.fr/certifmoteur/62928/1046447.pdf"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "référencement",
+       "name": "Installateur référencé Advenir (bornes de recharge)",
+       "recognizedBy": {
+        "@type": "Organization",
+        "name": "Programme Advenir (Avere-France)",
+        "url": "https://advenir.mobi/"
+       },
+       "url": "https://advenir.mobi/trouver-un-installateur/?data=HQT&postcode=78"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "certification",
+       "name": "Électricien certifié Legrand"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "certification",
+       "name": "Installateur certifié Tesla"
+      }
+     ],
+     "hasOfferCatalog": {
+      "@id": "https://www.hqtsystemes.fr/#services"
+     }
+    }
+   ]
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "Article",
+   "@id": "https://www.hqtsystemes.fr/about#presse-mag-vicinois-128",
+   "headline": "Un électricien nouvelle génération",
+   "articleSection": "Économie",
+   "datePublished": "2026-11",
+   "inLanguage": "fr-FR",
+   "url": "https://www.calameo.com/read/00188525412845300ee93",
+   "image": "https://images.squarespace-cdn.com/content/v1/6a31ade540a720118634aa19/c17d2f64-719c-4f7c-b25c-f2151ca8c25b/encart-le-mag-vicinois-128-hqt-systemes.jpg",
+   "isPartOf": {
+    "@type": "PublicationIssue",
+    "issueNumber": "128",
+    "datePublished": "2026-11",
+    "isPartOf": {
+     "@type": "Periodical",
+     "name": "Le MAG Vicinois"
+    }
+   },
+   "publisher": {
+    "@type": "GovernmentOrganization",
+    "name": "Ville de Voisins-le-Bretonneux"
+   },
+   "about": {
+    "@id": "https://www.hqtsystemes.fr/#organization"
+   },
+   "mentions": {
+    "@id": "https://www.hqtsystemes.fr/#founder"
+   }
+  }
+ ],
+ "sections": [
+  {
+   "kind": "free",
+   "nodes": [
+    {
+     "t": "h",
+     "l": 1,
+     "html": "Qui sommes-nous ?"
+    },
+    {
+     "t": "p",
+     "html": "J’ai passé 25 ans dans l’ingénierie automobile, j’ai eu l’occasion de travailler sur des sujets complexes :- développement des logiciels de contrôle des groupes-motopropulseurs hybrides et thermiques, - ingénierie système, - développement de produits pour véhicules électriques. J’ai également enseigné quelques années en école d’ingénieurs."
+    },
+    {
+     "t": "p",
+     "html": "Ces activités autour de l’électronique, l’électricité et l’informatique et parallèlement mon besoin de concret, m’ont entrainé à me former et passer un titre professionnel d’électricien d’équipement en bâtiments."
+    },
+    {
+     "t": "p",
+     "html": "J’ai naturellement créé HQT Systèmes pour mettre en application mon savoir-faire, retrouver du concret, davantage de sens au quotidien et me rapprocher des personnes."
+    },
+    {
+     "t": "p",
+     "html": "Ainsi, je souhaite vous accompagner sur des sujets à forte valeur ajoutée et répondant à un besoin concret."
+    },
+    {
+     "t": "p",
+     "html": "J’ai une certaine expérience dans l’industrie, je souhaite travailler dans les règles de l’art et avec des produits de qualité."
+    },
+    {
+     "t": "p",
+     "html": "Afin de développer mon réseau local, je suis membre du BNI de SQY (lien <a href=\"https://bnifrance.fr/fr/chapterdetail?chapterId=8bY0BcDgnhOvBAFj4ki%2F7A%3D%3D\">ici</a>) et vous pouvez me retrouver sur LinkedIn en cliquant <a href=\"https://www.linkedin.com/in/jeremie-haquet-876819a0/\">ici</a>."
+    },
+    {
+     "t": "img",
+     "src": "electriciens-certifies-logo.png",
+     "alt": "Logo de Legrand indiquant que HQT systèmes fait partie des électriciens certifiés"
+    },
+    {
+     "t": "img",
+     "src": "logo-legrand-expert-recharge.png",
+     "alt": "image du logo Expert de la recharge des véhicules électriques de Legrand"
+    },
+    {
+     "t": "cta",
+     "html": "Nous Contacter",
+     "href": "/contact"
+    }
+   ]
+  },
+  {
+   "kind": "free",
+   "nodes": [
+    {
+     "t": "h",
+     "l": 2,
+     "html": "Nos valeurs et engagements"
+    },
+    {
+     "t": "p",
+     "html": "Chez HQT Systèmes, l'électricité et la mobilité électrique ne sont pas qu'un métier : c'est une conviction que je mets aussi en pratique à titre personnel."
+    },
+    {
+     "t": "h",
+     "l": 4,
+     "html": "Un savoir-faire certifié par les grandes marques du secteur"
+    },
+    {
+     "t": "p",
+     "html": "HQT Systèmes fait partie du réseau d’<strong>électriciens certifiés </strong><a href=\"https://www.legrand.fr/\"><strong>Legrand</strong></a>, des professionnels agréés par la marque. Legrand est l'un des grands noms français de l'équipement électrique et de la maison connectée. Cette certification garantit une formation à jour sur les produits (interrupteurs connectés, tableaux électriques, bornes de recharge Green'Up...)."
+    },
+    {
+     "t": "p",
+     "html": "HQT Systèmes est également qualifié Qualifelec IRVE pour l'installation et la maintenance de bornes de recharge, et référencé dans le programme Advenir, ce qui permet à nos clients éligibles de bénéficier de la prime Advenir. L'entreprise est couverte par une assurance responsabilité civile décennale et une responsabilité civile professionnelle : l'attestation d'assurance est disponible sur demande."
+    },
+    {
+     "t": "h",
+     "l": 4,
+     "html": "Je roule moi-même en électrique"
+    },
+    {
+     "t": "p",
+     "html": "Installer des bornes de recharge, c'est une partie de mon activité — rouler en véhicule électrique au quotidien, c'est mon choix personnel. Cela me permet de comprendre concrètement les besoins et les contraintes de mes clients qui font le même choix : autonomie, temps de charge, usage à domicile ou en copropriété. Mes recommandations s'appuient sur une expérience réelle, pas seulement sur une fiche technique."
+    },
+    {
+     "t": "img",
+     "src": "jh.png",
+     "alt": "Photo de Jérémie Haquet, artisan électricien"
+    },
+    {
+     "t": "h",
+     "l": 4,
+     "html": "Soutenir, à mon échelle, l'innovation pour le climat"
+    },
+    {
+     "t": "img",
+     "src": "midipile-dvt-coubertin.jpg",
+     "alt": "Le véhicule midipile en version 1 stickée aux couleurs d'HQT Systèmes stationné devant le gymnase Coubertin à Montigny le Bretonneux"
+    },
+    {
+     "t": "p",
+     "html": "Au-delà de mon activité professionnelle, je suis <strong>sociétaire de </strong><a href=\"https://team-planet.com/fr\"><strong>Team for the Planet</strong></a>, une coopérative française qui finance et accompagne des innovations technologiques capables de réduire fortement les émissions de CO₂ dans le monde. Je suis également, à titre personnel, <strong>actionnaire de </strong><a href=\"https://www.midipile.eu/\"><strong>Midipile</strong></a>, une entreprise française (société à mission, basée en Charente) qui conçoit et fabrique des utilitaires électriques compacts pour repenser la mobilité professionnelle du quotidien."
+    },
+    {
+     "t": "p",
+     "html": "Ce sont des engagements personnels, mais ils rejoignent directement ce que je fais chaque jour sur le terrain : accompagner, à mon niveau, la transition vers l'électrique — que ce soit au volant, à travers mes investissements, ou en installant vos bornes de recharge et vos équipements électriques."
+    },
+    {
+     "t": "p",
+     "html": "En décembre 2026 et janvier 2027, je roule en midipile pour mes chantiers ! L’occasion d'alimenter Midipile en données d’utilisation et de tester le produit en conditions réelles pour moi."
+    },
+    {
+     "t": "p",
+     "html": "Ci-contre, le véhicule en version 1 stationné devant le gymnase Pierre Coubertin à Montigny le Bretonneux."
+    },
+    {
+     "t": "img",
+     "src": "logo-midipile-noir.png",
+     "alt": "logo de midipile"
+    },
+    {
+     "t": "img",
+     "src": "fougonnette-midipile-footer.png",
+     "alt": "image du véhicule Midipile"
+    },
+    {
+     "t": "img",
+     "src": "midipile-dvt-portorio.jpg",
+     "alt": "Le véhicule midipile en version 1 stickée aux couleurs d'HQT Systèmes stationné sur le parking du Porto Rio à Coignières"
+    },
+    {
+     "t": "p",
+     "html": "Ci-contre, garé sur le parking du restaurant Porto Rio de Coignières"
+    }
+   ]
+  },
+  {
+   "kind": "free",
+   "nodes": [
+    {
+     "t": "h",
+     "l": 3,
+     "html": "La formation : en continu"
+    },
+    {
+     "t": "p",
+     "html": "Les produits et protocoles évoluent."
+    },
+    {
+     "t": "p",
+     "html": "Les normes évoluent."
+    },
+    {
+     "t": "p",
+     "html": "Chez HQT Systèmes, on se forme afin de suivre et de toujours proposer les produits les plus adaptés."
+    },
+    {
+     "t": "p",
+     "html": "En 2025 : 3 formations au campus Legrand Innoval de Bagnolet (93) et 1 dans celui de Saint-Priest (69)."
+    },
+    {
+     "t": "p",
+     "html": "En 2026 : 3 habilitations électriques, 2 formations dans le centre du groupe Atlantic de Nancy (54) et encore 1 dans le centre de Lyon (69)."
+    },
+    {
+     "t": "p",
+     "html": "Mais aussi des sessions de découvertes produits : Tesla PowerWall, Delta Dore Tyxal+, <a href=\"https://www.europole.net/\">Europole</a>, SGA industries, Legrand."
+    },
+    {
+     "t": "p",
+     "html": "2027 : 2 formations sont déjà planifiées chez Atlantic à Orléans (45)."
+    },
+    {
+     "t": "img",
+     "src": "legrand-innoval-bagnolet.png",
+     "alt": "Stand de démonstration du campus de formation Legrand Innoval à Bagnolet, présentant des solutions d'équipement électrique et domotique"
+    },
+    {
+     "t": "img",
+     "src": "bandeau-led-souple-europole-shark-au-sol.jpg",
+     "alt": "Un bandeau LED souple et étanche de la gamme Shark de Europole installé au sol, à l'extérieur afin de délimiter une zone de gazon d'un chemin"
+    },
+    {
+     "t": "img",
+     "src": "batiment-europole.jpg",
+     "alt": "photo du showroom de la société Europole spécialisée dans les éclairages LED"
+    },
+    {
+     "t": "h",
+     "l": 3,
+     "html": "Le partage de connaissance"
+    },
+    {
+     "t": "p",
+     "html": "Ma vision, c’est aussi de donner envie aux jeunes. C’est important de partager ses connaissances."
+    },
+    {
+     "t": "p",
+     "html": "Ainsi, en décembre 2026, HQT Systèmes accueillera Mathéo pour 1 semaine de découverte."
+    }
+   ]
+  },
+  {
+   "kind": "free",
+   "nodes": [
+    {
+     "t": "h",
+     "l": 2,
+     "html": "On parle de nous"
+    },
+    {
+     "t": "p",
+     "html": "Le MAG Vicinois, magazine de la ville de Voisins-le-Bretonneux, présente HQT Systèmes dans la rubrique Économie de son numéro 128 (novembre 2026), sous le titre « Un électricien nouvelle génération ». L'encart revient sur le parcours de Jérémie Haquet, passé de l'automobile à l'électricité, et sur sa spécialité : les réseaux en copropriété."
+    },
+    {
+     "t": "p",
+     "html": "<a href=\"https://www.calameo.com/read/00188525412845300ee93\">Lire Le MAG Vicinois n° 128 en ligne</a>"
+    },
+    {
+     "t": "link",
+     "href": "https://images.squarespace-cdn.com/content/v1/6a31ade540a720118634aa19/c17d2f64-719c-4f7c-b25c-f2151ca8c25b/encart-le-mag-vicinois-128-hqt-systemes.jpg",
+     "nodes": [
+      {
+       "t": "img",
+       "src": "encart-le-mag-vicinois-128-hqt-systemes.jpg",
+       "alt": "Encart « Un électricien nouvelle génération » consacré à HQT Systèmes dans Le MAG Vicinois n° 128, novembre 2026"
+      }
+     ]
+    },
+    {
+     "t": "caption",
+     "html": "Le MAG Vicinois n° 128, novembre 2026. Magazine de la ville de Voisins-le-Bretonneux."
+    }
+   ]
+  },
+  {
+   "kind": "free",
+   "nodes": [
+    {
+     "t": "h",
+     "l": 2,
+     "html": "Qualifications, formations et habilitations"
+    },
+    {
+     "t": "p",
+     "html": "Le détail de mes qualifications, avec l'organisme qui les délivre et la date. Les attestations originales sont disponibles sur simple demande."
+    },
+    {
+     "t": "h",
+     "l": 3,
+     "html": "Diplôme"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "<strong>Titre professionnel Électricien d'équipement du bâtiment</strong>Ministère du Travail · niveau 3 du cadre national des certifications professionnelles · mars 2026"
+     ]
+    },
+    {
+     "t": "h",
+     "l": 3,
+     "html": "Qualification bornes de recharge"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "<strong>Qualifelec IRVE : indices 1, 2 et maintenance 1</strong>Installations jusqu'à 36 kVA (indice 1) et au-delà de 36 kVA (indice 2), maintenance des bornes · qualification probatoire attribuée le 7 juillet 2026, certificat n° 167489 valable jusqu'au 6 juillet 2027 · <a href=\"https://www.qualifelec.fr/certifmoteur/62928/1046447.pdf\">voir le certificat officiel</a>",
+      "<strong>Installateur référencé Advenir</strong>Condition pour la prime Advenir en copropriété et en collectif"
+     ]
+    },
+    {
+     "t": "h",
+     "l": 3,
+     "html": "Habilitations électriques"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "<strong>Habilitation B2V / B2, basse tension</strong>Formation Certalis (14 h), avis favorable · mars 2026 · norme NF C 18-510",
+      "<strong>Habilitation BR photovoltaïque</strong>Intervention en maintenance sur installations photovoltaïques (20 h, dont 6 h de pratique), avis favorable · mars 2026"
+     ]
+    },
+    {
+     "t": "h",
+     "l": 3,
+     "html": "Formations bornes de recharge (Legrand)"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "<strong>IRVE niveau 1 (P1)</strong>Bornes et prises non communicantes, référentiel EV Ready 1.4, mise en service et recette · Legrand, octobre 2025 (7 h)",
+      "<strong>IRVE niveau 2 (P2)</strong>Bornes communicantes en habitat collectif et tertiaire, grappes de bornes, pilotage et gestion dynamique de la puissance · Legrand, octobre 2025 (14 h)",
+      "<strong>Maintenance des bornes jusqu'à 22 kW (MA1)</strong>Maintenance préventive et curative selon la norme NF X 60-000, diagnostic et remise en service · Legrand, décembre 2025 (7 h)"
+     ]
+    },
+    {
+     "t": "h",
+     "l": 3,
+     "html": "Formations pompes à chaleur air-air (Atlantic)"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "<strong>Dimensionner et sélectionner une pompe à chaleur air/air réversible</strong>Groupe Atlantic, centre de formation de Maxéville (54) · octobre 2026",
+      "<strong>Installer et préparer la mise en service d'une pompe à chaleur air/air réversible</strong>Groupe Atlantic, centre de formation de Maxéville (54) · novembre 2026"
+     ]
+    }
+   ]
+  }
+ ]
+}

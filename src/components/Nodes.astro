@@ -1,0 +1,33 @@
+---
+import type { Node } from '../lib/content';
+import { isLed, isPlace } from '../lib/content';
+import Pic from './Pic.astro';
+import ContactForm from './ContactForm.astro';
+interface Props { nodes: Node[]; level?: number; sizes?: string }
+const { nodes, level = 3, sizes } = Astro.props;
+const H = `h${level}` as 'h3';
+---
+{nodes.map((n, i) => {
+  if (n.t === 'h') return <H set:html={n.html} />;
+  if (n.t === 'p') return isPlace(n) ? <H class="place" set:html={n.html} /> : <p set:html={n.html} />;
+  if (n.t === 'eyebrow') return <p class="label" set:html={n.html} />;
+  if (n.t === 'ul') return <ul class:list={['list', { led: n.items.every(isLed) }]}>{n.items.map((x) => <li set:html={x} />)}</ul>;
+  if (n.t === 'ol') return <ol class="steps">{n.items.map((x) => <li class:list={{ led: isLed(x) }}><div set:html={x} /></li>)}</ol>;
+  if (n.t === 'cta') return <a class:list={['btn', { alt: nodes[i - 1]?.t === 'cta' }]} href={n.href} set:html={n.html} />;
+  if (n.t === 'table') return (
+    <div class="table" tabindex="0" role="region" aria-label="Prix indicatifs et aides">
+      <table>
+        <thead><tr>{n.head.map((x) => <th scope="col" set:html={x} />)}</tr></thead>
+        <tbody>{n.rows.map((r) => <tr>{r.map((x, c) => <td data-th={n.head[c]} set:html={x} />)}</tr>)}</tbody>
+      </table>
+    </div>
+  );
+  if (n.t === 'img') {
+    const next = nodes[i + 1];
+    return <figure><Pic src={n.src} alt={n.alt} sizes={sizes} />{next?.t === 'caption' && <figcaption set:html={next.html} />}</figure>;
+  }
+  if (n.t === 'link') return <a class="figure-link" href={n.href}><Astro.self nodes={n.nodes} level={level} sizes={sizes} /></a>;
+  if (n.t === 'caption' && nodes[i - 1]?.t !== 'img') return <p class="label" set:html={n.html} />;
+  if (n.t === 'form') return <ContactForm />;
+  return null;
+})}

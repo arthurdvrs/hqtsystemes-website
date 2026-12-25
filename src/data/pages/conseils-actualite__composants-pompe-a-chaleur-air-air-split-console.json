@@ -1,0 +1,640 @@
+{
+ "slug": "conseils-actualite/composants-pompe-a-chaleur-air-air-split-console",
+ "title": "PAC air-air : de quoi se compose une installation ? | HQT Systèmes",
+ "description": "Split mural ou console ? Silentblocs, liaisons frigorifiques, condensats : tout comprendre d'une installation de pompe à chaleur air-air.",
+ "ld": [
+  {
+   "name": "PAC air-air : de quoi se compose une installation ? | HQT Systèmes",
+   "url": "https://www.hqtsystemes.fr/conseils-actualite/composants-pompe-a-chaleur-air-air-split-console",
+   "datePublished": "2026-10-24T19:59:24+0200",
+   "dateModified": "2026-10-24T20:55:08+0200",
+   "headline": "Pompe à chaleur air-air : unité extérieure, split, console… de quoi se compose une installation ?",
+   "author": "Jeremie Haquet",
+   "publisher": {
+    "name": "HQT Systèmes",
+    "logo": {
+     "@type": "ImageObject",
+     "url": "https://static1.squarespace.com/static/6a31ade540a720118634aa19/t/6a31adec40a720118634aadc/1797619759117/"
+    },
+    "@context": "http://schema.org",
+    "@type": "Organization"
+   },
+   "image": "http://static1.squarespace.com/static/6a31ade540a720118634aa19/6a9048227e2ea06ccf8cebad/6adced87bb40327d6280f5be/1792868108533/Unite-exterieure.png?format=1500w",
+   "@context": "http://schema.org",
+   "@type": "Article"
+  },
+  {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "Organization",
+     "@id": "https://www.hqtsystemes.fr/#organization",
+     "name": "HQT Systèmes",
+     "url": "https://www.hqtsystemes.fr/",
+     "logo": "https://images.squarespace-cdn.com/content/v1/6a31ade540a720118634aa19/1781640684497-MVIWLAFLVYULC2DJ2071/LogoHQTSyst%C3%A8mes_v0.png",
+     "image": "https://images.squarespace-cdn.com/content/v1/6a31ade540a720118634aa19/1781640684497-MVIWLAFLVYULC2DJ2071/LogoHQTSyst%C3%A8mes_v0.png",
+     "email": "hqt@hqtsystemes.com",
+     "telephone": "+33743538448",
+     "foundingDate": "2026",
+     "founder": {
+      "@id": "https://www.hqtsystemes.fr/#founder"
+     },
+     "description": "Électricien certifié Legrand et installateur Tesla, spécialisé en installation de bornes de recharge IRVE, climatisation réversible (PAC air-air), domotique, gestion technique du bâtiment (GTB) et infrastructures réseaux. Intervention dans les Yvelines (45 min autour de Voisins-le-Bretonneux) et en Seine-Maritime (45 min autour du Havre)",
+     "sameAs": [
+      "https://www.pagesjaunes.fr/pros/65281142",
+      "https://ringtwice.fr/fr/listworkers/535938-jeremie-h",
+      "https://fr.trustpilot.com/review/hqtsystemes.fr",
+      "https://www.linkedin.com/company/hqt-systemes/",
+      "https://www.societe.com/societe/hqt-systemes-103867735.html",
+      "https://www.google.com/maps?cid=14452813097013271619",
+      "https://www.bing.com/maps?ss=ypid.YN71C2DE08350F7DF3"
+     ],
+     "subOrganization": [
+      {
+       "@id": "https://www.hqtsystemes.fr/#agence-yvelines"
+      },
+      {
+       "@id": "https://www.hqtsystemes.fr/#agence-havre"
+      }
+     ]
+    },
+    {
+     "@type": "Person",
+     "@id": "https://www.hqtsystemes.fr/#founder",
+     "name": "Jérémie Haquet",
+     "jobTitle": "Fondateur et dirigeant",
+     "worksFor": {
+      "@id": "https://www.hqtsystemes.fr/#organization"
+     },
+     "description": "Jérémie Haquet a passé 25 ans en ingénierie automobile — logiciels de contrôle moteur, développement de véhicules électriques — avant de se former comme électricien du bâtiment et de fonder HQT Systèmes en 2026. Propriétaire d'un véhicule électrique, il est sociétaire de la coopérative climat Team for the Planet et actionnaire du fabricant de véhicules utilitaires électriques Midipile.",
+     "memberOf": {
+      "@type": "Organization",
+      "name": "Team for the Planet"
+     },
+     "hasCredential": [
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "diplôme",
+       "name": "Titre professionnel Électricien d'équipement du bâtiment",
+       "recognizedBy": {
+        "@type": "GovernmentOrganization",
+        "name": "Ministère du Travail et des Solidarités"
+       },
+       "dateCreated": "2026-03-06",
+       "educationalLevel": "Niveau 3 du cadre national des certifications professionnelles"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "formation",
+       "name": "Formation IRVE niveau 1 (P1) : bornes de recharge non communicantes, référentiel EV Ready 1.4",
+       "recognizedBy": {
+        "@type": "Organization",
+        "name": "Legrand (formation clients)",
+        "url": "https://www.legrand.fr/"
+       },
+       "dateCreated": "2025-10-21"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "formation",
+       "name": "Formation IRVE niveau 2 (P2) : bornes communicantes, habitat collectif et tertiaire, pilotage de puissance",
+       "recognizedBy": {
+        "@type": "Organization",
+        "name": "Legrand (formation clients)",
+        "url": "https://www.legrand.fr/"
+       },
+       "dateCreated": "2025-10-23"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "formation",
+       "name": "Formation maintenance des infrastructures de recharge jusqu'à 22 kW (MA1, NF X 60-000)",
+       "recognizedBy": {
+        "@type": "Organization",
+        "name": "Legrand (formation clients)",
+        "url": "https://www.legrand.fr/"
+       },
+       "dateCreated": "2025-12-12"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "formation",
+       "name": "Formation Dimensionner et sélectionner une pompe à chaleur air/air réversible (CLM1-01)",
+       "recognizedBy": {
+        "@type": "Organization",
+        "name": "Groupe Atlantic (CESC, centre de formation de Maxéville)",
+        "url": "https://www.atlantic.fr/"
+       },
+       "dateCreated": "2026-10-19"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "formation",
+       "name": "Formation Installer et préparer la mise en service d'une pompe à chaleur air/air réversible (CLM1-13)",
+       "recognizedBy": {
+        "@type": "Organization",
+        "name": "Groupe Atlantic (CESC, centre de formation de Maxéville)",
+        "url": "https://www.atlantic.fr/"
+       },
+       "dateCreated": "2026-11-05"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "habilitation",
+       "name": "Formation à l'habilitation électrique B2V / B2 basse tension (NF C 18-510)",
+       "recognizedBy": {
+        "@type": "Organization",
+        "name": "Certalis"
+       },
+       "dateCreated": "2026-03-24"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "habilitation",
+       "name": "Formation à l'habilitation électrique BR photovoltaïque (NF C 18-510)",
+       "dateCreated": "2026-03-02"
+      }
+     ]
+    },
+    {
+     "@type": "OfferCatalog",
+     "@id": "https://www.hqtsystemes.fr/#services",
+     "name": "Domaines d'expertise HQT Systèmes",
+     "itemListElement": [
+      {
+       "@type": "Offer",
+       "itemOffered": {
+        "@type": "Service",
+        "name": "Électricité & Rénovation",
+        "url": "https://www.hqtsystemes.fr/renovationsmiseauxnormes"
+       }
+      },
+      {
+       "@type": "Offer",
+       "itemOffered": {
+        "@type": "Service",
+        "name": "Infrastructures IRVE (bornes de recharge)",
+        "url": "https://www.hqtsystemes.fr/borne-de-recharge"
+       }
+      },
+      {
+       "@type": "Offer",
+       "itemOffered": {
+        "@type": "Service",
+        "name": "Domotique & Connecté",
+        "url": "https://www.hqtsystemes.fr/domoconnect"
+       }
+      },
+      {
+       "@type": "Offer",
+       "itemOffered": {
+        "@type": "Service",
+        "name": "Autoconsommation & Énergie",
+        "url": "https://www.hqtsystemes.fr/optimisation-energetique"
+       }
+      },
+      {
+       "@type": "Offer",
+       "itemOffered": {
+        "@type": "Service",
+        "name": "Infrastructures Réseaux",
+        "url": "https://www.hqtsystemes.fr/reseau"
+       }
+      },
+      {
+       "@type": "Offer",
+       "itemOffered": {
+        "@type": "Service",
+        "name": "Gestion Technique du Bâtiment (GTB)",
+        "url": "https://www.hqtsystemes.fr/gtb"
+       }
+      },
+      {
+       "@type": "Offer",
+       "itemOffered": {
+        "@type": "Service",
+        "name": "Installation de cuisines",
+        "url": "https://www.hqtsystemes.fr/autres-chantiers"
+       }
+      },
+      {
+       "@type": "Offer",
+       "itemOffered": {
+        "@type": "Service",
+        "name": "Climatisation réversible",
+        "url": "https://www.hqtsystemes.fr/climatisation-reversible-atlantic"
+       }
+      }
+     ]
+    },
+    {
+     "@type": "Electrician",
+     "@id": "https://www.hqtsystemes.fr/#agence-yvelines",
+     "name": "HQT Systèmes — Agence Yvelines",
+     "url": "https://www.hqtsystemes.fr/",
+     "parentOrganization": {
+      "@id": "https://www.hqtsystemes.fr/#organization"
+     },
+     "image": "https://images.squarespace-cdn.com/content/v1/6a31ade540a720118634aa19/1781640684497-MVIWLAFLVYULC2DJ2071/LogoHQTSyst%C3%A8mes_v0.png",
+     "description": "Électricien certifié Legrand et installateur Tesla, spécialisé en installation de bornes de recharge IRVE, climatisation réversible (PAC air-air), domotique, gestion technique du bâtiment (GTB) et infrastructures réseaux. Intervention dans les Yvelines (45 min autour de Voisins-le-Bretonneux) et en Seine-Maritime (45 min autour du Havre)",
+     "email": "hqt@hqtsystemes.com",
+     "telephone": "+33743538448",
+     "priceRange": "$$",
+     "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "2 Rue Rachel Carson",
+      "postalCode": "78960",
+      "addressLocality": "Voisins-le-Bretonneux",
+      "addressRegion": "Île-de-France",
+      "addressCountry": "FR"
+     },
+     "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 48.7630455,
+      "longitude": 2.0416964
+     },
+     "areaServed": [
+      {
+       "@type": "AdministrativeArea",
+       "name": "Yvelines"
+      },
+      {
+       "@type": "AdministrativeArea",
+       "name": "Essonne"
+      },
+      {
+       "@type": "AdministrativeArea",
+       "name": "Hauts-de-Seine"
+      }
+     ],
+     "openingHoursSpecification": {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday",
+       "Saturday"
+      ],
+      "opens": "08:00",
+      "closes": "19:00"
+     },
+     "hasCredential": [
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "certification",
+       "name": "Qualification Qualifelec IRVE indices 1, 2 et maintenance 1 (probatoire), certificat n° 167489 valable jusqu'au 06/07/2027",
+       "recognizedBy": {
+        "@type": "Organization",
+        "name": "Qualifelec",
+        "url": "https://www.qualifelec.fr/"
+       },
+       "url": "https://www.qualifelec.fr/certifmoteur/62928/1046447.pdf"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "référencement",
+       "name": "Installateur référencé Advenir (bornes de recharge)",
+       "recognizedBy": {
+        "@type": "Organization",
+        "name": "Programme Advenir (Avere-France)",
+        "url": "https://advenir.mobi/"
+       },
+       "url": "https://advenir.mobi/trouver-un-installateur/?data=HQT&postcode=78"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "certification",
+       "name": "Électricien certifié Legrand"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "certification",
+       "name": "Installateur certifié Tesla"
+      }
+     ],
+     "sameAs": [
+      "https://maps.app.goo.gl/VVk9mPWPA2rG8Exr9",
+      "https://share.google/sjsGGPWWroimJM58m",
+      "https://www.google.com/maps?cid=14452813097013271619"
+     ],
+     "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": 5,
+      "bestRating": 5,
+      "reviewCount": 26
+     },
+     "hasOfferCatalog": {
+      "@id": "https://www.hqtsystemes.fr/#services"
+     }
+    },
+    {
+     "@type": "Electrician",
+     "@id": "https://www.hqtsystemes.fr/#agence-havre",
+     "name": "HQT Systèmes — Agence Le Havre",
+     "url": "https://www.hqtsystemes.fr/",
+     "parentOrganization": {
+      "@id": "https://www.hqtsystemes.fr/#organization"
+     },
+     "image": "https://images.squarespace-cdn.com/content/v1/6a31ade540a720118634aa19/1781640684497-MVIWLAFLVYULC2DJ2071/LogoHQTSyst%C3%A8mes_v0.png",
+     "description": "Agence HQT Systèmes au Havre : électricien certifié Legrand et installateur Tesla, spécialisé en bornes de recharge IRVE, climatisation réversible (PAC air-air), domotique, GTB et infrastructures réseaux. Intervention dans un rayon de 45 minutes autour du Havre (Seine-Maritime).",
+     "email": "hqt@hqtsystemes.com",
+     "telephone": "+33743538448",
+     "priceRange": "$$",
+     "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "9 rue Louis Leprevost",
+      "postalCode": "76620",
+      "addressLocality": "Le Havre",
+      "addressRegion": "Normandie",
+      "addressCountry": "FR"
+     },
+     "areaServed": [
+      {
+       "@type": "AdministrativeArea",
+       "name": "Seine-Maritime"
+      }
+     ],
+     "openingHoursSpecification": {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday",
+       "Saturday"
+      ],
+      "opens": "08:00",
+      "closes": "19:00"
+     },
+     "hasCredential": [
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "certification",
+       "name": "Qualification Qualifelec IRVE indices 1, 2 et maintenance 1 (probatoire), certificat n° 167489 valable jusqu'au 06/07/2027",
+       "recognizedBy": {
+        "@type": "Organization",
+        "name": "Qualifelec",
+        "url": "https://www.qualifelec.fr/"
+       },
+       "url": "https://www.qualifelec.fr/certifmoteur/62928/1046447.pdf"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "référencement",
+       "name": "Installateur référencé Advenir (bornes de recharge)",
+       "recognizedBy": {
+        "@type": "Organization",
+        "name": "Programme Advenir (Avere-France)",
+        "url": "https://advenir.mobi/"
+       },
+       "url": "https://advenir.mobi/trouver-un-installateur/?data=HQT&postcode=78"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "certification",
+       "name": "Électricien certifié Legrand"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "certification",
+       "name": "Installateur certifié Tesla"
+      }
+     ],
+     "hasOfferCatalog": {
+      "@id": "https://www.hqtsystemes.fr/#services"
+     }
+    }
+   ]
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Peut-on installer une console de pompe à chaleur air-air dans des combles aménagés ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Oui, c'est même l'un des cas où elle est la plus adaptée : elle se pose en bas de mur, là où la hauteur sous rampant ne permet pas de fixer une unité murale."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Peut-on mélanger une unité murale et une console sur la même unité extérieure ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Oui, avec une unité extérieure multisplit compatible, on peut associer différents types d'unités intérieures selon les pièces."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Les silentblocs sont-ils indispensables sous une unité extérieure ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Ils sont fortement recommandés : ils limitent la transmission des vibrations au bâtiment et surélèvent l'unité pour faciliter l'écoulement de l'eau de dégivrage en hiver."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Que se passe-t-il si l'évacuation des condensats n'a pas assez de pente ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "L'eau risque de stagner, voire de déborder de l'unité intérieure. Dans ce cas, on installe une pompe de relevage, discrète, qui renvoie l'eau vers une évacuation."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Peut-on installer une climatisation réversible sans goulotte ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Oui, si les liaisons peuvent passer dans une cloison, un faux plafond ou des combles. La goulotte reste la solution la plus simple quand les liaisons doivent suivre un mur existant."
+     }
+    }
+   ]
+  }
+ ],
+ "dateText": "24 oct.",
+ "h1": "Pompe à chaleur air-air : unité extérieure, split, console… de quoi se compose une installation ?",
+ "sections": [
+  {
+   "nodes": [
+    {
+     "t": "p",
+     "html": "Une installation comprend plusieurs éléments qui travaillent ensemble : une unité extérieure, une ou plusieurs unités intérieures et les liaisons qui les relient.À cela s'ajoutent quelques détails de pose qui font toute la différence dans la durée. Voici, élément par élément, ce que vous trouverez chez vous après une installation."
+    },
+    {
+     "t": "img",
+     "src": "atlantic-takao-split.png",
+     "alt": "Unité intérieure murale de pompe à chaleur air-air Atlantic avec télécommande"
+    },
+    {
+     "t": "caption",
+     "html": "Unité intérieure murale et sa télécommande"
+    },
+    {
+     "t": "h",
+     "l": 2,
+     "html": "L'unité extérieure : le cœur du système"
+    },
+    {
+     "t": "p",
+     "html": "L'unité extérieure, souvent appelée « groupe extérieur », contient les organes principaux de la pompe à chaleur : - **le compresseur**, qui met le fluide frigorigène en circulation et en pression ; c'est lui qui consomme l'essentiel de l'électricité ; - **un échangeur à ailettes et un ventilateur**, qui captent les calories de l'air extérieur en hiver et les rejettent en été ; - **une vanne d'inversion de cycle**, qui permet à l'appareil de passer du mode chauffage au mode climatisation : c'est elle qui rend le système « réversible ». Le fluide qui circule dans le circuit est aujourd'hui le plus souvent du **R32**, un fluide à impact climatique nettement plus faible que les anciennes générations (R410A). Son emplacement se choisit avec soin : un mur ou un sol stable, une bonne circulation d'air devant le ventilateur, une distance raisonnable avec les unités intérieures et, en copropriété, l'accord de l'assemblée générale."
+    },
+    {
+     "t": "img",
+     "src": "atlantic-takao-unite-exterieure.png",
+     "alt": "Unité extérieure de pompe à chaleur air-air Atlantic au fluide R32"
+    },
+    {
+     "t": "caption",
+     "html": "Unité extérieure de pompe à chaleur air-air fonctionnant au fluide R32"
+    },
+    {
+     "t": "h",
+     "l": 2,
+     "html": "Le split mural : l'unité intérieure la plus courante"
+    },
+    {
+     "t": "p",
+     "html": "Le « split » désigne l'unité intérieure, posée en haut de mur. Elle contient un second échangeur, un ventilateur silencieux, des filtres à air à nettoyer régulièrement et des volets motorisés qui orientent le flux d'air. Un bac recueille l'eau de condensation produite en mode climatisation et en déshumidification. Une unité extérieure peut alimenter une seule unité intérieure (monosplit) ou plusieurs pièces à la fois (multisplit). Les fabricants proposent aujourd'hui des finitions variées, du blanc classique au noir mat, pour s'intégrer à tous les intérieurs. La plupart des modèles se pilotent par télécommande ou depuis une application sur smartphone."
+    },
+    {
+     "t": "img",
+     "src": "split-noir.png",
+     "alt": "Split mural de climatisation réversible Atlantic en finition noire"
+    },
+    {
+     "t": "caption",
+     "html": "Unité murale en finition noire avec sa télécommande"
+    },
+    {
+     "t": "h",
+     "l": 2,
+     "html": "La console : la bonne alternative quand le mural ne convient pas"
+    },
+    {
+     "t": "p",
+     "html": "Le split mural n'est pas toujours la meilleure option. La **console** est une unité intérieure posée en bas de mur, à la manière d'un radiateur. Elle est particulièrement adaptée : - **dans les combles et sous les rampants**, où les murs sont trop bas ou mansardés pour accueillir une unité murale ; - **sous une fenêtre ou à la place d'un ancien radiateur**, quand on veut garder les murs dégagés en hauteur ; - **dans les pièces où le chauffage est prioritaire** : l'air chaud soufflé près du sol se répartit mieux dans la pièce, alors qu'un mural le souffle depuis le haut. Les consoles se raccordent à la même unité extérieure qu'un split mural, et l'on peut combiner les deux types d'unités dans une installation multisplit, en choisissant pour chaque pièce la solution la mieux adaptée."
+    },
+    {
+     "t": "img",
+     "src": "console.png",
+     "alt": "Console de pompe à chaleur air-air Atlantic posée en bas de mur, adaptée aux combles"
+    },
+    {
+     "t": "caption",
+     "html": "Unité intérieure de type console, posée en bas de mur"
+    },
+    {
+     "t": "h",
+     "l": 2,
+     "html": "Les silentblocs : un petit détail pour un grand confort"
+    },
+    {
+     "t": "p",
+     "html": "Comme tout appareil équipé d'un compresseur et d'un ventilateur, l'unité extérieure produit des vibrations. Posée directement sur une dalle ou fixée au mur sans précaution, elle peut les transmettre au bâtiment et générer un bourdonnement à l'intérieur ou chez les voisins. C'est le rôle des **silentblocs**, ou plots antivibratiles : des supports en caoutchouc placés sous l'unité qui absorbent une grande partie de ces vibrations. Ils ont un second avantage : ils **surélèvent l'appareil**. En mode chauffage, l'unité extérieure produit de l'eau, notamment lors des cycles de dégivrage. La surélever permet à cette eau de s'évacuer librement au lieu de stagner ou de geler sous l'appareil. Pour une pose murale, on utilise des consoles de fixation munies, elles aussi, de silentblocs."
+    },
+    {
+     "t": "img",
+     "src": "unite-exterieure.png",
+     "alt": "Unité extérieure de climatisation posée sur des silentblocs antivibratiles"
+    },
+    {
+     "t": "caption",
+     "html": "Unité extérieure posée sur des plots antivibratiles en caoutchouc"
+    },
+    {
+     "t": "h",
+     "l": 2,
+     "html": "Que contient la goulotte qui relie les unités ?"
+    },
+    {
+     "t": "p",
+     "html": "La goulotte blanche qui court le long du mur ne sert pas qu'à l'esthétique : elle protège et dissimule les liaisons indispensables au fonctionnement de l'installation. On y trouve trois éléments : - **les liaisons frigorifiques** : deux tubes en cuivre, l'un de petit diamètre pour le fluide à l'état liquide, l'autre de plus gros diamètre pour le fluide à l'état gazeux. Tous deux sont gainés d'un isolant pour limiter les pertes d'énergie et éviter la condensation sur les tuyaux ; - **le câble électrique de liaison**, qui alimente l'unité intérieure et permet aux deux unités de communiquer entre elles ; - **le tuyau d'évacuation des condensats**, le plus souvent un tube annelé souple, qui évacue l'eau produite par l'unité intérieure. Il doit suivre une pente continue jusqu'à un point d'évacuation. Lorsque la pente n'est pas possible, on installe une petite pompe de relevage. La qualité de ces raccordements conditionne directement le rendement et la longévité de l'appareil : étanchéité du circuit, tirage au vide avant la mise en service, pente correcte de l'évacuation. Ces opérations sur le circuit frigorifique doivent être réalisées par un professionnel habilité à manipuler les fluides frigorigènes."
+    },
+    {
+     "t": "img",
+     "src": "split-zoom-goulotte.png",
+     "alt": "Goulotte ouverte contenant liaisons frigorifiques, câble électrique et tuyau de condensats"
+    },
+    {
+     "t": "caption",
+     "html": "Goulotte ouverte : liaisons frigorifiques isolées, câble électrique et évacuation des condensats"
+    },
+    {
+     "t": "h",
+     "l": 2,
+     "html": "Comment HQT Systèmes conçoit votre installation"
+    },
+    {
+     "t": "p",
+     "html": "Lors de la visite technique, nous choisissons avec vous le type d'unité intérieure adapté à chaque pièce (murale ou console), l'emplacement de l'unité extérieure et le cheminement des liaisons le plus discret possible. Le devis détaille chacun de ces éléments, supports antivibratiles et goulottes compris, pour qu'il n'y ait aucune surprise le jour de la pose."
+    },
+    {
+     "t": "h",
+     "l": 2,
+     "html": "Questions fréquentes"
+    },
+    {
+     "t": "p",
+     "html": "<strong>Peut-on installer une console dans des combles aménagés ?</strong>"
+    },
+    {
+     "t": "p",
+     "html": "Oui, c'est même l'un des cas où elle est la plus adaptée : elle se pose en bas de mur, là où la hauteur sous rampant ne permet pas de fixer une unité murale."
+    },
+    {
+     "t": "p",
+     "html": "<strong>Peut-on mélanger une unité murale et une console sur la même unité extérieure ?</strong>"
+    },
+    {
+     "t": "p",
+     "html": "Oui, avec une unité extérieure multisplit compatible, on peut associer différents types d'unités intérieures selon les pièces."
+    },
+    {
+     "t": "p",
+     "html": "<strong>Les silentblocs sont-ils indispensables ?</strong>"
+    },
+    {
+     "t": "p",
+     "html": "Ils sont fortement recommandés : ils limitent la transmission des vibrations au bâtiment et surélèvent l'unité pour faciliter l'écoulement de l'eau de dégivrage en hiver."
+    },
+    {
+     "t": "p",
+     "html": "<strong>Que se passe-t-il si l'évacuation des condensats n'a pas assez de pente ?</strong>"
+    },
+    {
+     "t": "p",
+     "html": "L'eau risque de stagner, voire de déborder de l'unité intérieure. Dans ce cas, on installe une pompe de relevage, discrète, qui renvoie l'eau vers une évacuation."
+    },
+    {
+     "t": "p",
+     "html": "<strong>Peut-on se passer de goulotte ?</strong>"
+    },
+    {
+     "t": "p",
+     "html": "Oui, si les liaisons peuvent passer dans une cloison, un faux plafond ou des combles. La goulotte reste la solution la plus simple quand les liaisons doivent suivre un mur existant."
+    },
+    {
+     "t": "p",
+     "html": "Unité extérieure, split mural ou console, silentblocs, liaisons protégées dans une goulotte : une pompe à chaleur air-air bien installée repose autant sur le choix des appareils que sur le soin apporté à chaque détail de pose. HQT Systèmes vous accompagne dans les Yvelines (autour de Voisins-le-Bretonneux) et en Seine-Maritime (autour du Havre) pour concevoir une installation adaptée à chaque pièce de votre logement."
+    },
+    {
+     "t": "p",
+     "html": "Plus d’infos <a href=\"/climatisation-reversible-atlantic\">ici</a>"
+    },
+    {
+     "t": "p",
+     "html": "Une question ou un projet ? Cliquez <a href=\"/contact\">ici</a>"
+    },
+    {
+     "t": "p",
+     "html": "Contactez-nous pour une visite technique !"
+    }
+   ]
+  }
+ ]
+}

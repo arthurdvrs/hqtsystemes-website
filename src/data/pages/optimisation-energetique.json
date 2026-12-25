@@ -1,0 +1,733 @@
+{
+ "slug": "optimisation-energetique",
+ "title": "Optimisation énergétique Yvelines & Le Havre | HQT Systèmes",
+ "description": "Réduisez votre consommation électrique : chauffage piloté, radiateurs connectés, suivi des consommations. Étude gratuite dans les Yvelines et au Havre.",
+ "ld": [
+  {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "Organization",
+     "@id": "https://www.hqtsystemes.fr/#organization",
+     "name": "HQT Systèmes",
+     "url": "https://www.hqtsystemes.fr/",
+     "logo": "https://images.squarespace-cdn.com/content/v1/6a31ade540a720118634aa19/1781640684497-MVIWLAFLVYULC2DJ2071/LogoHQTSyst%C3%A8mes_v0.png",
+     "image": "https://images.squarespace-cdn.com/content/v1/6a31ade540a720118634aa19/1781640684497-MVIWLAFLVYULC2DJ2071/LogoHQTSyst%C3%A8mes_v0.png",
+     "email": "hqt@hqtsystemes.com",
+     "telephone": "+33743538448",
+     "foundingDate": "2026",
+     "founder": {
+      "@id": "https://www.hqtsystemes.fr/#founder"
+     },
+     "description": "Électricien certifié Legrand et installateur Tesla, spécialisé en installation de bornes de recharge IRVE, climatisation réversible (PAC air-air), domotique, gestion technique du bâtiment (GTB) et infrastructures réseaux. Intervention dans les Yvelines (45 min autour de Voisins-le-Bretonneux) et en Seine-Maritime (45 min autour du Havre)",
+     "sameAs": [
+      "https://www.pagesjaunes.fr/pros/65281142",
+      "https://ringtwice.fr/fr/listworkers/535938-jeremie-h",
+      "https://fr.trustpilot.com/review/hqtsystemes.fr",
+      "https://www.linkedin.com/company/hqt-systemes/",
+      "https://www.societe.com/societe/hqt-systemes-103867735.html",
+      "https://www.google.com/maps?cid=14452813097013271619",
+      "https://www.bing.com/maps?ss=ypid.YN71C2DE08350F7DF3"
+     ],
+     "subOrganization": [
+      {
+       "@id": "https://www.hqtsystemes.fr/#agence-yvelines"
+      },
+      {
+       "@id": "https://www.hqtsystemes.fr/#agence-havre"
+      }
+     ]
+    },
+    {
+     "@type": "Person",
+     "@id": "https://www.hqtsystemes.fr/#founder",
+     "name": "Jérémie Haquet",
+     "jobTitle": "Fondateur et dirigeant",
+     "worksFor": {
+      "@id": "https://www.hqtsystemes.fr/#organization"
+     },
+     "description": "Jérémie Haquet a passé 25 ans en ingénierie automobile — logiciels de contrôle moteur, développement de véhicules électriques — avant de se former comme électricien du bâtiment et de fonder HQT Systèmes en 2026. Propriétaire d'un véhicule électrique, il est sociétaire de la coopérative climat Team for the Planet et actionnaire du fabricant de véhicules utilitaires électriques Midipile.",
+     "memberOf": {
+      "@type": "Organization",
+      "name": "Team for the Planet"
+     },
+     "hasCredential": [
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "diplôme",
+       "name": "Titre professionnel Électricien d'équipement du bâtiment",
+       "recognizedBy": {
+        "@type": "GovernmentOrganization",
+        "name": "Ministère du Travail et des Solidarités"
+       },
+       "dateCreated": "2026-03-06",
+       "educationalLevel": "Niveau 3 du cadre national des certifications professionnelles"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "formation",
+       "name": "Formation IRVE niveau 1 (P1) : bornes de recharge non communicantes, référentiel EV Ready 1.4",
+       "recognizedBy": {
+        "@type": "Organization",
+        "name": "Legrand (formation clients)",
+        "url": "https://www.legrand.fr/"
+       },
+       "dateCreated": "2025-10-21"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "formation",
+       "name": "Formation IRVE niveau 2 (P2) : bornes communicantes, habitat collectif et tertiaire, pilotage de puissance",
+       "recognizedBy": {
+        "@type": "Organization",
+        "name": "Legrand (formation clients)",
+        "url": "https://www.legrand.fr/"
+       },
+       "dateCreated": "2025-10-23"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "formation",
+       "name": "Formation maintenance des infrastructures de recharge jusqu'à 22 kW (MA1, NF X 60-000)",
+       "recognizedBy": {
+        "@type": "Organization",
+        "name": "Legrand (formation clients)",
+        "url": "https://www.legrand.fr/"
+       },
+       "dateCreated": "2025-12-12"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "formation",
+       "name": "Formation Dimensionner et sélectionner une pompe à chaleur air/air réversible (CLM1-01)",
+       "recognizedBy": {
+        "@type": "Organization",
+        "name": "Groupe Atlantic (CESC, centre de formation de Maxéville)",
+        "url": "https://www.atlantic.fr/"
+       },
+       "dateCreated": "2026-10-19"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "formation",
+       "name": "Formation Installer et préparer la mise en service d'une pompe à chaleur air/air réversible (CLM1-13)",
+       "recognizedBy": {
+        "@type": "Organization",
+        "name": "Groupe Atlantic (CESC, centre de formation de Maxéville)",
+        "url": "https://www.atlantic.fr/"
+       },
+       "dateCreated": "2026-11-05"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "habilitation",
+       "name": "Formation à l'habilitation électrique B2V / B2 basse tension (NF C 18-510)",
+       "recognizedBy": {
+        "@type": "Organization",
+        "name": "Certalis"
+       },
+       "dateCreated": "2026-03-24"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "habilitation",
+       "name": "Formation à l'habilitation électrique BR photovoltaïque (NF C 18-510)",
+       "dateCreated": "2026-03-02"
+      }
+     ]
+    },
+    {
+     "@type": "OfferCatalog",
+     "@id": "https://www.hqtsystemes.fr/#services",
+     "name": "Domaines d'expertise HQT Systèmes",
+     "itemListElement": [
+      {
+       "@type": "Offer",
+       "itemOffered": {
+        "@type": "Service",
+        "name": "Électricité & Rénovation",
+        "url": "https://www.hqtsystemes.fr/renovationsmiseauxnormes"
+       }
+      },
+      {
+       "@type": "Offer",
+       "itemOffered": {
+        "@type": "Service",
+        "name": "Infrastructures IRVE (bornes de recharge)",
+        "url": "https://www.hqtsystemes.fr/borne-de-recharge"
+       }
+      },
+      {
+       "@type": "Offer",
+       "itemOffered": {
+        "@type": "Service",
+        "name": "Domotique & Connecté",
+        "url": "https://www.hqtsystemes.fr/domoconnect"
+       }
+      },
+      {
+       "@type": "Offer",
+       "itemOffered": {
+        "@type": "Service",
+        "name": "Autoconsommation & Énergie",
+        "url": "https://www.hqtsystemes.fr/optimisation-energetique"
+       }
+      },
+      {
+       "@type": "Offer",
+       "itemOffered": {
+        "@type": "Service",
+        "name": "Infrastructures Réseaux",
+        "url": "https://www.hqtsystemes.fr/reseau"
+       }
+      },
+      {
+       "@type": "Offer",
+       "itemOffered": {
+        "@type": "Service",
+        "name": "Gestion Technique du Bâtiment (GTB)",
+        "url": "https://www.hqtsystemes.fr/gtb"
+       }
+      },
+      {
+       "@type": "Offer",
+       "itemOffered": {
+        "@type": "Service",
+        "name": "Installation de cuisines",
+        "url": "https://www.hqtsystemes.fr/autres-chantiers"
+       }
+      },
+      {
+       "@type": "Offer",
+       "itemOffered": {
+        "@type": "Service",
+        "name": "Climatisation réversible",
+        "url": "https://www.hqtsystemes.fr/climatisation-reversible-atlantic"
+       }
+      }
+     ]
+    },
+    {
+     "@type": "Electrician",
+     "@id": "https://www.hqtsystemes.fr/#agence-yvelines",
+     "name": "HQT Systèmes — Agence Yvelines",
+     "url": "https://www.hqtsystemes.fr/",
+     "parentOrganization": {
+      "@id": "https://www.hqtsystemes.fr/#organization"
+     },
+     "image": "https://images.squarespace-cdn.com/content/v1/6a31ade540a720118634aa19/1781640684497-MVIWLAFLVYULC2DJ2071/LogoHQTSyst%C3%A8mes_v0.png",
+     "description": "Électricien certifié Legrand et installateur Tesla, spécialisé en installation de bornes de recharge IRVE, climatisation réversible (PAC air-air), domotique, gestion technique du bâtiment (GTB) et infrastructures réseaux. Intervention dans les Yvelines (45 min autour de Voisins-le-Bretonneux) et en Seine-Maritime (45 min autour du Havre)",
+     "email": "hqt@hqtsystemes.com",
+     "telephone": "+33743538448",
+     "priceRange": "$$",
+     "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "2 Rue Rachel Carson",
+      "postalCode": "78960",
+      "addressLocality": "Voisins-le-Bretonneux",
+      "addressRegion": "Île-de-France",
+      "addressCountry": "FR"
+     },
+     "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 48.7630455,
+      "longitude": 2.0416964
+     },
+     "areaServed": [
+      {
+       "@type": "AdministrativeArea",
+       "name": "Yvelines"
+      },
+      {
+       "@type": "AdministrativeArea",
+       "name": "Essonne"
+      },
+      {
+       "@type": "AdministrativeArea",
+       "name": "Hauts-de-Seine"
+      }
+     ],
+     "openingHoursSpecification": {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday",
+       "Saturday"
+      ],
+      "opens": "08:00",
+      "closes": "19:00"
+     },
+     "hasCredential": [
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "certification",
+       "name": "Qualification Qualifelec IRVE indices 1, 2 et maintenance 1 (probatoire), certificat n° 167489 valable jusqu'au 06/07/2027",
+       "recognizedBy": {
+        "@type": "Organization",
+        "name": "Qualifelec",
+        "url": "https://www.qualifelec.fr/"
+       },
+       "url": "https://www.qualifelec.fr/certifmoteur/62928/1046447.pdf"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "référencement",
+       "name": "Installateur référencé Advenir (bornes de recharge)",
+       "recognizedBy": {
+        "@type": "Organization",
+        "name": "Programme Advenir (Avere-France)",
+        "url": "https://advenir.mobi/"
+       },
+       "url": "https://advenir.mobi/trouver-un-installateur/?data=HQT&postcode=78"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "certification",
+       "name": "Électricien certifié Legrand"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "certification",
+       "name": "Installateur certifié Tesla"
+      }
+     ],
+     "sameAs": [
+      "https://maps.app.goo.gl/VVk9mPWPA2rG8Exr9",
+      "https://share.google/sjsGGPWWroimJM58m",
+      "https://www.google.com/maps?cid=14452813097013271619"
+     ],
+     "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": 5,
+      "bestRating": 5,
+      "reviewCount": 26
+     },
+     "hasOfferCatalog": {
+      "@id": "https://www.hqtsystemes.fr/#services"
+     }
+    },
+    {
+     "@type": "Electrician",
+     "@id": "https://www.hqtsystemes.fr/#agence-havre",
+     "name": "HQT Systèmes — Agence Le Havre",
+     "url": "https://www.hqtsystemes.fr/",
+     "parentOrganization": {
+      "@id": "https://www.hqtsystemes.fr/#organization"
+     },
+     "image": "https://images.squarespace-cdn.com/content/v1/6a31ade540a720118634aa19/1781640684497-MVIWLAFLVYULC2DJ2071/LogoHQTSyst%C3%A8mes_v0.png",
+     "description": "Agence HQT Systèmes au Havre : électricien certifié Legrand et installateur Tesla, spécialisé en bornes de recharge IRVE, climatisation réversible (PAC air-air), domotique, GTB et infrastructures réseaux. Intervention dans un rayon de 45 minutes autour du Havre (Seine-Maritime).",
+     "email": "hqt@hqtsystemes.com",
+     "telephone": "+33743538448",
+     "priceRange": "$$",
+     "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "9 rue Louis Leprevost",
+      "postalCode": "76620",
+      "addressLocality": "Le Havre",
+      "addressRegion": "Normandie",
+      "addressCountry": "FR"
+     },
+     "areaServed": [
+      {
+       "@type": "AdministrativeArea",
+       "name": "Seine-Maritime"
+      }
+     ],
+     "openingHoursSpecification": {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday",
+       "Saturday"
+      ],
+      "opens": "08:00",
+      "closes": "19:00"
+     },
+     "hasCredential": [
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "certification",
+       "name": "Qualification Qualifelec IRVE indices 1, 2 et maintenance 1 (probatoire), certificat n° 167489 valable jusqu'au 06/07/2027",
+       "recognizedBy": {
+        "@type": "Organization",
+        "name": "Qualifelec",
+        "url": "https://www.qualifelec.fr/"
+       },
+       "url": "https://www.qualifelec.fr/certifmoteur/62928/1046447.pdf"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "référencement",
+       "name": "Installateur référencé Advenir (bornes de recharge)",
+       "recognizedBy": {
+        "@type": "Organization",
+        "name": "Programme Advenir (Avere-France)",
+        "url": "https://advenir.mobi/"
+       },
+       "url": "https://advenir.mobi/trouver-un-installateur/?data=HQT&postcode=78"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "certification",
+       "name": "Électricien certifié Legrand"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "certification",
+       "name": "Installateur certifié Tesla"
+      }
+     ],
+     "hasOfferCatalog": {
+      "@id": "https://www.hqtsystemes.fr/#services"
+     }
+    }
+   ]
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "@id": "https://www.hqtsystemes.fr/optimisation-energetique#faq",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Par où commencer pour réduire sa facture d'électricité ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Par le chauffage, qui est en général le premier poste de consommation, puis l'eau chaude et les appareils en veille. L'étude commence par un état des lieux de vos équipements et de vos usages."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "L'étude est-elle payante ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Non. La visite sur place et l'étude sont gratuites ; vous recevez ensuite un devis détaillé."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Faut-il remplacer tous ses radiateurs ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Pas forcément. Selon leur âge et leur type, certains radiateurs peuvent être conservés et simplement pilotés ; d'autres méritent d'être remplacés par des modèles à inertie connectés. Notre guide du radiateur électrique connecté détaille les critères de choix."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Remplacer une chaudière gaz par des radiateurs électriques, est-ce pertinent ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Cela dépend de l'isolation du logement, de sa surface et de votre façon de l'occuper. C'est l'objet de l'étude, illustrée par l'exemple présenté sur cette page. Une climatisation réversible (pompe à chaleur air-air) peut aussi être étudiée."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Peut-on suivre sa consommation au quotidien ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Oui : des compteurs installés dans le tableau électrique remontent la consommation par usage dans une application."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Combien peut-on économiser ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Il n'y a pas de chiffre valable pour tous les logements. À titre de repère, l'ADEME indique qu'un degré de moins sur la consigne de chauffage représente environ 7 % d'économie sur ce poste. L'étude chiffre les gains attendus pour votre situation."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Intervenez-vous dans ma commune ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Nous intervenons dans les Yvelines, autour de Voisins-le-Bretonneux, et au Havre et son agglomération. Pour une autre commune, contactez-nous."
+     }
+    }
+   ]
+  }
+ ],
+ "sections": [
+  {
+   "kind": "free",
+   "nodes": [
+    {
+     "t": "eyebrow",
+     "html": "Particuliers"
+    },
+    {
+     "t": "h",
+     "l": 1,
+     "html": "Optimisez votre consommation électrique"
+    },
+    {
+     "t": "p",
+     "html": "Réduisez vos factures et améliorez votre confort grâce à nos solutions pilotées et connectées."
+    },
+    {
+     "t": "p",
+     "html": "Un diagnostic précis, un échange pour bien cerner votre besoin, une étude précise et justifiée pour vous permettre des économies durables et un gain de confort."
+    },
+    {
+     "t": "cta",
+     "html": "Demander une étude gratuite",
+     "href": "/contact"
+    },
+    {
+     "t": "cta",
+     "html": "07 43 53 84 48",
+     "href": "tel:+33743538448"
+    }
+   ]
+  },
+  {
+   "kind": "free",
+   "nodes": [
+    {
+     "t": "h",
+     "l": 2,
+     "html": "Être bien chez soi"
+    },
+    {
+     "t": "p",
+     "html": "Un environnement intérieur lumineux et à la bonne température, piloté par des thermostats et contrôleurs modernes : c'est tout l'enjeu de l'optimisation énergétique."
+    },
+    {
+     "t": "p",
+     "html": "Pour aller plus loin : <a href=\"/climatisation-reversible-atlantic\">climatisation réversible</a>, <a href=\"/conseils-actualite/radiateur-electrique-connecte-guide\">radiateurs électriques connectés</a>, <a href=\"/domoconnect\">domotique</a> pour la maison et <a href=\"/gtb\">GTB</a> pour les locaux professionnels."
+    },
+    {
+     "t": "img",
+     "src": "etre-bien-chez-soit.jpg",
+     "alt": "Une femme assise dans un fauteuil lisant un livre, près d'une fenêtre avec un environnement intérieur lumineux, à la bonne température et deux thermostats ou contrôleurs de température modernes en dessous."
+    }
+   ]
+  },
+  {
+   "kind": "free",
+   "nodes": [
+    {
+     "t": "h",
+     "l": 2,
+     "html": "Les leviers pour consommer moins"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "<strong>Le chauffage, premier poste de la facture.</strong> Des radiateurs à inertie pilotés pièce par pièce, programmés selon vos horaires et abaissés pendant vos absences. Selon l'ADEME, baisser la consigne de 1 °C représente environ 7 % d'économie sur le chauffage.",
+      "<strong>L'eau chaude.</strong> Un chauffe-eau qui se déclenche en heures creuses plutôt qu'en journée.",
+      "<strong>Le suivi des consommations.</strong> Des compteurs dans le tableau électrique et une application pour voir ce que consomme chaque usage et repérer les dérives.",
+      "<strong>Les veilles et l'éclairage.</strong> Prises connectées, détecteurs de présence et éclairage LED.",
+      "<strong>Les volets.</strong> Fermés au bon moment, ils gardent la fraîcheur l'été et la chaleur l'hiver. Voir notre page <a href=\"/domoconnect\">domotique</a>."
+     ]
+    },
+    {
+     "t": "p",
+     "html": "Chaque logement est différent : c'est l'étude qui dit quels leviers valent la peine chez vous, et dans quel ordre."
+    }
+   ]
+  },
+  {
+   "kind": "free",
+   "nodes": [
+    {
+     "t": "eyebrow",
+     "html": "Cas concret"
+    },
+    {
+     "t": "h",
+     "l": 2,
+     "html": "Exemple d’étude"
+    },
+    {
+     "t": "p",
+     "html": "Ici, le besoin est de remplacer une chaudière gaz vieillissante par des radiateurs électriques."
+    },
+    {
+     "t": "h",
+     "l": 3,
+     "html": "Premier contact et visite sur place"
+    },
+    {
+     "t": "p",
+     "html": "Tout commence par un premier contact pour discuter de votre projet et votre besoin. Nous planifions un RDV pour comprendre et visualiser. Cette visite sur place permettant de faire un état de l’existant, de réfléchir aux propositions et solutions ensemble. Ici le besoin est de remplacer une chaudière gaz vieillissante par des radiateurs électriques."
+    },
+    {
+     "t": "h",
+     "l": 3,
+     "html": "Étude technique et proposition"
+    },
+    {
+     "t": "p",
+     "html": "Je rédige une première étude servant de base aux échanges techniques afin de vous proposer un devis pertinent : des radiateurs connectés, pilotables, à inertie. Je propose des solutions d'intégration en fonction des ouvrants, de l'orientation de la maison et de la destination des pièces, en jouant sur les formes pour éviter de changer l'aménagement. J'explique par où et comment je vais faire passer les câbles d'alimentation."
+    },
+    {
+     "t": "h",
+     "l": 3,
+     "html": "Visuel et devis"
+    },
+    {
+     "t": "p",
+     "html": "Je propose un visuel sur les emplacements imaginés et des radiateurs, puis un devis détaillé."
+    },
+    {
+     "t": "img",
+     "src": "calcul-des-puissances-necessaires-radiateurs-electriques.jpg",
+     "alt": "Plan d'une maison avec différentes pièces comme salon, cuisine, chambres, salles de bain, garage, et leur dimension en mètres carrés et les calculs des puissances des radiateurs électriques connectés"
+    },
+    {
+     "t": "img",
+     "src": "choix-formes-radiateurs-electriques-passage-cables.jpg",
+     "alt": "Plan d'une maison avec différentes pièces telles que salon, cuisine, chambres, salle de bain, garage, et salle d'eau. Implantation des radiateurs avec leurs formes (vertical, horizontal ou plinthes)."
+    },
+    {
+     "t": "img",
+     "src": "visualisation-emplacements-radiateurs-electriques-connectes.jpg",
+     "alt": "Plan d'une maison avec plusieurs pièces, incluant un garage, une cuisine, une salle de bain, un WC, deux chambres, un salon, une salle à manger, et un cellier/chaudière, avec des images des emplacements pour les futurs radiateurs"
+    },
+    {
+     "t": "img",
+     "src": "visuels-des-radiateurs-electriques-connectes-proposes.jpg",
+     "alt": "Photos illustrant les différents modèles de radiateurs électriques proposés"
+    }
+   ]
+  },
+  {
+   "kind": "list",
+   "nodes": [
+    {
+     "t": "p",
+     "html": "Comment nous optimisons votre installation :"
+    },
+    {
+     "t": "h",
+     "l": 2,
+     "html": "Diagnostic de consommation"
+    },
+    {
+     "t": "p",
+     "html": "Identification de vos postes les plus énergivores."
+    },
+    {
+     "t": "h",
+     "l": 2,
+     "html": "Gestion intelligente (Domotique / GTB)"
+    },
+    {
+     "t": "p",
+     "html": "Installation de modules pour piloter votre chauffage et vos éclairages à distance."
+    },
+    {
+     "t": "h",
+     "l": 2,
+     "html": "Mise aux normes et sécurisation"
+    },
+    {
+     "t": "p",
+     "html": "Remplacement de votre ancien tableau pour prévenir les surtensions et les pertes d'énergie."
+    }
+   ]
+  },
+  {
+   "kind": "free",
+   "nodes": [
+    {
+     "t": "h",
+     "l": 2,
+     "html": "Pour quels logements ?"
+    },
+    {
+     "t": "p",
+     "html": "Maison ou appartement, résidence principale ou secondaire, logement chauffé à l'électricité ou projet de remplacement d'une chaudière : l'étude part de votre installation existante et de vos habitudes. Pour les bureaux et les locaux professionnels, la démarche équivalente s'appelle la <a href=\"/gtb\">gestion technique du bâtiment (GTB)</a>."
+    },
+    {
+     "t": "h",
+     "l": 2,
+     "html": "Zone d'intervention"
+    },
+    {
+     "t": "p",
+     "html": "<strong>Yvelines</strong> : depuis Voisins-le-Bretonneux, dans un rayon d'environ 45 minutes, notamment à Voisins-le-Bretonneux, Montigny-le-Bretonneux, Guyancourt, Magny-les-Hameaux, Élancourt, Maurepas, Plaisir, Versailles et Saint-Cyr-l'École."
+    },
+    {
+     "t": "p",
+     "html": "<strong>Seine-Maritime</strong> : depuis notre agence du Havre, au Havre et dans son agglomération (Sainte-Adresse, Harfleur, Montivilliers, Gonfreville-l'Orcher…)."
+    },
+    {
+     "t": "h",
+     "l": 2,
+     "html": "Questions fréquentes"
+    },
+    {
+     "t": "h",
+     "l": 3,
+     "html": "Par où commencer pour réduire sa facture d'électricité ?"
+    },
+    {
+     "t": "p",
+     "html": "Par le chauffage, qui est en général le premier poste de consommation, puis l'eau chaude et les appareils en veille. L'étude commence par un état des lieux de vos équipements et de vos usages."
+    },
+    {
+     "t": "h",
+     "l": 3,
+     "html": "L'étude est-elle payante ?"
+    },
+    {
+     "t": "p",
+     "html": "Non. La visite sur place et l'étude sont gratuites ; vous recevez ensuite un devis détaillé."
+    },
+    {
+     "t": "h",
+     "l": 3,
+     "html": "Faut-il remplacer tous ses radiateurs ?"
+    },
+    {
+     "t": "p",
+     "html": "Pas forcément. Selon leur âge et leur type, certains radiateurs peuvent être conservés et simplement pilotés ; d'autres méritent d'être remplacés par des modèles à inertie connectés. Notre guide du <a href=\"/conseils-actualite/radiateur-electrique-connecte-guide\">radiateur électrique connecté</a> détaille les critères de choix."
+    },
+    {
+     "t": "h",
+     "l": 3,
+     "html": "Remplacer une chaudière gaz par des radiateurs électriques, est-ce pertinent ?"
+    },
+    {
+     "t": "p",
+     "html": "Cela dépend de l'isolation du logement, de sa surface et de votre façon de l'occuper. C'est l'objet de l'étude, illustrée par l'exemple présenté sur cette page. Une <a href=\"/climatisation-reversible-atlantic\">climatisation réversible</a> (pompe à chaleur air-air) peut aussi être étudiée."
+    },
+    {
+     "t": "h",
+     "l": 3,
+     "html": "Peut-on suivre sa consommation au quotidien ?"
+    },
+    {
+     "t": "p",
+     "html": "Oui : des compteurs installés dans le tableau électrique remontent la consommation par usage dans une application."
+    },
+    {
+     "t": "h",
+     "l": 3,
+     "html": "Combien peut-on économiser ?"
+    },
+    {
+     "t": "p",
+     "html": "Il n'y a pas de chiffre valable pour tous les logements. À titre de repère, l'ADEME indique qu'un degré de moins sur la consigne de chauffage représente environ 7 % d'économie sur ce poste. L'étude chiffre les gains attendus pour votre situation."
+    },
+    {
+     "t": "h",
+     "l": 3,
+     "html": "Intervenez-vous dans ma commune ?"
+    },
+    {
+     "t": "p",
+     "html": "Nous intervenons dans les Yvelines, autour de Voisins-le-Bretonneux, et au Havre et son agglomération. Pour une autre commune, <a href=\"/contact\">contactez-nous</a>."
+    }
+   ]
+  }
+ ]
+}

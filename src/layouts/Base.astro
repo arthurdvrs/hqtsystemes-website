@@ -1,0 +1,55 @@
+---
+import '@fontsource-variable/archivo/wdth.css';
+import '../styles/global.css';
+import font from '@fontsource-variable/archivo/files/archivo-latin-wdth-normal.woff2?url';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import { SITE } from '../data/site';
+import { images as ogImages } from '../lib/ld';
+interface Props { title: string; description: string; ld?: Record<string, unknown>[]; crumbs?: { name: string; path: string }[]; type?: string; image?: string; noindex?: boolean }
+const { title, description, ld = [], crumbs, type = 'website', image = '/partage-hqt-systemes.jpg', noindex } = Astro.props;
+const root = import.meta.env.BASE_URL.replace(/\/$/, '');
+const path = Astro.url.pathname.slice(root.length).replace(/\.html$/, '').replace(/\/index$|\/$/, '');
+const canonical = SITE.url + (path || '/');
+const og = new URL(image, SITE.url).href;
+const graph: unknown[] = [...ld];
+if (crumbs) graph.push({
+  '@context': 'https://schema.org', '@type': 'BreadcrumbList',
+  itemListElement: [{ name: 'Accueil', path: '/' }, ...crumbs].map((c, i) => ({ '@type': 'ListItem', position: i + 1, name: c.name, item: SITE.url + c.path })),
+});
+else if (path === '') graph.push({ '@context': 'https://schema.org', '@type': 'WebSite', '@id': `${SITE.url}/#website`, url: `${SITE.url}/`, name: SITE.name, inLanguage: 'fr-FR', publisher: { '@id': `${SITE.url}/#organization` } });
+---
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    {noindex ? <meta name="robots" content="noindex" /> : <link rel="canonical" href={canonical} />}
+    <meta name="theme-color" content="#ffffff" />
+    <link rel="icon" href="/favicon.png" type="image/png" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="sitemap" href="/sitemap-index.xml" />
+    <link rel="preload" href={font} as="font" type="font/woff2" crossorigin />
+    <meta property="og:site_name" content={SITE.name} />
+    <meta property="og:locale" content="fr_FR" />
+    <meta property="og:type" content={type} />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:image" content={og} />
+    <meta name="twitter:card" content="summary_large_image" />
+    <script is:inline>document.documentElement.classList.add('js')</script>
+    {graph.map((g) => <script is:inline type="application/ld+json" set:html={ogImages(JSON.stringify(g)).replace(/</g, '\\u003c')} />)}
+  </head>
+  <body>
+    <a class="skip" href="#page">Passer au contenu</a>
+    <Header path={path || '/'} />
+    <main id="page"><slot /></main>
+    <Footer />
+    <script>
+      import '../scripts/ui';
+    </script>
+  </body>
+</html>

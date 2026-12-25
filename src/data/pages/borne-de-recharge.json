@@ -1,0 +1,961 @@
+{
+ "slug": "borne-de-recharge",
+ "title": "Borne de recharge IRVE Yvelines & Le Havre | HQT Systèmes",
+ "description": "Installateur Qualifelec IRVE à Voisins-le-Bretonneux et au Havre : bornes de recharge maison et copropriété, étude gratuite, prime Advenir jusqu'à 1 000 €.",
+ "ld": [
+  {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "Organization",
+     "@id": "https://www.hqtsystemes.fr/#organization",
+     "name": "HQT Systèmes",
+     "url": "https://www.hqtsystemes.fr/",
+     "logo": "https://images.squarespace-cdn.com/content/v1/6a31ade540a720118634aa19/1781640684497-MVIWLAFLVYULC2DJ2071/LogoHQTSyst%C3%A8mes_v0.png",
+     "image": "https://images.squarespace-cdn.com/content/v1/6a31ade540a720118634aa19/1781640684497-MVIWLAFLVYULC2DJ2071/LogoHQTSyst%C3%A8mes_v0.png",
+     "email": "hqt@hqtsystemes.com",
+     "telephone": "+33743538448",
+     "foundingDate": "2026",
+     "founder": {
+      "@id": "https://www.hqtsystemes.fr/#founder"
+     },
+     "description": "Électricien certifié Legrand et installateur Tesla, spécialisé en installation de bornes de recharge IRVE, climatisation réversible (PAC air-air), domotique, gestion technique du bâtiment (GTB) et infrastructures réseaux. Intervention dans les Yvelines (45 min autour de Voisins-le-Bretonneux) et en Seine-Maritime (45 min autour du Havre)",
+     "sameAs": [
+      "https://www.pagesjaunes.fr/pros/65281142",
+      "https://ringtwice.fr/fr/listworkers/535938-jeremie-h",
+      "https://fr.trustpilot.com/review/hqtsystemes.fr",
+      "https://www.linkedin.com/company/hqt-systemes/",
+      "https://www.societe.com/societe/hqt-systemes-103867735.html",
+      "https://www.google.com/maps?cid=14452813097013271619",
+      "https://www.bing.com/maps?ss=ypid.YN71C2DE08350F7DF3"
+     ],
+     "subOrganization": [
+      {
+       "@id": "https://www.hqtsystemes.fr/#agence-yvelines"
+      },
+      {
+       "@id": "https://www.hqtsystemes.fr/#agence-havre"
+      }
+     ]
+    },
+    {
+     "@type": "Person",
+     "@id": "https://www.hqtsystemes.fr/#founder",
+     "name": "Jérémie Haquet",
+     "jobTitle": "Fondateur et dirigeant",
+     "worksFor": {
+      "@id": "https://www.hqtsystemes.fr/#organization"
+     },
+     "description": "Jérémie Haquet a passé 25 ans en ingénierie automobile — logiciels de contrôle moteur, développement de véhicules électriques — avant de se former comme électricien du bâtiment et de fonder HQT Systèmes en 2026. Propriétaire d'un véhicule électrique, il est sociétaire de la coopérative climat Team for the Planet et actionnaire du fabricant de véhicules utilitaires électriques Midipile.",
+     "memberOf": {
+      "@type": "Organization",
+      "name": "Team for the Planet"
+     },
+     "hasCredential": [
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "diplôme",
+       "name": "Titre professionnel Électricien d'équipement du bâtiment",
+       "recognizedBy": {
+        "@type": "GovernmentOrganization",
+        "name": "Ministère du Travail et des Solidarités"
+       },
+       "dateCreated": "2026-03-06",
+       "educationalLevel": "Niveau 3 du cadre national des certifications professionnelles"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "formation",
+       "name": "Formation IRVE niveau 1 (P1) : bornes de recharge non communicantes, référentiel EV Ready 1.4",
+       "recognizedBy": {
+        "@type": "Organization",
+        "name": "Legrand (formation clients)",
+        "url": "https://www.legrand.fr/"
+       },
+       "dateCreated": "2025-10-21"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "formation",
+       "name": "Formation IRVE niveau 2 (P2) : bornes communicantes, habitat collectif et tertiaire, pilotage de puissance",
+       "recognizedBy": {
+        "@type": "Organization",
+        "name": "Legrand (formation clients)",
+        "url": "https://www.legrand.fr/"
+       },
+       "dateCreated": "2025-10-23"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "formation",
+       "name": "Formation maintenance des infrastructures de recharge jusqu'à 22 kW (MA1, NF X 60-000)",
+       "recognizedBy": {
+        "@type": "Organization",
+        "name": "Legrand (formation clients)",
+        "url": "https://www.legrand.fr/"
+       },
+       "dateCreated": "2025-12-12"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "formation",
+       "name": "Formation Dimensionner et sélectionner une pompe à chaleur air/air réversible (CLM1-01)",
+       "recognizedBy": {
+        "@type": "Organization",
+        "name": "Groupe Atlantic (CESC, centre de formation de Maxéville)",
+        "url": "https://www.atlantic.fr/"
+       },
+       "dateCreated": "2026-10-19"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "formation",
+       "name": "Formation Installer et préparer la mise en service d'une pompe à chaleur air/air réversible (CLM1-13)",
+       "recognizedBy": {
+        "@type": "Organization",
+        "name": "Groupe Atlantic (CESC, centre de formation de Maxéville)",
+        "url": "https://www.atlantic.fr/"
+       },
+       "dateCreated": "2026-11-05"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "habilitation",
+       "name": "Formation à l'habilitation électrique B2V / B2 basse tension (NF C 18-510)",
+       "recognizedBy": {
+        "@type": "Organization",
+        "name": "Certalis"
+       },
+       "dateCreated": "2026-03-24"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "habilitation",
+       "name": "Formation à l'habilitation électrique BR photovoltaïque (NF C 18-510)",
+       "dateCreated": "2026-03-02"
+      }
+     ]
+    },
+    {
+     "@type": "OfferCatalog",
+     "@id": "https://www.hqtsystemes.fr/#services",
+     "name": "Domaines d'expertise HQT Systèmes",
+     "itemListElement": [
+      {
+       "@type": "Offer",
+       "itemOffered": {
+        "@type": "Service",
+        "name": "Électricité & Rénovation",
+        "url": "https://www.hqtsystemes.fr/renovationsmiseauxnormes"
+       }
+      },
+      {
+       "@type": "Offer",
+       "itemOffered": {
+        "@type": "Service",
+        "name": "Infrastructures IRVE (bornes de recharge)",
+        "url": "https://www.hqtsystemes.fr/borne-de-recharge"
+       }
+      },
+      {
+       "@type": "Offer",
+       "itemOffered": {
+        "@type": "Service",
+        "name": "Domotique & Connecté",
+        "url": "https://www.hqtsystemes.fr/domoconnect"
+       }
+      },
+      {
+       "@type": "Offer",
+       "itemOffered": {
+        "@type": "Service",
+        "name": "Autoconsommation & Énergie",
+        "url": "https://www.hqtsystemes.fr/optimisation-energetique"
+       }
+      },
+      {
+       "@type": "Offer",
+       "itemOffered": {
+        "@type": "Service",
+        "name": "Infrastructures Réseaux",
+        "url": "https://www.hqtsystemes.fr/reseau"
+       }
+      },
+      {
+       "@type": "Offer",
+       "itemOffered": {
+        "@type": "Service",
+        "name": "Gestion Technique du Bâtiment (GTB)",
+        "url": "https://www.hqtsystemes.fr/gtb"
+       }
+      },
+      {
+       "@type": "Offer",
+       "itemOffered": {
+        "@type": "Service",
+        "name": "Installation de cuisines",
+        "url": "https://www.hqtsystemes.fr/autres-chantiers"
+       }
+      },
+      {
+       "@type": "Offer",
+       "itemOffered": {
+        "@type": "Service",
+        "name": "Climatisation réversible",
+        "url": "https://www.hqtsystemes.fr/climatisation-reversible-atlantic"
+       }
+      }
+     ]
+    },
+    {
+     "@type": "Electrician",
+     "@id": "https://www.hqtsystemes.fr/#agence-yvelines",
+     "name": "HQT Systèmes — Agence Yvelines",
+     "url": "https://www.hqtsystemes.fr/",
+     "parentOrganization": {
+      "@id": "https://www.hqtsystemes.fr/#organization"
+     },
+     "image": "https://images.squarespace-cdn.com/content/v1/6a31ade540a720118634aa19/1781640684497-MVIWLAFLVYULC2DJ2071/LogoHQTSyst%C3%A8mes_v0.png",
+     "description": "Électricien certifié Legrand et installateur Tesla, spécialisé en installation de bornes de recharge IRVE, climatisation réversible (PAC air-air), domotique, gestion technique du bâtiment (GTB) et infrastructures réseaux. Intervention dans les Yvelines (45 min autour de Voisins-le-Bretonneux) et en Seine-Maritime (45 min autour du Havre)",
+     "email": "hqt@hqtsystemes.com",
+     "telephone": "+33743538448",
+     "priceRange": "$$",
+     "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "2 Rue Rachel Carson",
+      "postalCode": "78960",
+      "addressLocality": "Voisins-le-Bretonneux",
+      "addressRegion": "Île-de-France",
+      "addressCountry": "FR"
+     },
+     "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 48.7630455,
+      "longitude": 2.0416964
+     },
+     "areaServed": [
+      {
+       "@type": "AdministrativeArea",
+       "name": "Yvelines"
+      },
+      {
+       "@type": "AdministrativeArea",
+       "name": "Essonne"
+      },
+      {
+       "@type": "AdministrativeArea",
+       "name": "Hauts-de-Seine"
+      }
+     ],
+     "openingHoursSpecification": {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday",
+       "Saturday"
+      ],
+      "opens": "08:00",
+      "closes": "19:00"
+     },
+     "hasCredential": [
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "certification",
+       "name": "Qualification Qualifelec IRVE indices 1, 2 et maintenance 1 (probatoire), certificat n° 167489 valable jusqu'au 06/07/2027",
+       "recognizedBy": {
+        "@type": "Organization",
+        "name": "Qualifelec",
+        "url": "https://www.qualifelec.fr/"
+       },
+       "url": "https://www.qualifelec.fr/certifmoteur/62928/1046447.pdf"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "référencement",
+       "name": "Installateur référencé Advenir (bornes de recharge)",
+       "recognizedBy": {
+        "@type": "Organization",
+        "name": "Programme Advenir (Avere-France)",
+        "url": "https://advenir.mobi/"
+       },
+       "url": "https://advenir.mobi/trouver-un-installateur/?data=HQT&postcode=78"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "certification",
+       "name": "Électricien certifié Legrand"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "certification",
+       "name": "Installateur certifié Tesla"
+      }
+     ],
+     "sameAs": [
+      "https://maps.app.goo.gl/VVk9mPWPA2rG8Exr9",
+      "https://share.google/sjsGGPWWroimJM58m",
+      "https://www.google.com/maps?cid=14452813097013271619"
+     ],
+     "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": 5,
+      "bestRating": 5,
+      "reviewCount": 26
+     },
+     "hasOfferCatalog": {
+      "@id": "https://www.hqtsystemes.fr/#services"
+     }
+    },
+    {
+     "@type": "Electrician",
+     "@id": "https://www.hqtsystemes.fr/#agence-havre",
+     "name": "HQT Systèmes — Agence Le Havre",
+     "url": "https://www.hqtsystemes.fr/",
+     "parentOrganization": {
+      "@id": "https://www.hqtsystemes.fr/#organization"
+     },
+     "image": "https://images.squarespace-cdn.com/content/v1/6a31ade540a720118634aa19/1781640684497-MVIWLAFLVYULC2DJ2071/LogoHQTSyst%C3%A8mes_v0.png",
+     "description": "Agence HQT Systèmes au Havre : électricien certifié Legrand et installateur Tesla, spécialisé en bornes de recharge IRVE, climatisation réversible (PAC air-air), domotique, GTB et infrastructures réseaux. Intervention dans un rayon de 45 minutes autour du Havre (Seine-Maritime).",
+     "email": "hqt@hqtsystemes.com",
+     "telephone": "+33743538448",
+     "priceRange": "$$",
+     "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "9 rue Louis Leprevost",
+      "postalCode": "76620",
+      "addressLocality": "Le Havre",
+      "addressRegion": "Normandie",
+      "addressCountry": "FR"
+     },
+     "areaServed": [
+      {
+       "@type": "AdministrativeArea",
+       "name": "Seine-Maritime"
+      }
+     ],
+     "openingHoursSpecification": {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday",
+       "Saturday"
+      ],
+      "opens": "08:00",
+      "closes": "19:00"
+     },
+     "hasCredential": [
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "certification",
+       "name": "Qualification Qualifelec IRVE indices 1, 2 et maintenance 1 (probatoire), certificat n° 167489 valable jusqu'au 06/07/2027",
+       "recognizedBy": {
+        "@type": "Organization",
+        "name": "Qualifelec",
+        "url": "https://www.qualifelec.fr/"
+       },
+       "url": "https://www.qualifelec.fr/certifmoteur/62928/1046447.pdf"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "référencement",
+       "name": "Installateur référencé Advenir (bornes de recharge)",
+       "recognizedBy": {
+        "@type": "Organization",
+        "name": "Programme Advenir (Avere-France)",
+        "url": "https://advenir.mobi/"
+       },
+       "url": "https://advenir.mobi/trouver-un-installateur/?data=HQT&postcode=78"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "certification",
+       "name": "Électricien certifié Legrand"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "certification",
+       "name": "Installateur certifié Tesla"
+      }
+     ],
+     "hasOfferCatalog": {
+      "@id": "https://www.hqtsystemes.fr/#services"
+     }
+    }
+   ]
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Pourquoi choisir une borne de recharge plutôt qu'une prise ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Au-delà du niveau de puissance/courant maxi lié au matériel : 8 à 10 A pour une prise EF standard, 14 à 16 A pour une prise renforcée type Green'Up Access ou 32 A pour une borne 7,4 kW monophasée type Green'Up Home, il peut y avoir plusieurs éléments de choix : d'abord, votre besoin, c'est-à-dire quelle distance parcourez-vous chaque jour et de quel type de véhicule disposez-vous. Ensuite, il peut y avoir un besoin de pilotage dynamique, natif avec une borne et nécessitant des matériels supplémentaires avec une prise renforcée (un système de délestage). Enfin, il peut tout simplement y avoir une anticipation : vous pouvez disposer actuellement d'un véhicule hybride ne nécessitant pas une borne mais en vouloir une dès maintenant pour préparer l'arrivée de votre VE, ou encore, en copropriété, bénéficier de la prime Advenir (jusqu'à 1 000 € HT)."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Existe-t-il des aides pour l'installation d'un point de charge ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Oui. En 2026, il existe deux dispositifs principaux : la TVA réduite à 5,5 % sur l'installation d'une borne à domicile, et la prime Advenir pour les bornes en copropriété et dans le collectif. En revanche, le crédit d'impôt de 500 € a pris fin le 31/12/2025 pour les particuliers : il n'est plus disponible en 2026."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Qui a droit à la TVA à 5,5 % ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Propriétaires, bailleurs, locataires et syndics, dès lors que la borne est installée à domicile par un professionnel certifié IRVE, comme HQT Systèmes. Le taux réduit s'applique directement sur la facture d'installation : aucune démarche n'est à faire de votre côté. À noter : le taux de 5,5 % concerne les bornes de recharge ; une prise renforcée (type Green'Up Access) reste au taux de 10 %."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Qu'est-ce que la prime Advenir ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Une subvention pour les bornes en copropriété et dans le collectif : jusqu'à 1 000 € HT par point de charge individuel, dans la limite de 50 % du coût, et jusqu'à 12 500 € HT pour l'infrastructure collective, pour les projets votés en assemblée générale à compter du 1er avril 2026. Pour en bénéficier, il existe une liste de critères ; Advenir met à disposition un simulateur pour vérifier votre éligibilité."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Un particulier en maison a-t-il droit à une prime ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "En maison individuelle, l'avantage principal en 2026 est la TVA à 5,5 %. Les primes Advenir concernent la copropriété et le collectif."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Les aides sont-elles cumulables ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Oui : en copropriété, la TVA à 5,5 % se cumule avec la prime Advenir."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Comment connaitre mon temps de charge ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Selon votre installation (prise, prise renforcée ou borne) mais également la marque et le modèle de votre véhicule, le temps de charge pourra varier. Le site internet Automobile Propre a développé un simulateur vous permettant d'accéder à toutes les informations de durées comparatives."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Quel est le coût d'une installation ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Pour l'installation d'une borne en maison, il faut compter 1500 € TTC environ. Ce tarif est applicable lorsque le compteur Linky est câblé ou à proximité, lorsque la distance entre le tableau électrique et l'emplacement de la borne est proche. Pour l'installation d'une borne en copropriété, il faut compter 2500 € TTC environ pour l'installateur (passage du Consuel inclus) et 400 € TTC pour Enedis. En copropriété, le budget est plus important car il faudra monter un coffret dédié au compteur et au tableau électrique, en plus de la borne. En revanche, la prime Advenir viendra vous aider."
+     }
+    }
+   ]
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "Service",
+   "@id": "https://www.hqtsystemes.fr/borne-de-recharge#service",
+   "name": "Installation de bornes de recharge IRVE dans les Yvelines et au Havre",
+   "serviceType": "Installation de borne de recharge pour véhicule électrique",
+   "url": "https://www.hqtsystemes.fr/borne-de-recharge",
+   "description": "Installation et maintenance de bornes de recharge et de prises renforcées pour véhicules électriques, en maison, en copropriété et en entreprise, par un électricien certifié Qualifelec IRVE et référencé Advenir.",
+   "provider": {
+    "@type": "Electrician",
+    "name": "HQT Systèmes",
+    "url": "https://www.hqtsystemes.fr/",
+    "telephone": "+33743538448",
+    "address": {
+     "@type": "PostalAddress",
+     "streetAddress": "2 rue Rachel Carson",
+     "postalCode": "78960",
+     "addressLocality": "Voisins-le-Bretonneux",
+     "addressCountry": "FR"
+    }
+   },
+   "areaServed": [
+    {
+     "@type": "AdministrativeArea",
+     "name": "Yvelines"
+    },
+    {
+     "@type": "AdministrativeArea",
+     "name": "Essonne"
+    },
+    {
+     "@type": "AdministrativeArea",
+     "name": "Hauts-de-Seine"
+    },
+    {
+     "@type": "AdministrativeArea",
+     "name": "Seine-Maritime"
+    },
+    {
+     "@type": "City",
+     "name": "Voisins-le-Bretonneux"
+    },
+    {
+     "@type": "City",
+     "name": "Le Havre"
+    }
+   ],
+   "offers": [
+    {
+     "@type": "Offer",
+     "name": "Borne de recharge en maison (tableau et Linky proches)",
+     "priceSpecification": {
+      "@type": "PriceSpecification",
+      "price": 1500,
+      "priceCurrency": "EUR",
+      "valueAddedTaxIncluded": true
+     }
+    },
+    {
+     "@type": "Offer",
+     "name": "Borne de recharge en copropriété (installateur, Consuel inclus, hors raccordement Enedis)",
+     "priceSpecification": {
+      "@type": "PriceSpecification",
+      "price": 2500,
+      "priceCurrency": "EUR",
+      "valueAddedTaxIncluded": true
+     }
+    }
+   ]
+  }
+ ],
+ "sections": [
+  {
+   "kind": "free",
+   "nodes": [
+    {
+     "t": "eyebrow",
+     "html": "Particuliers, Professionnels &amp; Copropriété"
+    },
+    {
+     "t": "h",
+     "l": 1,
+     "html": "Installation de bornes de recharge IRVE dans les Yvelines et au Havre"
+    },
+    {
+     "t": "p",
+     "html": "Rechargez votre véhicule électrique en toute sécurité. Installateur certifié Qualifelec IRVE basé à Voisins-le-Bretonneux, avec une agence au Havre, HQT Systèmes vous accompagne du choix de la solution jusqu'à la mise en service, en maison, en copropriété ou en entreprise."
+    },
+    {
+     "t": "cta",
+     "html": "Demander une étude gratuite",
+     "href": "/contact"
+    },
+    {
+     "t": "cta",
+     "html": "07 43 53 84 48",
+     "href": "tel:+33743538448"
+    }
+   ]
+  },
+  {
+   "kind": "free",
+   "nodes": [
+    {
+     "t": "h",
+     "l": 2,
+     "html": "Prise renforcée ou borne : quelle solution choisir ?"
+    },
+    {
+     "t": "p",
+     "html": "Pour recharger son véhicule électrique, il existe plusieurs solutions. Il est important de bien comprendre votre besoin, le type de véhicule, les contraintes liées à votre installation et vos envies"
+    },
+    {
+     "t": "img",
+     "src": "logo-legrand-expert-recharge.png",
+     "alt": "image du logo Expert de la recharge des véhicules électriques de Legrand"
+    },
+    {
+     "t": "img",
+     "src": "un-comparatif-des-durees-de-recharge-en-fonction-du-type-de-point-de-c.png",
+     "alt": "Une présentation expliquant le fonctionnement de la recharge électrique de véhicules, avec trois options de prises et leur puissance respectives, accompagnée de graphiques comparant la puissance maximale et la durée de charge en fonction des différentes prises."
+    }
+   ]
+  },
+  {
+   "kind": "free",
+   "nodes": [
+    {
+     "t": "h",
+     "l": 3,
+     "html": "L'installation ne se résume pas à choisir une borne"
+    },
+    {
+     "t": "p",
+     "html": "Il faut aussi vérifier :"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "La qualité de votre installation actuelle : impédance de terre, protections en place, espace disponible dans votre tableau.",
+      "Si les câbles de Télé Information Client ou l'information HC/HP sont présents.",
+      "Le cheminement possible entre votre tableau et la borne.",
+      "La disponibilité ou non d'une connexion internet."
+     ]
+    },
+    {
+     "t": "p",
+     "html": "Cet inventaire sera discuté ensemble lors du RDV de devis. Tout est possible, quelle que soit la configuration de votre habitation : il existe une solution adaptée !"
+    },
+    {
+     "t": "p",
+     "html": "En copropriété, découvrez nos réalisations de <a href=\"/points-de-charge\">points de charge</a>. Pour recharger aux heures creuses et suivre vos consommations, voir aussi notre page <a href=\"/optimisation-energetique\">optimisation énergétique</a>. En entreprise, les bornes peuvent être suivies avec la <a href=\"/gtb\">GTB</a> du bâtiment. Vous habitez Saint-Quentin-en-Yvelines ? Voir notre page <a href=\"/borne-de-recharge-voisins-le-bretonneux\">borne de recharge à Voisins-le-Bretonneux</a>."
+    },
+    {
+     "t": "eyebrow",
+     "html": "Bien choisir sa solution"
+    },
+    {
+     "t": "img",
+     "src": "interfaces-connexion-borne.png",
+     "alt": "Détails des interfaces possibles pour une bornes de recharge : cable TIC, cable HC/HP, ethernet, wifi, câbles de puissance. Synoptique d'installation."
+    }
+   ]
+  },
+  {
+   "kind": "free",
+   "nodes": [
+    {
+     "t": "h",
+     "l": 2,
+     "html": "Nos réalisations de bornes de recharge"
+    },
+    {
+     "t": "p",
+     "html": "Quelques installations réalisées par HQT Systèmes, en maison et en copropriété."
+    },
+    {
+     "t": "img",
+     "src": "borne-et-coffret-en-copro.jpg",
+     "alt": "Borne de recharge Legrand Green'Up Home et coffret de comptage dans un parking de copropriété à Voisins-le-Bretonneux"
+    },
+    {
+     "t": "caption",
+     "html": "<strong>Copropriété à Voisins-le-Bretonneux</strong>Coffret de comptage Legrand Green'Up et borne Green'Up Home (prises T2S et domestique) sur le réseau électrique du parking."
+    },
+    {
+     "t": "img",
+     "src": "greenupaccess-soliroc.jpg",
+     "alt": "Prise renforcée Legrand Green'Up Access encastrée et verrouillable installée chez un particulier à Voisins-le-Bretonneux"
+    },
+    {
+     "t": "caption",
+     "html": "<strong>Maison à Voisins-le-Bretonneux</strong>Prise renforcée Legrand Green'Up Access 3,7 kW, version encastrée métallique avec verrouillage."
+    },
+    {
+     "t": "img",
+     "src": "borne-de-recharge-cave.jpg",
+     "alt": "Borne de recharge Legrand Green'Up Home installée à l'entrée d'une cave à Bazoches-sur-Guyonne"
+    },
+    {
+     "t": "caption",
+     "html": "<strong>Maison à Bazoches-sur-Guyonne</strong>Borne Green'Up Home installée discrètement dans la cave, avec un boîtier de simulation de la télé-information Linky."
+    },
+    {
+     "t": "p",
+     "html": "Autres chantiers : borne en copropriété au Havre câblée sur le tableau de l'appartement, prise Green'Up Access à Croissy-sur-Seine… <a href=\"/points-de-charge\">Voir toutes nos installations de points de charge</a>."
+    },
+    {
+     "t": "h",
+     "l": 2,
+     "html": "Zone d'intervention"
+    },
+    {
+     "t": "p",
+     "html": "<strong>Yvelines</strong> : depuis Voisins-le-Bretonneux, dans un rayon d'environ 45 minutes, notamment à Voisins-le-Bretonneux, Montigny-le-Bretonneux, Guyancourt, Magny-les-Hameaux, Élancourt, Maurepas, Plaisir, Versailles et Saint-Cyr-l'École. Voir notre page <a href=\"/borne-de-recharge-voisins-le-bretonneux\">borne de recharge à Voisins-le-Bretonneux et Saint-Quentin-en-Yvelines</a>."
+    },
+    {
+     "t": "p",
+     "html": "<strong>Seine-Maritime</strong> : depuis notre agence du Havre, au Havre et dans son agglomération (Sainte-Adresse, Harfleur, Montivilliers, Gonfreville-l'Orcher…)."
+    },
+    {
+     "t": "h",
+     "l": 2,
+     "html": "Prix indicatifs et aides en 2026"
+    },
+    {
+     "t": "table",
+     "head": [
+      "Situation",
+      "Budget indicatif",
+      "Aide"
+     ],
+     "rows": [
+      [
+       "Borne en maison, tableau et Linky proches",
+       "environ 1 500 € TTC",
+       "TVA à 5,5 % sur facture"
+      ],
+      [
+       "Borne en copropriété (installateur, Consuel inclus)",
+       "environ 2 500 € TTC + 400 € TTC Enedis",
+       "TVA à 5,5 % + prime Advenir jusqu'à 1 000 € HT par point de charge (50 % du coût maximum)"
+      ],
+      [
+       "Prise renforcée",
+       "sur devis",
+       "TVA à 10 %"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "html": "Le crédit d'impôt de 500 € pour les particuliers a pris fin le 31/12/2025. Le prix exact dépend surtout de la distance entre votre tableau et la borne : il est fixé après la visite technique."
+    },
+    {
+     "t": "h",
+     "l": 3,
+     "html": "Matériel posé"
+    },
+    {
+     "t": "p",
+     "html": "Legrand (bornes Green'Up Home, prises renforcées Green'Up Access, coffrets Green'Up) et Tesla."
+    },
+    {
+     "t": "h",
+     "l": 3,
+     "html": "Qualifications"
+    },
+    {
+     "t": "p",
+     "html": "Qualification Qualifelec IRVE indices 1, 2 et maintenance (période probatoire, certificat n° 167489 valable jusqu'au 6 juillet 2027, <a href=\"https://www.qualifelec.fr/certifmoteur/62928/1046447.pdf\">voir le certificat</a>) et installateur référencé Advenir. Formations Legrand IRVE niveaux 1 et 2 et maintenance des bornes jusqu'à 22 kW, habilitation électrique B2V basse tension. <a href=\"/about\">Voir toutes mes qualifications</a>."
+    }
+   ]
+  },
+  {
+   "kind": "free",
+   "nodes": [
+    {
+     "t": "eyebrow",
+     "html": "Bien comprendre"
+    },
+    {
+     "t": "h",
+     "l": 2,
+     "html": "Pilotage de la borne : Linky, heures creuses et connexion"
+    },
+    {
+     "t": "h",
+     "l": 3,
+     "html": "La télé-information client"
+    },
+    {
+     "t": "p",
+     "html": "Elle va permettre à la borne de ne consommer que la fraction de puissance disponible instantanément. En cas de non-disponibilité de ce câble, cette fonctionnalité reste possible, mais uniquement par l'ajout d'une mesure du courant dans le tableau électrique."
+    },
+    {
+     "t": "p",
+     "html": "L'intérêt : pouvoir conserver un abonnement électrique à puissance contenue, sans risquer une disjonction."
+    },
+    {
+     "t": "h",
+     "l": 3,
+     "html": "La connexion à internet"
+    },
+    {
+     "t": "p",
+     "html": "À privilégier en Ethernet plutôt qu'en Wi-Fi si possible. Elle permet de piloter la borne : plages horaires, activation, désactivation, mesure d'énergie, de puissance… Elle permet aussi de se passer de l'information filaire HC/HP."
+    },
+    {
+     "t": "h",
+     "l": 3,
+     "html": "Le contact Heures Creuses / Heures Pleines"
+    },
+    {
+     "t": "p",
+     "html": "Il permet d'activer la borne sur l'information Heures Creuses."
+    }
+   ]
+  },
+  {
+   "kind": "free",
+   "nodes": [
+    {
+     "t": "eyebrow",
+     "html": "Questions fréquentes"
+    },
+    {
+     "t": "h",
+     "l": 3,
+     "html": "FAQ - Les questions courantes"
+    },
+    {
+     "t": "h",
+     "l": 4,
+     "html": "Pourquoi choisir une borne de recharge plutôt qu’une prise ?"
+    },
+    {
+     "t": "p",
+     "html": "Au-delà du niveau de puissance/courant maxi lié au matériel : 8 à 10 A pour une prise EF standard, 14 à 16 A pour une prise renforcée type Green’Up Access ou 32 A pour une borne 7,4 kW monophasée type Green’Up Home,"
+    },
+    {
+     "t": "p",
+     "html": "Il peut y avoir plusieurs éléments de choix :"
+    },
+    {
+     "t": "p",
+     "html": "d’abord, votre besoin; c’est à dire quelle distance parcourez vous chaque jour ? De quel type de véhicule disposez vous ?"
+    },
+    {
+     "t": "p",
+     "html": "Ensuite, il peut y avoir un besoin de pilotage dynamique, natif avec une borne et nécessitant des matériels supplémentaires avec une prise renforcée : un système de délestage."
+    },
+    {
+     "t": "p",
+     "html": "Enfin, il peut tout simplement y avoir une anticipation. Vous pouvez disposer actuellement d’un véhicule hybride ne nécessitant pas une borne mais en vouloir une dès maintenant pour préparer l’arrivée de votre VE ou encore, en copropriété, bénéficier de la prime Advenir (jusqu’à 1 000 € HT)."
+    },
+    {
+     "t": "h",
+     "l": 4,
+     "html": "Existe-t-il des aides pour l’installation d’un point de charge ?"
+    },
+    {
+     "t": "p",
+     "html": "Oui. En 2026, il existe deux dispositifs principaux : la TVA réduite à 5,5 % sur l’installation d’une borne à domicile, et la prime Advenir pour les bornes en copropriété et dans le collectif."
+    },
+    {
+     "t": "p",
+     "html": "En revanche, le crédit d’impôt de 500 € a pris fin le 31/12/2025 pour les particuliers : il n’est plus disponible en 2026."
+    },
+    {
+     "t": "h",
+     "l": 4,
+     "html": "Qui a droit à la TVA à 5,5 % ?"
+    },
+    {
+     "t": "p",
+     "html": "Propriétaires, bailleurs, locataires et syndics, dès lors que la borne est installée à domicile par un professionnel certifié IRVE, comme HQT Systèmes."
+    },
+    {
+     "t": "p",
+     "html": "Le taux réduit s’applique directement sur la facture d’installation : aucune démarche n’est à faire de votre côté."
+    },
+    {
+     "t": "p",
+     "html": "À noter : le taux de 5,5 % concerne les bornes de recharge. Une prise renforcée (type Green’Up Access) reste au taux de 10 %."
+    },
+    {
+     "t": "h",
+     "l": 4,
+     "html": "Qu’est-ce que la prime Advenir ?"
+    },
+    {
+     "t": "p",
+     "html": "Une subvention pour les bornes en copropriété et dans le collectif :"
+    },
+    {
+     "t": "p",
+     "html": "– jusqu’à 1 000 € HT par point de charge individuel, dans la limite de 50 % du coût ;"
+    },
+    {
+     "t": "p",
+     "html": "– jusqu’à 12 500 € HT pour l’infrastructure collective, pour les projets votés en assemblée générale à compter du 1ᵉʳ avril 2026."
+    },
+    {
+     "t": "p",
+     "html": "Attention, pour en bénéficier, il existe une liste de critères. Advenir a mis à disposition un simulateur pour vérifier votre éligibilité, <a href=\"https://advenir.mobi/je-definis-mon-projet/\"><strong>ici</strong></a><strong>.</strong>"
+    },
+    {
+     "t": "h",
+     "l": 4,
+     "html": "Un particulier en maison a-t-il droit à une prime ?"
+    },
+    {
+     "t": "p",
+     "html": "En maison individuelle, l’avantage principal en 2026 est la TVA à 5,5 %. Les primes Advenir concernent la copropriété et le collectif."
+    },
+    {
+     "t": "h",
+     "l": 4,
+     "html": "Les aides sont-elles cumulables ?"
+    },
+    {
+     "t": "p",
+     "html": "Oui : en copropriété, la TVA à 5,5 % se cumule avec la prime Advenir."
+    },
+    {
+     "t": "h",
+     "l": 4,
+     "html": "Comment connaitre mon temps de charge ?"
+    },
+    {
+     "t": "p",
+     "html": "Selon votre installation : prise, prise renforcée ou borne mais également la marque et le modèle de votre véhicule, le temps de charge pourra varier."
+    },
+    {
+     "t": "p",
+     "html": "Le site internet <strong>Automobile Propre</strong> a développé un simulateur vous permettant d’accéder à toutes les informations de durées comparatives. C’est <a href=\"https://www.automobile-propre.com/simulateur-temps-de-recharge-voiture-electrique/\"><strong>ici</strong></a>."
+    },
+    {
+     "t": "h",
+     "l": 4,
+     "html": "Quel est le coût d’une installation ?"
+    },
+    {
+     "t": "p",
+     "html": "Pour l’installation d’une borne en maison, il faut compter 1500 € TTC environ. Ce tarif est applicable lorsque le compteur Linky est câblé ou à proximité, lorsque la distance entre le tableau électrique et l’emplacement de la borne est proche."
+    },
+    {
+     "t": "p",
+     "html": "Pour l’installation d’une borne en copropriété, il faut compter 2500 € TTC environ pour l’installateur (passage du Consuel inclus) et 400 € TTC pour Enedis. En copropriété, le budget est plus important car il faudra monter un coffret dédié au compteur et au tableau électrique, en plus de la borne. En revanche, la prime advenir viendra vous aider."
+    }
+   ]
+  },
+  {
+   "kind": "list",
+   "nodes": [
+    {
+     "t": "p",
+     "html": "Notre accompagnement sur-mesure :"
+    },
+    {
+     "t": "h",
+     "l": 2,
+     "html": "Conseil et Dimensionnement"
+    },
+    {
+     "t": "p",
+     "html": "Analyse de votre installation électrique actuelle et recommandation de la puissance adaptée (7,4 kW, 11 kW, 22 kW) selon votre véhicule et vos habitudes de conduite."
+    },
+    {
+     "t": "h",
+     "l": 2,
+     "html": "Installation Certifiée IRVE"
+    },
+    {
+     "t": "p",
+     "html": "Une pose réalisée dans le strict respect des normes en vigueur."
+    },
+    {
+     "t": "h",
+     "l": 2,
+     "html": "Prime Advenir"
+    },
+    {
+     "t": "p",
+     "html": "Grâce à notre certification Qualifelec IRVE et notre référencement Advenir, vous pourrez, selon votre installation, bénéficier de la prime Advenir pour réduire le coût de votre projet."
+    }
+   ]
+  },
+  {
+   "kind": "free",
+   "nodes": [
+    {
+     "t": "reviews",
+     "id": "25705550"
+    }
+   ]
+  }
+ ]
+}

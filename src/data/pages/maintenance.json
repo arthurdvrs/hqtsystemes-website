@@ -1,0 +1,637 @@
+{
+ "slug": "maintenance",
+ "title": "Dépannage électrique 7j/7 Yvelines & Le Havre | HQT Systèmes",
+ "description": "HQT Systèmes assure la maintenance et le dépannage électrique des particuliers, professionnels et copropriétés, dans les Yvelines et autour du Havre.",
+ "ld": [
+  {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "Organization",
+     "@id": "https://www.hqtsystemes.fr/#organization",
+     "name": "HQT Systèmes",
+     "url": "https://www.hqtsystemes.fr/",
+     "logo": "https://images.squarespace-cdn.com/content/v1/6a31ade540a720118634aa19/1781640684497-MVIWLAFLVYULC2DJ2071/LogoHQTSyst%C3%A8mes_v0.png",
+     "image": "https://images.squarespace-cdn.com/content/v1/6a31ade540a720118634aa19/1781640684497-MVIWLAFLVYULC2DJ2071/LogoHQTSyst%C3%A8mes_v0.png",
+     "email": "hqt@hqtsystemes.com",
+     "telephone": "+33743538448",
+     "foundingDate": "2026",
+     "founder": {
+      "@id": "https://www.hqtsystemes.fr/#founder"
+     },
+     "description": "Électricien certifié Legrand et installateur Tesla, spécialisé en installation de bornes de recharge IRVE, climatisation réversible (PAC air-air), domotique, gestion technique du bâtiment (GTB) et infrastructures réseaux. Intervention dans les Yvelines (45 min autour de Voisins-le-Bretonneux) et en Seine-Maritime (45 min autour du Havre)",
+     "sameAs": [
+      "https://www.pagesjaunes.fr/pros/65281142",
+      "https://ringtwice.fr/fr/listworkers/535938-jeremie-h",
+      "https://fr.trustpilot.com/review/hqtsystemes.fr",
+      "https://www.linkedin.com/company/hqt-systemes/",
+      "https://www.societe.com/societe/hqt-systemes-103867735.html",
+      "https://www.google.com/maps?cid=14452813097013271619",
+      "https://www.bing.com/maps?ss=ypid.YN71C2DE08350F7DF3"
+     ],
+     "subOrganization": [
+      {
+       "@id": "https://www.hqtsystemes.fr/#agence-yvelines"
+      },
+      {
+       "@id": "https://www.hqtsystemes.fr/#agence-havre"
+      }
+     ]
+    },
+    {
+     "@type": "Person",
+     "@id": "https://www.hqtsystemes.fr/#founder",
+     "name": "Jérémie Haquet",
+     "jobTitle": "Fondateur et dirigeant",
+     "worksFor": {
+      "@id": "https://www.hqtsystemes.fr/#organization"
+     },
+     "description": "Jérémie Haquet a passé 25 ans en ingénierie automobile — logiciels de contrôle moteur, développement de véhicules électriques — avant de se former comme électricien du bâtiment et de fonder HQT Systèmes en 2026. Propriétaire d'un véhicule électrique, il est sociétaire de la coopérative climat Team for the Planet et actionnaire du fabricant de véhicules utilitaires électriques Midipile.",
+     "memberOf": {
+      "@type": "Organization",
+      "name": "Team for the Planet"
+     },
+     "hasCredential": [
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "diplôme",
+       "name": "Titre professionnel Électricien d'équipement du bâtiment",
+       "recognizedBy": {
+        "@type": "GovernmentOrganization",
+        "name": "Ministère du Travail et des Solidarités"
+       },
+       "dateCreated": "2026-03-06",
+       "educationalLevel": "Niveau 3 du cadre national des certifications professionnelles"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "formation",
+       "name": "Formation IRVE niveau 1 (P1) : bornes de recharge non communicantes, référentiel EV Ready 1.4",
+       "recognizedBy": {
+        "@type": "Organization",
+        "name": "Legrand (formation clients)",
+        "url": "https://www.legrand.fr/"
+       },
+       "dateCreated": "2025-10-21"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "formation",
+       "name": "Formation IRVE niveau 2 (P2) : bornes communicantes, habitat collectif et tertiaire, pilotage de puissance",
+       "recognizedBy": {
+        "@type": "Organization",
+        "name": "Legrand (formation clients)",
+        "url": "https://www.legrand.fr/"
+       },
+       "dateCreated": "2025-10-23"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "formation",
+       "name": "Formation maintenance des infrastructures de recharge jusqu'à 22 kW (MA1, NF X 60-000)",
+       "recognizedBy": {
+        "@type": "Organization",
+        "name": "Legrand (formation clients)",
+        "url": "https://www.legrand.fr/"
+       },
+       "dateCreated": "2025-12-12"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "formation",
+       "name": "Formation Dimensionner et sélectionner une pompe à chaleur air/air réversible (CLM1-01)",
+       "recognizedBy": {
+        "@type": "Organization",
+        "name": "Groupe Atlantic (CESC, centre de formation de Maxéville)",
+        "url": "https://www.atlantic.fr/"
+       },
+       "dateCreated": "2026-10-19"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "formation",
+       "name": "Formation Installer et préparer la mise en service d'une pompe à chaleur air/air réversible (CLM1-13)",
+       "recognizedBy": {
+        "@type": "Organization",
+        "name": "Groupe Atlantic (CESC, centre de formation de Maxéville)",
+        "url": "https://www.atlantic.fr/"
+       },
+       "dateCreated": "2026-11-05"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "habilitation",
+       "name": "Formation à l'habilitation électrique B2V / B2 basse tension (NF C 18-510)",
+       "recognizedBy": {
+        "@type": "Organization",
+        "name": "Certalis"
+       },
+       "dateCreated": "2026-03-24"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "habilitation",
+       "name": "Formation à l'habilitation électrique BR photovoltaïque (NF C 18-510)",
+       "dateCreated": "2026-03-02"
+      }
+     ]
+    },
+    {
+     "@type": "OfferCatalog",
+     "@id": "https://www.hqtsystemes.fr/#services",
+     "name": "Domaines d'expertise HQT Systèmes",
+     "itemListElement": [
+      {
+       "@type": "Offer",
+       "itemOffered": {
+        "@type": "Service",
+        "name": "Électricité & Rénovation",
+        "url": "https://www.hqtsystemes.fr/renovationsmiseauxnormes"
+       }
+      },
+      {
+       "@type": "Offer",
+       "itemOffered": {
+        "@type": "Service",
+        "name": "Infrastructures IRVE (bornes de recharge)",
+        "url": "https://www.hqtsystemes.fr/borne-de-recharge"
+       }
+      },
+      {
+       "@type": "Offer",
+       "itemOffered": {
+        "@type": "Service",
+        "name": "Domotique & Connecté",
+        "url": "https://www.hqtsystemes.fr/domoconnect"
+       }
+      },
+      {
+       "@type": "Offer",
+       "itemOffered": {
+        "@type": "Service",
+        "name": "Autoconsommation & Énergie",
+        "url": "https://www.hqtsystemes.fr/optimisation-energetique"
+       }
+      },
+      {
+       "@type": "Offer",
+       "itemOffered": {
+        "@type": "Service",
+        "name": "Infrastructures Réseaux",
+        "url": "https://www.hqtsystemes.fr/reseau"
+       }
+      },
+      {
+       "@type": "Offer",
+       "itemOffered": {
+        "@type": "Service",
+        "name": "Gestion Technique du Bâtiment (GTB)",
+        "url": "https://www.hqtsystemes.fr/gtb"
+       }
+      },
+      {
+       "@type": "Offer",
+       "itemOffered": {
+        "@type": "Service",
+        "name": "Installation de cuisines",
+        "url": "https://www.hqtsystemes.fr/autres-chantiers"
+       }
+      },
+      {
+       "@type": "Offer",
+       "itemOffered": {
+        "@type": "Service",
+        "name": "Climatisation réversible",
+        "url": "https://www.hqtsystemes.fr/climatisation-reversible-atlantic"
+       }
+      }
+     ]
+    },
+    {
+     "@type": "Electrician",
+     "@id": "https://www.hqtsystemes.fr/#agence-yvelines",
+     "name": "HQT Systèmes — Agence Yvelines",
+     "url": "https://www.hqtsystemes.fr/",
+     "parentOrganization": {
+      "@id": "https://www.hqtsystemes.fr/#organization"
+     },
+     "image": "https://images.squarespace-cdn.com/content/v1/6a31ade540a720118634aa19/1781640684497-MVIWLAFLVYULC2DJ2071/LogoHQTSyst%C3%A8mes_v0.png",
+     "description": "Électricien certifié Legrand et installateur Tesla, spécialisé en installation de bornes de recharge IRVE, climatisation réversible (PAC air-air), domotique, gestion technique du bâtiment (GTB) et infrastructures réseaux. Intervention dans les Yvelines (45 min autour de Voisins-le-Bretonneux) et en Seine-Maritime (45 min autour du Havre)",
+     "email": "hqt@hqtsystemes.com",
+     "telephone": "+33743538448",
+     "priceRange": "$$",
+     "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "2 Rue Rachel Carson",
+      "postalCode": "78960",
+      "addressLocality": "Voisins-le-Bretonneux",
+      "addressRegion": "Île-de-France",
+      "addressCountry": "FR"
+     },
+     "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 48.7630455,
+      "longitude": 2.0416964
+     },
+     "areaServed": [
+      {
+       "@type": "AdministrativeArea",
+       "name": "Yvelines"
+      },
+      {
+       "@type": "AdministrativeArea",
+       "name": "Essonne"
+      },
+      {
+       "@type": "AdministrativeArea",
+       "name": "Hauts-de-Seine"
+      }
+     ],
+     "openingHoursSpecification": {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday",
+       "Saturday"
+      ],
+      "opens": "08:00",
+      "closes": "19:00"
+     },
+     "hasCredential": [
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "certification",
+       "name": "Qualification Qualifelec IRVE indices 1, 2 et maintenance 1 (probatoire), certificat n° 167489 valable jusqu'au 06/07/2027",
+       "recognizedBy": {
+        "@type": "Organization",
+        "name": "Qualifelec",
+        "url": "https://www.qualifelec.fr/"
+       },
+       "url": "https://www.qualifelec.fr/certifmoteur/62928/1046447.pdf"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "référencement",
+       "name": "Installateur référencé Advenir (bornes de recharge)",
+       "recognizedBy": {
+        "@type": "Organization",
+        "name": "Programme Advenir (Avere-France)",
+        "url": "https://advenir.mobi/"
+       },
+       "url": "https://advenir.mobi/trouver-un-installateur/?data=HQT&postcode=78"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "certification",
+       "name": "Électricien certifié Legrand"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "certification",
+       "name": "Installateur certifié Tesla"
+      }
+     ],
+     "sameAs": [
+      "https://maps.app.goo.gl/VVk9mPWPA2rG8Exr9",
+      "https://share.google/sjsGGPWWroimJM58m",
+      "https://www.google.com/maps?cid=14452813097013271619"
+     ],
+     "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": 5,
+      "bestRating": 5,
+      "reviewCount": 26
+     },
+     "hasOfferCatalog": {
+      "@id": "https://www.hqtsystemes.fr/#services"
+     }
+    },
+    {
+     "@type": "Electrician",
+     "@id": "https://www.hqtsystemes.fr/#agence-havre",
+     "name": "HQT Systèmes — Agence Le Havre",
+     "url": "https://www.hqtsystemes.fr/",
+     "parentOrganization": {
+      "@id": "https://www.hqtsystemes.fr/#organization"
+     },
+     "image": "https://images.squarespace-cdn.com/content/v1/6a31ade540a720118634aa19/1781640684497-MVIWLAFLVYULC2DJ2071/LogoHQTSyst%C3%A8mes_v0.png",
+     "description": "Agence HQT Systèmes au Havre : électricien certifié Legrand et installateur Tesla, spécialisé en bornes de recharge IRVE, climatisation réversible (PAC air-air), domotique, GTB et infrastructures réseaux. Intervention dans un rayon de 45 minutes autour du Havre (Seine-Maritime).",
+     "email": "hqt@hqtsystemes.com",
+     "telephone": "+33743538448",
+     "priceRange": "$$",
+     "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "9 rue Louis Leprevost",
+      "postalCode": "76620",
+      "addressLocality": "Le Havre",
+      "addressRegion": "Normandie",
+      "addressCountry": "FR"
+     },
+     "areaServed": [
+      {
+       "@type": "AdministrativeArea",
+       "name": "Seine-Maritime"
+      }
+     ],
+     "openingHoursSpecification": {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday",
+       "Saturday"
+      ],
+      "opens": "08:00",
+      "closes": "19:00"
+     },
+     "hasCredential": [
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "certification",
+       "name": "Qualification Qualifelec IRVE indices 1, 2 et maintenance 1 (probatoire), certificat n° 167489 valable jusqu'au 06/07/2027",
+       "recognizedBy": {
+        "@type": "Organization",
+        "name": "Qualifelec",
+        "url": "https://www.qualifelec.fr/"
+       },
+       "url": "https://www.qualifelec.fr/certifmoteur/62928/1046447.pdf"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "référencement",
+       "name": "Installateur référencé Advenir (bornes de recharge)",
+       "recognizedBy": {
+        "@type": "Organization",
+        "name": "Programme Advenir (Avere-France)",
+        "url": "https://advenir.mobi/"
+       },
+       "url": "https://advenir.mobi/trouver-un-installateur/?data=HQT&postcode=78"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "certification",
+       "name": "Électricien certifié Legrand"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "certification",
+       "name": "Installateur certifié Tesla"
+      }
+     ],
+     "hasOfferCatalog": {
+      "@id": "https://www.hqtsystemes.fr/#services"
+     }
+    }
+   ]
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Que comprend une visite de maintenance préventive ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Le contrôle des tableaux, le resserrage des connexions, le test des différentiels et des organes de sécurité, la vérification de l'éclairage de sécurité et des parties communes. Le contenu exact et la fréquence des visites sont définis avec vous selon le bâtiment."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Proposez-vous des contrats d'entretien ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Oui, pour les copropriétés et les locaux professionnels. Le contrat précise les équipements suivis, le nombre de visites par an et les modalités de dépannage."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Mes locaux doivent-ils être vérifiés chaque année ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Oui, si vous employez des salariés : la vérification périodique des installations électriques est annuelle, réalisée par un organisme accrédité ou une personne qualifiée. Elle peut passer à 2 ans si le rapport précédent ne comporte aucune observation. Nous pouvons réaliser les travaux pour lever les observations du rapport."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Faut-il entretenir une borne de recharge ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Oui, un contrôle régulier est conseillé : état du câble et du connecteur, serrage des connexions, test du différentiel et, pour les bornes connectées, mises à jour logicielles. Voir notre page borne de recharge."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Et pour la climatisation ou la GTB ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "L'entretien d'une climatisation réversible est détaillé sur notre page climatisation. Une GTB se suit aussi dans la durée : alertes, réglages et mises à jour. Voir notre page GTB."
+     }
+    }
+   ]
+  }
+ ],
+ "sections": [
+  {
+   "kind": "free",
+   "nodes": [
+    {
+     "t": "eyebrow",
+     "html": "Particuliers - Professionels - Copropriétés"
+    },
+    {
+     "t": "h",
+     "l": 1,
+     "html": "Maintenance et Dépannage Électrique"
+    },
+    {
+     "t": "p",
+     "html": "Assurez la pérennité et la sécurité de vos infrastructures. HQT Systèmes propose des contrats d'entretien sur-mesure et des interventions rapides pour les copropriétés et les locaux professionnels dans les Yvelines et au Havre."
+    },
+    {
+     "t": "img",
+     "src": "unsplash-image-ijksskfeqrm.jpg",
+     "alt": "Une main tient un smartphone affichant une application de contrôle de serrures intelligentes, près d'une serrure connectée fixée à une porte."
+    },
+    {
+     "t": "eyebrow",
+     "html": "Supervision &amp; sécurité connectée"
+    },
+    {
+     "t": "cta",
+     "html": "Demander une étude gratuite",
+     "href": "/contact"
+    },
+    {
+     "t": "cta",
+     "html": "07 43 53 84 48",
+     "href": "tel:+33743538448"
+    }
+   ]
+  },
+  {
+   "kind": "free",
+   "nodes": [
+    {
+     "t": "h",
+     "l": 2,
+     "html": "La maintenance dépend de votre bâtiment"
+    },
+    {
+     "t": "p",
+     "html": "Copropriété, bureaux, commerce, cabinet ou maison : les installations n'ont ni le même usage, ni les mêmes obligations. Une bonne maintenance commence par un état des lieux."
+    },
+    {
+     "t": "p",
+     "html": "<strong>Lors de la première visite, nous vérifions :</strong>"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Le tableau électrique : état général, serrage des connexions, traces d'échauffement, repérage des circuits.",
+      "Les protections : déclenchement des différentiels et calibre des disjoncteurs adapté aux câbles.",
+      "La mise à la terre et les liaisons équipotentielles.",
+      "L'éclairage de sécurité (BAES) et l'éclairage des parties communes.",
+      "Les équipements raccordés : bornes de recharge, climatisation, ventilation, contrôle d'accès."
+     ]
+    },
+    {
+     "t": "p",
+     "html": "Nous définissons ensuite ensemble les priorités : ce qui relève de la sécurité, de la conformité ou du confort."
+    },
+    {
+     "t": "h",
+     "l": 2,
+     "html": "Bien comprendre : vos obligations"
+    },
+    {
+     "t": "h",
+     "l": 3,
+     "html": "Locaux professionnels"
+    },
+    {
+     "t": "p",
+     "html": "Dès qu'il emploie des salariés, l'employeur doit faire vérifier les installations électriques chaque année, par un organisme accrédité ou une personne qualifiée. L'intervalle peut passer à 2 ans si le rapport précédent ne comporte aucune observation. Les anomalies relevées doivent ensuite être corrigées."
+    },
+    {
+     "t": "h",
+     "l": 3,
+     "html": "Copropriétés"
+    },
+    {
+     "t": "p",
+     "html": "Les installations des parties communes (éclairage, minuteries, portes et contrôle d'accès, colonnes électriques) relèvent du syndicat des copropriétaires. Un entretien régulier limite les pannes, sécurise les occupants et prépare l'arrivée des <a href=\"/borne-de-recharge\">bornes de recharge</a>."
+    },
+    {
+     "t": "h",
+     "l": 3,
+     "html": "Éclairage de sécurité (BAES)"
+    },
+    {
+     "t": "p",
+     "html": "Les blocs autonomes d'éclairage de sécurité doivent rester opérationnels en cas de coupure. Ils sont testés régulièrement et les vérifications sont consignées dans le registre de sécurité."
+    },
+    {
+     "t": "h",
+     "l": 2,
+     "html": "Questions fréquentes"
+    },
+    {
+     "t": "h",
+     "l": 3,
+     "html": "Que comprend une visite de maintenance préventive ?"
+    },
+    {
+     "t": "p",
+     "html": "Le contrôle des tableaux, le resserrage des connexions, le test des différentiels et des organes de sécurité, la vérification de l'éclairage de sécurité et des parties communes. Le contenu exact et la fréquence des visites sont définis avec vous selon le bâtiment."
+    },
+    {
+     "t": "h",
+     "l": 3,
+     "html": "Proposez-vous des contrats d'entretien ?"
+    },
+    {
+     "t": "p",
+     "html": "Oui, pour les copropriétés et les locaux professionnels. Le contrat précise les équipements suivis, le nombre de visites par an et les modalités de dépannage."
+    },
+    {
+     "t": "h",
+     "l": 3,
+     "html": "Mes locaux doivent-ils être vérifiés chaque année ?"
+    },
+    {
+     "t": "p",
+     "html": "Oui, si vous employez des salariés : la vérification périodique des installations électriques est annuelle, réalisée par un organisme accrédité ou une personne qualifiée. Elle peut passer à 2 ans si le rapport précédent ne comporte aucune observation. Nous pouvons réaliser les travaux pour lever les observations du rapport."
+    },
+    {
+     "t": "h",
+     "l": 3,
+     "html": "Faut-il entretenir une borne de recharge ?"
+    },
+    {
+     "t": "p",
+     "html": "Oui, un contrôle régulier est conseillé : état du câble et du connecteur, serrage des connexions, test du différentiel et, pour les bornes connectées, mises à jour logicielles. Voir notre <a href=\"/borne-de-recharge\">page borne de recharge</a>."
+    },
+    {
+     "t": "h",
+     "l": 3,
+     "html": "Et pour la climatisation ou la GTB ?"
+    },
+    {
+     "t": "p",
+     "html": "L'entretien d'une climatisation réversible est détaillé sur notre <a href=\"/climatisation-reversible-atlantic\">page climatisation</a>. Une GTB se suit aussi dans la durée : alertes, réglages et mises à jour. Voir notre <a href=\"/gtb\">page GTB</a>."
+    },
+    {
+     "t": "h",
+     "l": 2,
+     "html": "Zone d'intervention"
+    },
+    {
+     "t": "p",
+     "html": "HQT Systèmes assure la maintenance et le dépannage électrique des copropriétés, des locaux professionnels et des particuliers dans les Yvelines (Saint-Quentin-en-Yvelines, Versailles), l'Essonne et les Hauts-de-Seine, ainsi qu'au Havre et en Seine-Maritime. <a href=\"/contact\">Demandez votre étude gratuite</a>."
+    }
+   ]
+  },
+  {
+   "kind": "list",
+   "nodes": [
+    {
+     "t": "p",
+     "html": "Notre engagement pour votre tranquillité :"
+    },
+    {
+     "t": "h",
+     "l": 2,
+     "html": "Maintenance Préventive"
+    },
+    {
+     "t": "p",
+     "html": "Visites de contrôle régulières, resserrage des connexions, vérification des tableaux des parties communes et test des organes de sécurité pour éviter les pannes."
+    },
+    {
+     "t": "h",
+     "l": 2,
+     "html": "Dépannage Réactif"
+    },
+    {
+     "t": "p",
+     "html": "Intervention rapide pour diagnostiquer et réparer vos pannes électriques, coupures de courant, dysfonctionnements d'éclairage ou de contrôle d'accès."
+    },
+    {
+     "t": "h",
+     "l": 2,
+     "html": "Conformité et Suivi"
+    },
+    {
+     "t": "p",
+     "html": "Accompagnement dans le respect des obligations légales (vérifications périodiques, blocs de secours BAES) et mise à jour rigoureuse de vos carnets d'entretien."
+    }
+   ]
+  }
+ ]
+}

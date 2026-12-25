@@ -1,0 +1,580 @@
+{
+ "slug": "conseils-actualite/climatisation-reversible-et-pompe-a-chaleur-air-air-est-ce-la-meme-chose",
+ "title": "Climatisation réversible ou PAC air-air ? | HQT Systèmes",
+ "description": "Climatisation réversible ou pompe à chaleur air-air : sont-ce les mêmes appareils ? HQT Systèmes vous explique tout, à Voisins-le-Bretonneux et au Havre.",
+ "ld": [
+  {
+   "name": "Climatisation réversible ou PAC air-air ? | HQT Systèmes",
+   "url": "https://www.hqtsystemes.fr/conseils-actualite/climatisation-reversible-et-pompe-a-chaleur-air-air-est-ce-la-meme-chose",
+   "datePublished": "2026-09-06T06:14:23+0200",
+   "dateModified": "2026-11-11T12:42:20+0100",
+   "headline": "Climatisation réversible et pompe à chaleur air-air : est-ce la même chose ?",
+   "author": "Jeremie Haquet",
+   "publisher": {
+    "name": "HQT Systèmes",
+    "logo": {
+     "@type": "ImageObject",
+     "url": "https://static1.squarespace.com/static/6a31ade540a720118634aa19/t/6a31adec40a720118634aadc/1797619759117/"
+    },
+    "@context": "http://schema.org",
+    "@type": "Organization"
+   },
+   "image": "http://static1.squarespace.com/static/6a31ade540a720118634aa19/6a9048227e2ea06ccf8cebad/6a9ce3bc83dd80245ecf958f/1794397340007/Confort-climatisation.png?format=1500w",
+   "@context": "http://schema.org",
+   "@type": "Article"
+  },
+  {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "Organization",
+     "@id": "https://www.hqtsystemes.fr/#organization",
+     "name": "HQT Systèmes",
+     "url": "https://www.hqtsystemes.fr/",
+     "logo": "https://images.squarespace-cdn.com/content/v1/6a31ade540a720118634aa19/1781640684497-MVIWLAFLVYULC2DJ2071/LogoHQTSyst%C3%A8mes_v0.png",
+     "image": "https://images.squarespace-cdn.com/content/v1/6a31ade540a720118634aa19/1781640684497-MVIWLAFLVYULC2DJ2071/LogoHQTSyst%C3%A8mes_v0.png",
+     "email": "hqt@hqtsystemes.com",
+     "telephone": "+33743538448",
+     "foundingDate": "2026",
+     "founder": {
+      "@id": "https://www.hqtsystemes.fr/#founder"
+     },
+     "description": "Électricien certifié Legrand et installateur Tesla, spécialisé en installation de bornes de recharge IRVE, climatisation réversible (PAC air-air), domotique, gestion technique du bâtiment (GTB) et infrastructures réseaux. Intervention dans les Yvelines (45 min autour de Voisins-le-Bretonneux) et en Seine-Maritime (45 min autour du Havre)",
+     "sameAs": [
+      "https://www.pagesjaunes.fr/pros/65281142",
+      "https://ringtwice.fr/fr/listworkers/535938-jeremie-h",
+      "https://fr.trustpilot.com/review/hqtsystemes.fr",
+      "https://www.linkedin.com/company/hqt-systemes/",
+      "https://www.societe.com/societe/hqt-systemes-103867735.html",
+      "https://www.google.com/maps?cid=14452813097013271619",
+      "https://www.bing.com/maps?ss=ypid.YN71C2DE08350F7DF3"
+     ],
+     "subOrganization": [
+      {
+       "@id": "https://www.hqtsystemes.fr/#agence-yvelines"
+      },
+      {
+       "@id": "https://www.hqtsystemes.fr/#agence-havre"
+      }
+     ]
+    },
+    {
+     "@type": "Person",
+     "@id": "https://www.hqtsystemes.fr/#founder",
+     "name": "Jérémie Haquet",
+     "jobTitle": "Fondateur et dirigeant",
+     "worksFor": {
+      "@id": "https://www.hqtsystemes.fr/#organization"
+     },
+     "description": "Jérémie Haquet a passé 25 ans en ingénierie automobile — logiciels de contrôle moteur, développement de véhicules électriques — avant de se former comme électricien du bâtiment et de fonder HQT Systèmes en 2026. Propriétaire d'un véhicule électrique, il est sociétaire de la coopérative climat Team for the Planet et actionnaire du fabricant de véhicules utilitaires électriques Midipile.",
+     "memberOf": {
+      "@type": "Organization",
+      "name": "Team for the Planet"
+     },
+     "hasCredential": [
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "diplôme",
+       "name": "Titre professionnel Électricien d'équipement du bâtiment",
+       "recognizedBy": {
+        "@type": "GovernmentOrganization",
+        "name": "Ministère du Travail et des Solidarités"
+       },
+       "dateCreated": "2026-03-06",
+       "educationalLevel": "Niveau 3 du cadre national des certifications professionnelles"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "formation",
+       "name": "Formation IRVE niveau 1 (P1) : bornes de recharge non communicantes, référentiel EV Ready 1.4",
+       "recognizedBy": {
+        "@type": "Organization",
+        "name": "Legrand (formation clients)",
+        "url": "https://www.legrand.fr/"
+       },
+       "dateCreated": "2025-10-21"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "formation",
+       "name": "Formation IRVE niveau 2 (P2) : bornes communicantes, habitat collectif et tertiaire, pilotage de puissance",
+       "recognizedBy": {
+        "@type": "Organization",
+        "name": "Legrand (formation clients)",
+        "url": "https://www.legrand.fr/"
+       },
+       "dateCreated": "2025-10-23"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "formation",
+       "name": "Formation maintenance des infrastructures de recharge jusqu'à 22 kW (MA1, NF X 60-000)",
+       "recognizedBy": {
+        "@type": "Organization",
+        "name": "Legrand (formation clients)",
+        "url": "https://www.legrand.fr/"
+       },
+       "dateCreated": "2025-12-12"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "formation",
+       "name": "Formation Dimensionner et sélectionner une pompe à chaleur air/air réversible (CLM1-01)",
+       "recognizedBy": {
+        "@type": "Organization",
+        "name": "Groupe Atlantic (CESC, centre de formation de Maxéville)",
+        "url": "https://www.atlantic.fr/"
+       },
+       "dateCreated": "2026-10-19"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "formation",
+       "name": "Formation Installer et préparer la mise en service d'une pompe à chaleur air/air réversible (CLM1-13)",
+       "recognizedBy": {
+        "@type": "Organization",
+        "name": "Groupe Atlantic (CESC, centre de formation de Maxéville)",
+        "url": "https://www.atlantic.fr/"
+       },
+       "dateCreated": "2026-11-05"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "habilitation",
+       "name": "Formation à l'habilitation électrique B2V / B2 basse tension (NF C 18-510)",
+       "recognizedBy": {
+        "@type": "Organization",
+        "name": "Certalis"
+       },
+       "dateCreated": "2026-03-24"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "habilitation",
+       "name": "Formation à l'habilitation électrique BR photovoltaïque (NF C 18-510)",
+       "dateCreated": "2026-03-02"
+      }
+     ]
+    },
+    {
+     "@type": "OfferCatalog",
+     "@id": "https://www.hqtsystemes.fr/#services",
+     "name": "Domaines d'expertise HQT Systèmes",
+     "itemListElement": [
+      {
+       "@type": "Offer",
+       "itemOffered": {
+        "@type": "Service",
+        "name": "Électricité & Rénovation",
+        "url": "https://www.hqtsystemes.fr/renovationsmiseauxnormes"
+       }
+      },
+      {
+       "@type": "Offer",
+       "itemOffered": {
+        "@type": "Service",
+        "name": "Infrastructures IRVE (bornes de recharge)",
+        "url": "https://www.hqtsystemes.fr/borne-de-recharge"
+       }
+      },
+      {
+       "@type": "Offer",
+       "itemOffered": {
+        "@type": "Service",
+        "name": "Domotique & Connecté",
+        "url": "https://www.hqtsystemes.fr/domoconnect"
+       }
+      },
+      {
+       "@type": "Offer",
+       "itemOffered": {
+        "@type": "Service",
+        "name": "Autoconsommation & Énergie",
+        "url": "https://www.hqtsystemes.fr/optimisation-energetique"
+       }
+      },
+      {
+       "@type": "Offer",
+       "itemOffered": {
+        "@type": "Service",
+        "name": "Infrastructures Réseaux",
+        "url": "https://www.hqtsystemes.fr/reseau"
+       }
+      },
+      {
+       "@type": "Offer",
+       "itemOffered": {
+        "@type": "Service",
+        "name": "Gestion Technique du Bâtiment (GTB)",
+        "url": "https://www.hqtsystemes.fr/gtb"
+       }
+      },
+      {
+       "@type": "Offer",
+       "itemOffered": {
+        "@type": "Service",
+        "name": "Installation de cuisines",
+        "url": "https://www.hqtsystemes.fr/autres-chantiers"
+       }
+      },
+      {
+       "@type": "Offer",
+       "itemOffered": {
+        "@type": "Service",
+        "name": "Climatisation réversible",
+        "url": "https://www.hqtsystemes.fr/climatisation-reversible-atlantic"
+       }
+      }
+     ]
+    },
+    {
+     "@type": "Electrician",
+     "@id": "https://www.hqtsystemes.fr/#agence-yvelines",
+     "name": "HQT Systèmes — Agence Yvelines",
+     "url": "https://www.hqtsystemes.fr/",
+     "parentOrganization": {
+      "@id": "https://www.hqtsystemes.fr/#organization"
+     },
+     "image": "https://images.squarespace-cdn.com/content/v1/6a31ade540a720118634aa19/1781640684497-MVIWLAFLVYULC2DJ2071/LogoHQTSyst%C3%A8mes_v0.png",
+     "description": "Électricien certifié Legrand et installateur Tesla, spécialisé en installation de bornes de recharge IRVE, climatisation réversible (PAC air-air), domotique, gestion technique du bâtiment (GTB) et infrastructures réseaux. Intervention dans les Yvelines (45 min autour de Voisins-le-Bretonneux) et en Seine-Maritime (45 min autour du Havre)",
+     "email": "hqt@hqtsystemes.com",
+     "telephone": "+33743538448",
+     "priceRange": "$$",
+     "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "2 Rue Rachel Carson",
+      "postalCode": "78960",
+      "addressLocality": "Voisins-le-Bretonneux",
+      "addressRegion": "Île-de-France",
+      "addressCountry": "FR"
+     },
+     "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 48.7630455,
+      "longitude": 2.0416964
+     },
+     "areaServed": [
+      {
+       "@type": "AdministrativeArea",
+       "name": "Yvelines"
+      },
+      {
+       "@type": "AdministrativeArea",
+       "name": "Essonne"
+      },
+      {
+       "@type": "AdministrativeArea",
+       "name": "Hauts-de-Seine"
+      }
+     ],
+     "openingHoursSpecification": {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday",
+       "Saturday"
+      ],
+      "opens": "08:00",
+      "closes": "19:00"
+     },
+     "hasCredential": [
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "certification",
+       "name": "Qualification Qualifelec IRVE indices 1, 2 et maintenance 1 (probatoire), certificat n° 167489 valable jusqu'au 06/07/2027",
+       "recognizedBy": {
+        "@type": "Organization",
+        "name": "Qualifelec",
+        "url": "https://www.qualifelec.fr/"
+       },
+       "url": "https://www.qualifelec.fr/certifmoteur/62928/1046447.pdf"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "référencement",
+       "name": "Installateur référencé Advenir (bornes de recharge)",
+       "recognizedBy": {
+        "@type": "Organization",
+        "name": "Programme Advenir (Avere-France)",
+        "url": "https://advenir.mobi/"
+       },
+       "url": "https://advenir.mobi/trouver-un-installateur/?data=HQT&postcode=78"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "certification",
+       "name": "Électricien certifié Legrand"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "certification",
+       "name": "Installateur certifié Tesla"
+      }
+     ],
+     "sameAs": [
+      "https://maps.app.goo.gl/VVk9mPWPA2rG8Exr9",
+      "https://share.google/sjsGGPWWroimJM58m",
+      "https://www.google.com/maps?cid=14452813097013271619"
+     ],
+     "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": 5,
+      "bestRating": 5,
+      "reviewCount": 26
+     },
+     "hasOfferCatalog": {
+      "@id": "https://www.hqtsystemes.fr/#services"
+     }
+    },
+    {
+     "@type": "Electrician",
+     "@id": "https://www.hqtsystemes.fr/#agence-havre",
+     "name": "HQT Systèmes — Agence Le Havre",
+     "url": "https://www.hqtsystemes.fr/",
+     "parentOrganization": {
+      "@id": "https://www.hqtsystemes.fr/#organization"
+     },
+     "image": "https://images.squarespace-cdn.com/content/v1/6a31ade540a720118634aa19/1781640684497-MVIWLAFLVYULC2DJ2071/LogoHQTSyst%C3%A8mes_v0.png",
+     "description": "Agence HQT Systèmes au Havre : électricien certifié Legrand et installateur Tesla, spécialisé en bornes de recharge IRVE, climatisation réversible (PAC air-air), domotique, GTB et infrastructures réseaux. Intervention dans un rayon de 45 minutes autour du Havre (Seine-Maritime).",
+     "email": "hqt@hqtsystemes.com",
+     "telephone": "+33743538448",
+     "priceRange": "$$",
+     "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "9 rue Louis Leprevost",
+      "postalCode": "76620",
+      "addressLocality": "Le Havre",
+      "addressRegion": "Normandie",
+      "addressCountry": "FR"
+     },
+     "areaServed": [
+      {
+       "@type": "AdministrativeArea",
+       "name": "Seine-Maritime"
+      }
+     ],
+     "openingHoursSpecification": {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday",
+       "Saturday"
+      ],
+      "opens": "08:00",
+      "closes": "19:00"
+     },
+     "hasCredential": [
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "certification",
+       "name": "Qualification Qualifelec IRVE indices 1, 2 et maintenance 1 (probatoire), certificat n° 167489 valable jusqu'au 06/07/2027",
+       "recognizedBy": {
+        "@type": "Organization",
+        "name": "Qualifelec",
+        "url": "https://www.qualifelec.fr/"
+       },
+       "url": "https://www.qualifelec.fr/certifmoteur/62928/1046447.pdf"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "référencement",
+       "name": "Installateur référencé Advenir (bornes de recharge)",
+       "recognizedBy": {
+        "@type": "Organization",
+        "name": "Programme Advenir (Avere-France)",
+        "url": "https://advenir.mobi/"
+       },
+       "url": "https://advenir.mobi/trouver-un-installateur/?data=HQT&postcode=78"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "certification",
+       "name": "Électricien certifié Legrand"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "certification",
+       "name": "Installateur certifié Tesla"
+      }
+     ],
+     "hasOfferCatalog": {
+      "@id": "https://www.hqtsystemes.fr/#services"
+     }
+    }
+   ]
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Une climatisation réversible chauffe-t-elle aussi bien qu'un radiateur électrique ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Elle peut constituer un chauffage d'appoint efficace et économique en intersaison ; pour un usage comme chauffage principal en plein hiver, cela dépend du dimensionnement et de l'isolation du logement — un point à valider lors de l'étude technique."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Faut-il un professionnel spécifique pour installer une pompe à chaleur air-air plutôt qu'une climatisation ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Non, il s'agit du même appareil et donc de la même installation. Seule l'éligibilité à certaines aides financières nécessite une certification RGE QualiPAC spécifique."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Peut-on installer une climatisation réversible en copropriété ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Oui, sous réserve de l'autorisation de l'assemblée générale pour l'unité extérieure — voir notre page dédiée à la climatisation en copropriété."
+     }
+    }
+   ]
+  }
+ ],
+ "dateText": "6 sept.",
+ "h1": "Climatisation réversible et pompe à chaleur air-air : est-ce la même chose ?",
+ "sections": [
+  {
+   "nodes": [
+    {
+     "t": "p",
+     "html": "On vous parle de climatisation réversible pour rafraîchir l'été, et de pompe à chaleur air-air pour chauffer l'hiver et faire des économies d'énergie — au point de se demander s'il s'agit de deux équipements différents, ou d'un simple jeu de vocabulaire. La réponse est simple, mais mérite d'être expliquée clairement avant de se lancer dans un projet."
+    },
+    {
+     "t": "img",
+     "src": "atlantic-takao-split.png",
+     "alt": "Unité intérieure d'une climatisation réversible et pompe à chaleur air-air Atlantic Takao"
+    },
+    {
+     "t": "caption",
+     "html": "Unité intérieure d'une climatisation réversible / pompe à chaleur air-air Atlantic Takao"
+    },
+    {
+     "t": "h",
+     "l": 2,
+     "html": "Climatisation réversible et pompe à chaleur air-air : un seul et même appareil"
+    },
+    {
+     "t": "p",
+     "html": "Climatiseur réversible et pompe à chaleur air-air désignent exactement la même technologie : un circuit frigorifique capable de fonctionner dans les deux sens. En été, il capte les calories à l'intérieur du logement et les rejette à l'extérieur (mode climatisation). En hiver, il inverse le cycle : il capte les calories présentes dans l'air extérieur, même par temps froid, pour les restituer à l'intérieur (mode chauffage). C'est ce fonctionnement réversible qui permet à un seul appareil d'assurer confort d'été et chauffage d'appoint, ou parfois principal, en hiver."
+    },
+    {
+     "t": "p",
+     "html": "Autrement dit, un monosplit ou un multisplit Atlantic Takao que nous installons est, en même temps, une climatisation réversible et une pompe à chaleur air-air : ce n'est pas un choix à faire entre les deux, c'est le même matériel."
+    },
+    {
+     "t": "h",
+     "l": 2,
+     "html": "Pourquoi parle-t-on tantôt de climatisation, tantôt de pompe à chaleur ?"
+    },
+    {
+     "t": "p",
+     "html": "La différence de vocabulaire vient surtout de l'angle sous lequel on aborde le projet, pas de l'appareil lui-même :"
+    },
+    {
+     "t": "p",
+     "html": "Le terme \"climatisation réversible\" met l'accent sur l'usage estival — c'est le mot que la plupart des particuliers utilisent spontanément en pensant d'abord au confort d'été."
+    },
+    {
+     "t": "p",
+     "html": "Le terme \"pompe à chaleur air-air\" met l'accent sur la fonction de chauffage et sur la performance énergétique de l'appareil (exprimée par son SCOP, son COP ou sa classe énergétique) — c'est le vocabulaire utilisé dans le contexte de la rénovation énergétique, notamment parce que les dispositifs d'aide financière (quand ils s'appliquent) ciblent la fonction \"pompe à chaleur\" de l'équipement, réalisée par un professionnel certifié RGE QualiPAC."
+    },
+    {
+     "t": "p",
+     "html": "Selon que votre priorité est de vous rafraîchir l'été ou de réduire une facture de chauffage électrique l'hiver, vous n'emploierez donc pas spontanément le même mot — mais dans les deux cas, la solution technique reste la même gamme d'appareils réversibles."
+    },
+    {
+     "t": "h",
+     "l": 2,
+     "html": "Climatisation ou PAC air-air : ce qui compte, ce sont les caractéristiques de l'appareil"
+    },
+    {
+     "t": "p",
+     "html": "Plutôt que de chercher à distinguer les deux termes, mieux vaut se concentrer sur les critères qui font la différence entre deux installations réversibles : le dimensionnement (puissance adaptée au volume et à l'isolation de chaque pièce, comme pour un radiateur électrique), la configuration (monosplit pour une pièce, multisplit pour plusieurs pièces depuis un seul groupe extérieur), la performance énergétique (classe A+, A++ ou A+++ selon les modèles Takao), et le niveau sonore, particulièrement important en copropriété ou pour un usage nocturne."
+    },
+    {
+     "t": "img",
+     "src": "atlantic-takao-unite-exterieure.png",
+     "alt": "Unité extérieure d'une pompe à chaleur air-air Atlantic Takao installée en extérieur"
+    },
+    {
+     "t": "caption",
+     "html": "Unité extérieure d'une pompe à chaleur air-air / climatisation réversible Atlantic Takao"
+    },
+    {
+     "t": "h",
+     "l": 2,
+     "html": "Qu'en est-il des aides financières ?"
+    },
+    {
+     "t": "p",
+     "html": "Le cadre des aides applicables à une pompe à chaleur air-air a été resserré ces dernières années et dépend de plusieurs conditions : ressources du foyer, réalisation des travaux par un professionnel certifié RGE QualiPAC, et parfois inscription dans un parcours de rénovation plus large. Les règles évoluent régulièrement, mieux vaut donc faire un point personnalisé sur votre éligibilité au moment de votre projet plutôt que de se fier à une information générale trouvée en ligne."
+    },
+    {
+     "t": "h",
+     "l": 2,
+     "html": "Comment se déroule une installation avec HQT Systèmes"
+    },
+    {
+     "t": "p",
+     "html": "Nous procédons de la même manière que pour chaque projet : visite technique et étude de dimensionnement adaptée à votre logement, devis détaillé et transparent, installation par un professionnel certifié (électricité, fixation, mise en service, essais), puis prise en main de l'application de pilotage et suivi dans la durée."
+    },
+    {
+     "t": "h",
+     "l": 2,
+     "html": "Questions fréquentes"
+    },
+    {
+     "t": "p",
+     "html": "<strong>Une climatisation réversible chauffe-t-elle aussi bien qu'un radiateur électrique ?</strong>"
+    },
+    {
+     "t": "p",
+     "html": "Elle peut constituer un chauffage d'appoint efficace et économique en intersaison ; pour un usage comme chauffage principal en plein hiver, cela dépend du dimensionnement et de l'isolation du logement — un point à valider lors de l'étude technique."
+    },
+    {
+     "t": "p",
+     "html": "<strong>Faut-il un professionnel spécifique pour installer une pompe à chaleur air-air plutôt qu'une climatisation ?</strong>"
+    },
+    {
+     "t": "p",
+     "html": "Non, il s'agit du même appareil et donc de la même installation. Seule l'éligibilité à certaines aides financières nécessite une certification RGE QualiPAC spécifique."
+    },
+    {
+     "t": "p",
+     "html": "<strong>Peut-on installer une climatisation réversible en copropriété ?</strong>"
+    },
+    {
+     "t": "p",
+     "html": "Oui, sous réserve de l'autorisation de l'assemblée générale pour l'unité extérieure — voir notre page dédiée à la climatisation en copropriété : <a href=\"/climatisation-reversible-atlantic\">ici</a>."
+    },
+    {
+     "t": "h",
+     "l": 2,
+     "html": "Conclusion et appel à l'action"
+    },
+    {
+     "t": "p",
+     "html": "Climatisation réversible ou pompe à chaleur air-air : derrière ces deux mots se cache le même appareil, la même technologie, et la même installation."
+    },
+    {
+     "t": "p",
+     "html": "Ce qui compte réellement, c'est un dimensionnement et un choix de matériel adaptés à votre logement. HQT Systèmes vous accompagne dans les Yvelines (autour de Voisins-le-Bretonneux) et en Seine-Maritime (autour du Havre) pour étudier votre projet, quel que soit le nom que vous lui donnez (<a href=\"/climatisation-reversible-atlantic\">ici</a>)."
+    },
+    {
+     "t": "p",
+     "html": "Un projet de climatisation réversible ou de pompe à chaleur air-air ? <a href=\"/contact\">Demandez votre étude gratuite</a>."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,88 @@
+---
+import type { Chunk } from '../lib/content';
+import { cases, groups, isWide, rows } from '../lib/content';
+import Nodes from './Nodes.astro';
+import Pic from './Pic.astro';
+import Reviews from './Reviews.astro';
+interface Props { chunk: Chunk; flip?: boolean }
+const { chunk: c, flip } = Astro.props;
+const isImg = (n: Chunk['nodes'][number]) => n.t === 'img' || n.t === 'caption';
+const wide = c.layout === 'split' ? c.nodes.filter(isWide) : [];
+const flow = c.nodes.filter((n) => !wide.includes(n));
+const media = flow.filter(isImg);
+const firstImg = flow.findIndex(isImg);
+const lastImg = flow.findLastIndex(isImg);
+const between = flow.slice(firstImg, lastImg).some((n) => !isImg(n));
+const g = groups(c.nodes);
+const faqAsH3 = c.nodes.some((n) => n.t === 'h');
+// Images accompagnées de leur commentaire : on garde l'ordre d'origine.
+const woven = c.layout === 'gallery' && between;
+const count = (ns: Chunk['nodes']) => ns.filter((n) => n.t === 'img').length;
+const after = c.layout === 'gallery' && !woven ? flow.slice(lastImg + 1) : [];
+const text = flow.filter((n) => !isImg(n) && !after.includes(n));
+// Sans titre de bloc, les sous-titres montent d'un niveau.
+const level = c.title ? 3 : 2;
+const form = c.nodes.some((n) => n.t === 'form');
+const coords = form ? c.nodes.flatMap((n) => (n.t === 'p' ? [n.html] : [])) : [];
+const review = c.nodes.find((n) => n.t === 'reviews');
+---
+<section id={/^On parle de nous/.test(c.title ?? '') ? 'presse' : undefined} class:list={['chunk', c.layout, { flip: flip && media.length > 0, bare: c.layout === 'split' && !media.length, untitled: !c.title }]}>
+  <div class="wrap">
+    {(c.title || c.eyebrow) && (
+      <header class="head" data-reveal>
+        {c.eyebrow && <p class="label" set:html={c.eyebrow} />}
+        {c.title && <h2 set:html={c.title} />}
+      </header>
+    )}
+    {c.layout === 'faq' && (
+      <div class="body">
+        {g.items.map((q) => (
+          <details name="faq">
+            <summary>{faqAsH3 ? <h3 set:html={q.title} /> : <h3 set:html={q.title} />}<i aria-hidden="true" /></summary>
+            <div class="answer"><Nodes nodes={q.nodes} level={4} /></div>
+          </details>
+        ))}
+        <Nodes nodes={g.lead} />
+      </div>
+    )}
+    {c.layout === 'cards' && (
+      <ul class="deck">
+        {g.items.map((x) => <li data-reveal><h3 set:html={x.title} /><Nodes nodes={x.nodes} level={4} /></li>)}
+      </ul>
+    )}
+    {c.layout === 'cases' && (
+      <div class="cases">
+        {cases(c.nodes).map((x) => (
+          <article class:list={['case', `n${Math.min(x.imgs.length, 3)}`]} data-reveal>
+            <div class="case-text"><Nodes nodes={x.text} /></div>
+            {x.imgs.length > 0 && <div class="case-imgs">{x.imgs.map((i) => <figure><Pic src={i.src} alt={i.alt} sizes="(min-width: 900px) 40vw, 100vw" /></figure>)}</div>}
+          </article>
+        ))}
+      </div>
+    )}
+    {woven && (
+      <div class="rows">{rows(c.nodes).map((x) => (
+        <div class:list={['row', { solo: !x.media.length }]}>
+          <div class="body"><Nodes nodes={x.text} /></div>
+          {x.media.length > 0 && <div class={`shots s${count(x.media)}`}><Nodes nodes={x.media} /></div>}
+        </div>
+      ))}</div>
+    )}
+    {c.layout === 'gallery' && !woven && <>
+      <div class="body"><Nodes nodes={text} /></div>
+      <div class={`shots s${count(media)}`}><Nodes nodes={media} sizes="(min-width: 900px) 40vw, 100vw" /></div>
+      {after.length > 0 && <div class="body after"><Nodes nodes={after} /></div>}
+    </>}
+    {c.layout === 'split' && <>
+      <div class="body"><Nodes nodes={text} level={level} /></div>
+      {media.length > 0 && <div class={`shots s${count(media)}`}><Nodes nodes={media} /></div>}
+      {wide.length > 0 && <div class="wide"><Nodes nodes={wide} sizes="(min-width: 1300px) 1340px, 100vw" /></div>}
+    </>}
+    {c.layout === 'reviews' && review?.t === 'reviews' && <Reviews id={review.id} />}
+    {form && <>
+      <dl class="coords">{coords.map((x, k) => k % 2 === 0 && <div><dt set:html={x} /><dd set:html={coords[k + 1]} /></div>)}</dl>
+      <Nodes nodes={c.nodes.filter((n) => n.t === 'form')} />
+    </>}
+    {!form && ['text', 'steps', 'zone'].includes(c.layout) && <div class="body"><Nodes nodes={c.nodes} /></div>}
+  </div>
+</section>
