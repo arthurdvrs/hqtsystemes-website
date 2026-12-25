@@ -19,7 +19,7 @@
   --font: 'Archivo Variable', 'Archivo', system-ui, sans-serif;
   --r: 6px;
   --head: 88px;
-  --pad: clamp(20px, 4.4vw, 72px);
+  --pad: max(clamp(20px, 4.4vw, 72px), env(safe-area-inset-left), env(safe-area-inset-right));
   --gap: clamp(72px, 10vw, 152px);
   --ease: cubic-bezier(.2, .7, .2, 1);
 }
@@ -85,14 +85,19 @@ strong { font-weight: 680; }
 
 .journey { position: relative; background: var(--day); }
 .track { position: absolute; inset: 0; }
-.stage { position: sticky; top: var(--head); height: calc(100svh - var(--head)); overflow: hidden; }
+.stage { position: sticky; top: var(--head); height: calc(100lvh - var(--head)); overflow: hidden; }
 .stage::before, .stage::after { content: ''; position: absolute; inset: 0; opacity: 0; transition: opacity .9s; }
 .stage::before { background: var(--night); }
 .stage::after { background: linear-gradient(90deg, var(--night) 24%, rgb(13 23 49 / .82) 38%, transparent 58%); }
 .journey.night .stage::before, .journey.night .stage::after { opacity: 1; }
+.journey.night { background: var(--night); }
+.slot { display: none; }
 .journey > section { position: relative; }
 
 .hero { position: relative; }
+/* La nuit peut tomber alors que le bas de l'accueil est encore visible. */
+.hero.home .hero-text * { transition: color .6s, border-color .6s, background-color .2s; }
+.journey.night .hero.home .hero-text > :not(.btn:not(.alt)) { color: #fff; }
 .hero.home { min-height: calc(100svh - var(--head)); display: grid; align-items: center; padding-block: 40px 72px; }
 .hero-text { max-width: min(46vw, 740px); display: grid; gap: 22px; justify-items: start; }
 .home .hero-text { max-width: min(41vw, 660px); }
@@ -313,7 +318,7 @@ td:nth-child(2) { font-weight: 660; }
 .coords a { text-decoration: none; }
 .coords a:hover { text-decoration: underline; text-decoration-color: var(--orange); }
 
-.foot { background: var(--night); color: #fff; padding-block: clamp(56px, 7vw, 104px) 28px; }
+.foot { background: var(--night); color: #fff; padding-block: clamp(56px, 7vw, 104px) calc(28px + env(safe-area-inset-bottom)); }
 .foot a { text-decoration: none; }
 .foot a:hover { color: var(--amber); }
 .foot-phone { display: block; font-size: clamp(2.5rem, 11.2vw, 12.2rem); font-weight: 780; font-stretch: 112%; line-height: .95; letter-spacing: -.045em; white-space: nowrap; }
@@ -357,8 +362,6 @@ td:nth-child(2) { font-weight: 660; }
   .foot-brand { grid-column: 1 / -1; }
 }
 @media (max-width: 899px) {
-  :root { --head: 72px; }
-  .logo img { width: 84px; }
   .chunk > .wrap, .split > .wrap, .partner > .wrap, .case, .case:nth-child(even):not(.n0), .index article { grid-template-columns: minmax(0, 1fr); }
   .chunk .head, .case-text { position: static !important; }
   .untitled .body, .split .head, .split .body, .split .shots, .split.flip .head, .split.flip .body, .split.flip .shots, .bare .body, .body.after { grid-column: 1; grid-row: auto; }
@@ -367,23 +370,6 @@ td:nth-child(2) { font-weight: 660; }
   .gallery .shots figure, .gallery .shots.s4 figure { grid-column: 1 / -1; }
   .deck { grid-template-columns: 1fr; gap: 36px; }
   .articles { grid-template-columns: 1fr; }
-  .hero-text, .home .hero-text { max-width: none; }
-  .hero.home { align-items: start; min-height: calc(100svh - var(--head)); padding-block: 24px 300px; }
-  .hero.home .hero-text { gap: 16px; }
-  .hero.inner.night { min-height: 0; padding-block: 40px 380px; align-items: start; }
-  .hero.inner.night .scene { top: auto; height: 420px; }
-  .hero.inner.night .scene::after { background: linear-gradient(var(--night), transparent 34%); }
-  .stage::after { background: linear-gradient(0deg, var(--night) 36%, rgb(13 23 49 / .8) 48%, transparent 64%); }
-  .home .hero-text > p { max-width: none !important; }
-  .proof .wrap { grid-template-columns: 1fr; gap: 0; }
-  .proof figure { margin-top: -40px; }
-  .proof img { aspect-ratio: 1; }
-  .proof dl { gap: 36px 20px; padding-block: 20px 64px; }
-  .proof dd { font-size: clamp(2.2rem, 11vw, 4rem); }
-  .proof dt { font-size: .95rem; }
-  .services-title, .step { align-items: end; padding-bottom: 8svh; }
-  .step-text { max-width: none; gap: 12px; }
-  .step .icon { width: 40px; }
   .pager .wrap { grid-template-columns: 1fr; }
   .foot-brand { flex-direction: column; }
   table, tbody, tr, td { display: block; }
@@ -391,8 +377,68 @@ td:nth-child(2) { font-weight: 660; }
   tr { padding-block: 14px; border-bottom: 1px solid var(--line); }
   td { border: 0; padding: 4px 0; }
 }
+/* Maison au-dessus ou au-dessous du texte, jamais derrière. Même condition que dans ui.ts. */
+@media (max-width: 639px), (max-width: 899px) and (orientation: portrait) {
+  .hero-text, .home .hero-text { max-width: 700px; }
+  .home .hero-text > p { max-width: 34em !important; }
+  .hero.home { min-height: 0; padding-block: clamp(26px, 5vw, 56px) 76px; }
+  .hero.home .wrap { display: grid; gap: 20px; }
+  .slot { display: block; aspect-ratio: 3 / 2; width: 100%; max-width: 700px; margin-inline: auto; }
+  .slot img { width: 100%; height: 100%; object-fit: contain; transition: opacity .4s; }
+  .journey:has(.scene.live) .slot img { opacity: 0; }
+  .stage picture { display: none; }
+  .stage::after { opacity: 0 !important; }
+  .hero.inner.night { min-height: 0; padding-block: clamp(36px, 6vw, 64px) 0; display: block; }
+  .hero.inner.night .scene { position: relative; height: clamp(270px, 68vw, 520px); margin-top: 24px; }
+  .hero.inner.night .scene::after { background: linear-gradient(var(--night), transparent 22%); }
+  .hero.inner.night { display: flex; flex-direction: column-reverse; }
+  .services-title, .step { align-items: end; min-height: calc(100svh - var(--head)); }
+  .services-title .wrap, .step .wrap { padding: 0; }
+  .services-title h2, .step-text { width: 100%; max-width: none; background: var(--night); padding: 22px var(--pad) max(28px, 5svh); }
+  .step-text { grid-template-columns: auto 1fr; gap: 12px 14px; align-items: center; }
+  .step-text > :not(.icon, picture, h3) { grid-column: 1 / -1; }
+  .step-text > p { max-width: 38em; }
+  .step .icon { width: 38px; }
+  .step h3 { font-size: clamp(1.55rem, 6.4vw, 3rem); }
+}
+@media (max-width: 639px) {
+  .proof .wrap { grid-template-columns: 1fr; gap: 0; }
+  .proof figure { margin-top: -44px; }
+  .proof img { aspect-ratio: 4 / 3; }
+  .proof dl { gap: 32px 20px; padding-block: 12px 56px; }
+  .proof dd { font-size: clamp(2.1rem, 10.6vw, 4rem); }
+  .proof dt { font-size: .95rem; }
+}
+@media (min-width: 640px) and (max-width: 1099px) {
+  .proof figure { margin-top: -60px; }
+  .proof dd { font-size: clamp(2.2rem, 5.6vw, 3.8rem); }
+}
+/* Téléphone couché : texte à gauche, maison à droite, tout en plus compact. */
+@media (min-width: 640px) and (orientation: landscape) and (max-height: 520px) {
+  :root { --head: 60px; }
+  h1, .home h1 { font-size: clamp(1.45rem, 3.2vw, 1.9rem); }
+  .hero-text, .home .hero-text { gap: 10px; max-width: calc(45vw - var(--pad)); }
+  .stage::after { background: linear-gradient(90deg, var(--night) 40%, transparent 56%); }
+  .hero-text > p:not(.label, .byline), .home .hero-text > p { font-size: .97rem; line-height: 1.45; max-width: none !important; }
+  .hero-text .btn, .step .btn { min-height: 46px; padding: 8px 16px; font-size: 1rem; }
+  .hero.home, .hero.inner.night { padding-block: 16px; min-height: calc(100svh - var(--head)); }
+  .step { min-height: 100svh; }
+  .step-text { gap: 10px; max-width: calc(43vw - var(--pad)); }
+  .step h3 { font-size: 1.45rem; }
+  .step .icon { width: 34px; }
+  .services-title h2 { font-size: 2.4rem; }
+  .proof figure { margin-top: 24px; }
+}
+@media (max-width: 899px), (max-height: 520px) {
+  /* Le logo tient dans la barre : il ne recouvre plus le contenu. */
+  .logo { align-self: center; padding: 0; margin-left: 0; }
+  .logo img { width: auto; height: calc(var(--head) - 12px); }
+}
+@media (max-width: 899px) and (min-height: 521px) { :root { --head: 76px; } }
 @media (max-width: 520px) {
   .form fieldset { grid-template-columns: 1fr; }
+  .foot-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 14px; }
+  .foot p { font-size: clamp(.9rem, 4vw, 1.0625rem); }
   .hero-text:has(.btn + .btn) { grid-template-columns: 1fr auto; column-gap: 8px; width: 100%; }
   .hero-text .btn { width: 100%; justify-content: center; padding-inline: 12px; text-align: center; font-size: 1rem; }
 }

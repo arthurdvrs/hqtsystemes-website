@@ -6,7 +6,7 @@ const n = night ? '-nuit' : '';
 ---
 <div class="scene" data-scene={station} data-night={night ? '1' : '0'} aria-hidden="true">
   <picture>
-    <source media="(max-width: 899px)" srcset={`/scene/${station}${n}-m.webp`} />
+    <source media="(max-width: 639px), (max-width: 899px) and (orientation: portrait)" srcset={`/scene/${station}${n}-m.webp`} />
     <img src={`/scene/${station}${n}.webp`} alt="" width="1440" height="900" fetchpriority="high" />
   </picture>
 </div>

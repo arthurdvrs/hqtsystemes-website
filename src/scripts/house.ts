@@ -16,17 +16,17 @@ export type Station =
 type Vec = [number, number, number];
 type Mat = 'shell' | 'floor' | 'dark' | 'metal' | 'white' | 'wood' | 'pv' | 'paint' | 'glass' | 'navy' | 'green' | 'accent' | 'lamp';
 
-/** Position de caméra et point visé, par étape. */
-export const VIEWS: Record<Station, { eye: Vec; at: Vec }> = {
-  overview: { eye: [13.6, 7.4, 21.6], at: [1.9, 3.2, 0] },
-  panel: { eye: [1.6, 2.3, 5.4], at: [0, 1.5, -2.6] },
-  charger: { eye: [13.2, 2.9, 7.2], at: [7, 1.05, 0.1] },
-  home: { eye: [5.2, 2.6, 7.2], at: [2.9, 1.1, -1.4] },
-  solar: { eye: [7.5, 11.4, 13], at: [0.2, 6.1, 0.9] },
-  network: { eye: [3.6, 4.7, 5.9], at: [3, 4.3, -2] },
-  building: { eye: [-8.5, 5.6, 16.5], at: [0.6, 3.5, 0] },
-  kitchen: { eye: [-1.6, 2.6, 6.2], at: [-3.4, 1.1, -2] },
-  climate: { eye: [-2.2, 4.9, 6.2], at: [-2.9, 4.35, -2] },
+/** Par étape : direction de la caméra, point visé, et largeur × hauteur (en mètres) à garder dans le cadre. */
+export const VIEWS: Record<Station, { eye: Vec; at: Vec; fit: [number, number] }> = {
+  overview: { eye: [13.6, 7.4, 21.6], at: [1.9, 3.2, 0], fit: [16.5, 9.6] },
+  panel: { eye: [1.6, 2.3, 5.4], at: [0, 1.5, -2.6], fit: [3.9, 2.9] },
+  charger: { eye: [13.2, 2.9, 7.2], at: [7, 1.05, 0.1], fit: [6.6, 3.5] },
+  home: { eye: [5.2, 2.6, 7.2], at: [2.9, 1.1, -1.4], fit: [4.6, 2.9] },
+  solar: { eye: [7.5, 11.4, 13], at: [0.2, 6.1, 0.9], fit: [12.5, 7] },
+  network: { eye: [3.6, 4.7, 5.9], at: [3, 4.3, -2], fit: [4.6, 2.9] },
+  building: { eye: [-8.5, 5.6, 16.5], at: [0.6, 3.5, 0], fit: [14, 9.6] },
+  kitchen: { eye: [-1.6, 2.6, 6.2], at: [-3.4, 1.1, -2], fit: [4.8, 3] },
+  climate: { eye: [-2.2, 4.9, 6.2], at: [-2.9, 4.35, -2], fit: [4.2, 2.8] },
 };
 
 /** Circuits : chaque tracé démarre au tableau (0, 1.6, -2.75). */
@@ -49,7 +49,10 @@ const css = (el: Element, name: string, fallback: string) =>
 
 export interface House {
   go(station: Station): void;
-  setShift(x: number, y: number): void;
+  /** Zone de la toile, en pixels, où le sujet doit tenir. */
+  setRegion(x: number, y: number, w: number, h: number): void;
+  /** Décalage vertical immédiat, pour suivre le défilement. */
+  setScroll(y: number): void;
   setNight(night: number): void;
   jump(): void;
   renderOnce(): void;
@@ -58,7 +61,6 @@ export interface House {
 
 export function createHouse(host: HTMLElement, onFirstFrame?: () => void): House {
   const renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true, powerPreference: 'high-performance' });
-  renderer.setPixelRatio(Math.min(window.devicePixelRatio, 1.5));
   renderer.toneMapping = THREE.ACESFilmicToneMapping;
   renderer.toneMappingExposure = 1.05;
   renderer.shadowMap.enabled = true;
@@ -343,7 +345,9 @@ export function createHouse(host: HTMLElement, onFirstFrame?: () => void): House
   let station: Station = 'overview';
   const eye = new THREE.Vector3(...VIEWS.overview.eye);
   const at = new THREE.Vector3(...VIEWS.overview.at);
-  const shift = { x: 0, y: 0, tx: 0, ty: 0 };
+  const region = { x: 0, y: 0, w: 1, h: 1 };
+  const centre = { x: 0, y: 0 };
+  let scroll = 0;
   const pointer = { x: 0, y: 0, sx: 0, sy: 0 };
   let w = 0, h = 0, raf = 0, visible = false, last = 0, first = true;
 
@@ -354,19 +358,19 @@ export function createHouse(host: HTMLElement, onFirstFrame?: () => void): House
     const view = VIEWS[station];
     const target = new THREE.Vector3(...view.at);
     const goal = new THREE.Vector3(...view.eye);
-    // Écran étroit : on recule pour garder le sujet entier.
-    const aspect = w / h;
-    if (aspect < 1.25) goal.sub(target).multiplyScalar(Math.min(2.1, 1.25 / aspect)).add(target);
+    // Distance à laquelle le sujet remplit la zone sans en sortir, quel que soit l'écran.
+    const perPixel = Math.max(view.fit[0] / region.w, view.fit[1] / region.h);
+    goal.sub(target).setLength((h * perPixel) / (2 * Math.tan(THREE.MathUtils.degToRad(camera.fov / 2)))).add(target);
     eye.lerp(goal, k);
     at.lerp(target, k);
-    shift.x += (shift.tx - shift.x) * k;
-    shift.y += (shift.ty - shift.y) * k;
+    centre.x += (region.x + region.w / 2 - centre.x) * k;
+    centre.y += (region.y + region.h / 2 - centre.y) * k;
     pointer.sx += (pointer.x - pointer.sx) * k;
     pointer.sy += (pointer.y - pointer.sy) * k;
     const dist = eye.distanceTo(at);
     camera.position.set(eye.x + pointer.sx * dist * 0.045, eye.y - pointer.sy * dist * 0.025, eye.z);
     camera.lookAt(at);
-    camera.setViewOffset(w, h, -shift.x * w, -shift.y * h, w, h);
+    camera.setViewOffset(w, h, w / 2 - centre.x, h / 2 - centre.y - scroll, w, h);
     if (Math.abs(nightTo - night) > 0.001) { night += (nightTo - night) * k; applyNight(); }
     clock.value += reduced ? 0 : dt;
     for (const c of cables) c.mat.uniforms.uOn.value += ((lights(station, c.id) ? 1 : 0) - c.mat.uniforms.uOn.value) * k;
@@ -389,6 +393,8 @@ export function createHouse(host: HTMLElement, onFirstFrame?: () => void): House
   };
   const resize = () => {
     w = host.clientWidth || 1; h = host.clientHeight || 1;
+    // Net sur téléphone, plafonné à environ 1,8 million de pixels sur grand écran.
+    renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2, Math.max(1, Math.sqrt(1.8e6 / (w * h)))));
     renderer.setSize(w, h, false);
     camera.aspect = w / h;
     camera.updateProjectionMatrix();
@@ -409,7 +415,8 @@ export function createHouse(host: HTMLElement, onFirstFrame?: () => void): House
   return {
     go(s) { station = s; },
     setNight(n) { nightTo = n; },
-    setShift(x, y) { shift.tx = x; shift.ty = y; },
+    setRegion(x, y, rw, rh) { Object.assign(region, { x, y, w: Math.max(rw, 1), h: Math.max(rh, 1) }); },
+    setScroll(y) { scroll = y; },
     jump() { step(100); },
     renderOnce() { step(0); draw(); },
     dispose() {

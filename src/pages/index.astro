@@ -29,9 +29,11 @@ const [adviceLead, ...adviceNotes] = advice.nodes.filter((n) => n.t === 'p');
         <p class="label" set:html={hero.eyebrow} />
         <h1 set:html={hero.title} />
         <Nodes nodes={intro} />
-      </div></div>
+      </div>
+      <div class="slot" aria-hidden="true"><img src="/scene/overview-m.webp" alt="" width="780" height="520" /></div>
+      </div>
     </section>
-    <section class="proof">
+    <section class="proof" data-station="building" data-night="1">
       <div class="wrap">
         <figure>{heroImg?.t === 'img' && <Pic src={heroImg.src} alt={heroImg.alt} sizes="(min-width: 900px) 30vw, 100vw" />}<figcaption>{heroNote?.t === 'caption' && heroNote.html}</figcaption></figure>
         <dl>{stats.map((s) => <div><dt><Nodes nodes={s.nodes} /></dt><dd set:html={s.title} /></div>)}</dl>
