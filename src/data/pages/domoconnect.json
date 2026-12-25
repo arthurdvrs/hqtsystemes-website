@@ -1,0 +1,708 @@
+{
+ "slug": "domoconnect",
+ "title": "Domotique & maison connectée Yvelines & Le Havre | HQT Systèmes",
+ "description": "Domotique et maison connectée : pilotez éclairages, volets et équipements pour plus de confort et d'économies. HQT Systèmes, Yvelines et Seine-Maritime.",
+ "ld": [
+  {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "Organization",
+     "@id": "https://www.hqtsystemes.fr/#organization",
+     "name": "HQT Systèmes",
+     "url": "https://www.hqtsystemes.fr/",
+     "logo": "https://images.squarespace-cdn.com/content/v1/6a31ade540a720118634aa19/1781640684497-MVIWLAFLVYULC2DJ2071/LogoHQTSyst%C3%A8mes_v0.png",
+     "image": "https://images.squarespace-cdn.com/content/v1/6a31ade540a720118634aa19/1781640684497-MVIWLAFLVYULC2DJ2071/LogoHQTSyst%C3%A8mes_v0.png",
+     "email": "hqt@hqtsystemes.com",
+     "telephone": "+33743538448",
+     "foundingDate": "2026",
+     "founder": {
+      "@id": "https://www.hqtsystemes.fr/#founder"
+     },
+     "description": "Électricien certifié Legrand et installateur Tesla, spécialisé en installation de bornes de recharge IRVE, climatisation réversible (PAC air-air), domotique, gestion technique du bâtiment (GTB) et infrastructures réseaux. Intervention dans les Yvelines (45 min autour de Voisins-le-Bretonneux) et en Seine-Maritime (45 min autour du Havre)",
+     "sameAs": [
+      "https://www.pagesjaunes.fr/pros/65281142",
+      "https://ringtwice.fr/fr/listworkers/535938-jeremie-h",
+      "https://fr.trustpilot.com/review/hqtsystemes.fr",
+      "https://www.linkedin.com/company/hqt-systemes/",
+      "https://www.societe.com/societe/hqt-systemes-103867735.html",
+      "https://www.google.com/maps?cid=14452813097013271619",
+      "https://www.bing.com/maps?ss=ypid.YN71C2DE08350F7DF3"
+     ],
+     "subOrganization": [
+      {
+       "@id": "https://www.hqtsystemes.fr/#agence-yvelines"
+      },
+      {
+       "@id": "https://www.hqtsystemes.fr/#agence-havre"
+      }
+     ]
+    },
+    {
+     "@type": "Person",
+     "@id": "https://www.hqtsystemes.fr/#founder",
+     "name": "Jérémie Haquet",
+     "jobTitle": "Fondateur et dirigeant",
+     "worksFor": {
+      "@id": "https://www.hqtsystemes.fr/#organization"
+     },
+     "description": "Jérémie Haquet a passé 25 ans en ingénierie automobile — logiciels de contrôle moteur, développement de véhicules électriques — avant de se former comme électricien du bâtiment et de fonder HQT Systèmes en 2026. Propriétaire d'un véhicule électrique, il est sociétaire de la coopérative climat Team for the Planet et actionnaire du fabricant de véhicules utilitaires électriques Midipile.",
+     "memberOf": {
+      "@type": "Organization",
+      "name": "Team for the Planet"
+     },
+     "hasCredential": [
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "diplôme",
+       "name": "Titre professionnel Électricien d'équipement du bâtiment",
+       "recognizedBy": {
+        "@type": "GovernmentOrganization",
+        "name": "Ministère du Travail et des Solidarités"
+       },
+       "dateCreated": "2026-03-06",
+       "educationalLevel": "Niveau 3 du cadre national des certifications professionnelles"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "formation",
+       "name": "Formation IRVE niveau 1 (P1) : bornes de recharge non communicantes, référentiel EV Ready 1.4",
+       "recognizedBy": {
+        "@type": "Organization",
+        "name": "Legrand (formation clients)",
+        "url": "https://www.legrand.fr/"
+       },
+       "dateCreated": "2025-10-21"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "formation",
+       "name": "Formation IRVE niveau 2 (P2) : bornes communicantes, habitat collectif et tertiaire, pilotage de puissance",
+       "recognizedBy": {
+        "@type": "Organization",
+        "name": "Legrand (formation clients)",
+        "url": "https://www.legrand.fr/"
+       },
+       "dateCreated": "2025-10-23"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "formation",
+       "name": "Formation maintenance des infrastructures de recharge jusqu'à 22 kW (MA1, NF X 60-000)",
+       "recognizedBy": {
+        "@type": "Organization",
+        "name": "Legrand (formation clients)",
+        "url": "https://www.legrand.fr/"
+       },
+       "dateCreated": "2025-12-12"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "formation",
+       "name": "Formation Dimensionner et sélectionner une pompe à chaleur air/air réversible (CLM1-01)",
+       "recognizedBy": {
+        "@type": "Organization",
+        "name": "Groupe Atlantic (CESC, centre de formation de Maxéville)",
+        "url": "https://www.atlantic.fr/"
+       },
+       "dateCreated": "2026-10-19"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "formation",
+       "name": "Formation Installer et préparer la mise en service d'une pompe à chaleur air/air réversible (CLM1-13)",
+       "recognizedBy": {
+        "@type": "Organization",
+        "name": "Groupe Atlantic (CESC, centre de formation de Maxéville)",
+        "url": "https://www.atlantic.fr/"
+       },
+       "dateCreated": "2026-11-05"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "habilitation",
+       "name": "Formation à l'habilitation électrique B2V / B2 basse tension (NF C 18-510)",
+       "recognizedBy": {
+        "@type": "Organization",
+        "name": "Certalis"
+       },
+       "dateCreated": "2026-03-24"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "habilitation",
+       "name": "Formation à l'habilitation électrique BR photovoltaïque (NF C 18-510)",
+       "dateCreated": "2026-03-02"
+      }
+     ]
+    },
+    {
+     "@type": "OfferCatalog",
+     "@id": "https://www.hqtsystemes.fr/#services",
+     "name": "Domaines d'expertise HQT Systèmes",
+     "itemListElement": [
+      {
+       "@type": "Offer",
+       "itemOffered": {
+        "@type": "Service",
+        "name": "Électricité & Rénovation",
+        "url": "https://www.hqtsystemes.fr/renovationsmiseauxnormes"
+       }
+      },
+      {
+       "@type": "Offer",
+       "itemOffered": {
+        "@type": "Service",
+        "name": "Infrastructures IRVE (bornes de recharge)",
+        "url": "https://www.hqtsystemes.fr/borne-de-recharge"
+       }
+      },
+      {
+       "@type": "Offer",
+       "itemOffered": {
+        "@type": "Service",
+        "name": "Domotique & Connecté",
+        "url": "https://www.hqtsystemes.fr/domoconnect"
+       }
+      },
+      {
+       "@type": "Offer",
+       "itemOffered": {
+        "@type": "Service",
+        "name": "Autoconsommation & Énergie",
+        "url": "https://www.hqtsystemes.fr/optimisation-energetique"
+       }
+      },
+      {
+       "@type": "Offer",
+       "itemOffered": {
+        "@type": "Service",
+        "name": "Infrastructures Réseaux",
+        "url": "https://www.hqtsystemes.fr/reseau"
+       }
+      },
+      {
+       "@type": "Offer",
+       "itemOffered": {
+        "@type": "Service",
+        "name": "Gestion Technique du Bâtiment (GTB)",
+        "url": "https://www.hqtsystemes.fr/gtb"
+       }
+      },
+      {
+       "@type": "Offer",
+       "itemOffered": {
+        "@type": "Service",
+        "name": "Installation de cuisines",
+        "url": "https://www.hqtsystemes.fr/autres-chantiers"
+       }
+      },
+      {
+       "@type": "Offer",
+       "itemOffered": {
+        "@type": "Service",
+        "name": "Climatisation réversible",
+        "url": "https://www.hqtsystemes.fr/climatisation-reversible-atlantic"
+       }
+      }
+     ]
+    },
+    {
+     "@type": "Electrician",
+     "@id": "https://www.hqtsystemes.fr/#agence-yvelines",
+     "name": "HQT Systèmes — Agence Yvelines",
+     "url": "https://www.hqtsystemes.fr/",
+     "parentOrganization": {
+      "@id": "https://www.hqtsystemes.fr/#organization"
+     },
+     "image": "https://images.squarespace-cdn.com/content/v1/6a31ade540a720118634aa19/1781640684497-MVIWLAFLVYULC2DJ2071/LogoHQTSyst%C3%A8mes_v0.png",
+     "description": "Électricien certifié Legrand et installateur Tesla, spécialisé en installation de bornes de recharge IRVE, climatisation réversible (PAC air-air), domotique, gestion technique du bâtiment (GTB) et infrastructures réseaux. Intervention dans les Yvelines (45 min autour de Voisins-le-Bretonneux) et en Seine-Maritime (45 min autour du Havre)",
+     "email": "hqt@hqtsystemes.com",
+     "telephone": "+33743538448",
+     "priceRange": "$$",
+     "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "2 Rue Rachel Carson",
+      "postalCode": "78960",
+      "addressLocality": "Voisins-le-Bretonneux",
+      "addressRegion": "Île-de-France",
+      "addressCountry": "FR"
+     },
+     "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 48.7630455,
+      "longitude": 2.0416964
+     },
+     "areaServed": [
+      {
+       "@type": "AdministrativeArea",
+       "name": "Yvelines"
+      },
+      {
+       "@type": "AdministrativeArea",
+       "name": "Essonne"
+      },
+      {
+       "@type": "AdministrativeArea",
+       "name": "Hauts-de-Seine"
+      }
+     ],
+     "openingHoursSpecification": {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday",
+       "Saturday"
+      ],
+      "opens": "08:00",
+      "closes": "19:00"
+     },
+     "hasCredential": [
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "certification",
+       "name": "Qualification Qualifelec IRVE indices 1, 2 et maintenance 1 (probatoire), certificat n° 167489 valable jusqu'au 06/07/2027",
+       "recognizedBy": {
+        "@type": "Organization",
+        "name": "Qualifelec",
+        "url": "https://www.qualifelec.fr/"
+       },
+       "url": "https://www.qualifelec.fr/certifmoteur/62928/1046447.pdf"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "référencement",
+       "name": "Installateur référencé Advenir (bornes de recharge)",
+       "recognizedBy": {
+        "@type": "Organization",
+        "name": "Programme Advenir (Avere-France)",
+        "url": "https://advenir.mobi/"
+       },
+       "url": "https://advenir.mobi/trouver-un-installateur/?data=HQT&postcode=78"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "certification",
+       "name": "Électricien certifié Legrand"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "certification",
+       "name": "Installateur certifié Tesla"
+      }
+     ],
+     "sameAs": [
+      "https://maps.app.goo.gl/VVk9mPWPA2rG8Exr9",
+      "https://share.google/sjsGGPWWroimJM58m",
+      "https://www.google.com/maps?cid=14452813097013271619"
+     ],
+     "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": 5,
+      "bestRating": 5,
+      "reviewCount": 26
+     },
+     "hasOfferCatalog": {
+      "@id": "https://www.hqtsystemes.fr/#services"
+     }
+    },
+    {
+     "@type": "Electrician",
+     "@id": "https://www.hqtsystemes.fr/#agence-havre",
+     "name": "HQT Systèmes — Agence Le Havre",
+     "url": "https://www.hqtsystemes.fr/",
+     "parentOrganization": {
+      "@id": "https://www.hqtsystemes.fr/#organization"
+     },
+     "image": "https://images.squarespace-cdn.com/content/v1/6a31ade540a720118634aa19/1781640684497-MVIWLAFLVYULC2DJ2071/LogoHQTSyst%C3%A8mes_v0.png",
+     "description": "Agence HQT Systèmes au Havre : électricien certifié Legrand et installateur Tesla, spécialisé en bornes de recharge IRVE, climatisation réversible (PAC air-air), domotique, GTB et infrastructures réseaux. Intervention dans un rayon de 45 minutes autour du Havre (Seine-Maritime).",
+     "email": "hqt@hqtsystemes.com",
+     "telephone": "+33743538448",
+     "priceRange": "$$",
+     "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "9 rue Louis Leprevost",
+      "postalCode": "76620",
+      "addressLocality": "Le Havre",
+      "addressRegion": "Normandie",
+      "addressCountry": "FR"
+     },
+     "areaServed": [
+      {
+       "@type": "AdministrativeArea",
+       "name": "Seine-Maritime"
+      }
+     ],
+     "openingHoursSpecification": {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday",
+       "Saturday"
+      ],
+      "opens": "08:00",
+      "closes": "19:00"
+     },
+     "hasCredential": [
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "certification",
+       "name": "Qualification Qualifelec IRVE indices 1, 2 et maintenance 1 (probatoire), certificat n° 167489 valable jusqu'au 06/07/2027",
+       "recognizedBy": {
+        "@type": "Organization",
+        "name": "Qualifelec",
+        "url": "https://www.qualifelec.fr/"
+       },
+       "url": "https://www.qualifelec.fr/certifmoteur/62928/1046447.pdf"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "référencement",
+       "name": "Installateur référencé Advenir (bornes de recharge)",
+       "recognizedBy": {
+        "@type": "Organization",
+        "name": "Programme Advenir (Avere-France)",
+        "url": "https://advenir.mobi/"
+       },
+       "url": "https://advenir.mobi/trouver-un-installateur/?data=HQT&postcode=78"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "certification",
+       "name": "Électricien certifié Legrand"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "certification",
+       "name": "Installateur certifié Tesla"
+      }
+     ],
+     "hasOfferCatalog": {
+      "@id": "https://www.hqtsystemes.fr/#services"
+     }
+    }
+   ]
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "@id": "https://www.hqtsystemes.fr/domoconnect#faq",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Faut-il refaire l'installation électrique pour passer à la domotique ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Non, dans la plupart des cas. Les interrupteurs et prises connectés remplacent les appareillages existants et communiquent entre eux par radio, sans nouveau câblage. Une vérification du tableau électrique est faite lors de l'étude."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Peut-on commencer par une seule pièce ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Oui. L'installation est évolutive : beaucoup de clients commencent par le séjour ou les volets, puis complètent au fil du temps."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Mes volets roulants actuels peuvent-ils devenir connectés ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "S'ils sont déjà motorisés et commandés par un interrupteur, il suffit en général de remplacer cet interrupteur par un modèle connecté. S'ils sont manuels, il faut d'abord les motoriser."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "La maison connectée fonctionne-t-elle sans Internet ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Les interrupteurs et les commandes murales continuent de fonctionner normalement. La connexion Internet est nécessaire pour le pilotage à distance depuis le smartphone et pour les assistants vocaux."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Est-ce compatible avec les assistants vocaux ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Oui : l'installation se pilote à la voix avec les principaux assistants du marché (Amazon Alexa, Google Assistant, Apple Maison)."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "La domotique permet-elle de faire des économies d'énergie ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Oui, en évitant les consommations inutiles : volets qui protègent du soleil ou du froid, chauffage abaissé pendant vos absences, appareils en veille coupés. Pour aller plus loin, consultez notre page optimisation énergétique."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Quelle différence entre domotique et GTB ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Le principe est le même. La domotique s'adresse aux logements ; la gestion technique du bâtiment (GTB) vise les bureaux et les locaux professionnels, avec un suivi des consommations par usage."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Intervenez-vous dans ma commune ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Nous intervenons dans les Yvelines, autour de Voisins-le-Bretonneux, et au Havre et son agglomération. Pour une autre commune, contactez-nous."
+     }
+    }
+   ]
+  }
+ ],
+ "sections": [
+  {
+   "kind": "free",
+   "nodes": [
+    {
+     "t": "h",
+     "l": 1,
+     "html": "Maison domotique et maison connectée"
+    },
+    {
+     "t": "p",
+     "html": "HQT Systèmes, Électricien Certifié Legrand, installe et paramètre votre maison connectée dans les Yvelines et au Havre : éclairage, volets roulants, chauffage, prises et capteurs, pilotés depuis vos interrupteurs, votre smartphone ou à la voix. En maison neuve comme en rénovation, vous pouvez commencer par une pièce et compléter ensuite."
+    },
+    {
+     "t": "h",
+     "l": 2,
+     "html": "Éclairage connecté"
+    },
+    {
+     "t": "p",
+     "html": "Créez des ambiances lumineuses à la carte ! Passez d’un éclairage type bureau la journée pour le télétravail à un éclairage cosy en soirée."
+    },
+    {
+     "t": "p",
+     "html": "Transformez vos prises électriques standards en prises connectées pour un éclairage indirect et pilotez les à l’aide d’interrupteurs connectés."
+    },
+    {
+     "t": "p",
+     "html": "Déclenchez des éclairages de manière programmée et selon un scénario défini."
+    },
+    {
+     "t": "img",
+     "src": "homme-sourire-cde-ss-fils-ambiance-couleurs-700x700.jpg",
+     "alt": "image montrant un homme souriant et détendu et une commande d'éclairage connecté Legrand"
+    },
+    {
+     "t": "img",
+     "src": "webserie-mamaisonconnectee2-self-e-640x360-2.jpg",
+     "alt": "Image montrant un volet roulant et une commande sans fil Legrand"
+    },
+    {
+     "t": "h",
+     "l": 2,
+     "html": "Volets roulants connectés"
+    },
+    {
+     "t": "p",
+     "html": "Pilotez les volets roulants pour plus de confort, de sécurité et d’économie d’énergie."
+    }
+   ]
+  },
+  {
+   "kind": "free",
+   "nodes": [
+    {
+     "t": "h",
+     "l": 2,
+     "html": "Chauffage et prises connectés"
+    },
+    {
+     "t": "p",
+     "html": "Programmez le chauffage pièce par pièce, baissez-le automatiquement quand vous partez et retrouvez un logement à bonne température au retour. Les prises connectées coupent les appareils en veille et mesurent leur consommation. Pour bien choisir vos émetteurs, lisez notre guide du <a href=\"/conseils-actualite/radiateur-electrique-connecte-guide\">radiateur électrique connecté</a>."
+    }
+   ]
+  },
+  {
+   "kind": "free",
+   "nodes": [
+    {
+     "t": "h",
+     "l": 2,
+     "html": "Quelques applications très concrètes"
+    },
+    {
+     "t": "h",
+     "l": 3,
+     "html": "Des volets roulants qui s’adaptent au soleil"
+    },
+    {
+     "t": "p",
+     "html": "Un capteur de luminosité extérieur Legrand, posé en façade, mesure en continu l’ensoleillement et la température extérieure."
+    },
+    {
+     "t": "p",
+     "html": "Associé à vos volets roulants connectés et à l’application Legrand Home + Control, il déclenche des scénarios automatiques."
+    },
+    {
+     "t": "p",
+     "html": "En été, les volets se ferment partiellement dès que le soleil frappe la façade : la maison reste fraîche et vous sollicitez moins la climatisation."
+    },
+    {
+     "t": "p",
+     "html": "En hiver, ils s’ouvrent pour profiter de la chaleur gratuite du soleil, puis se ferment à la tombée de la nuit pour limiter les pertes de chaleur par les vitrages."
+    },
+    {
+     "t": "p",
+     "html": "Vous gagnez en confort sans y penser, tout en réduisant vos besoins de chauffage et de climatisation."
+    },
+    {
+     "t": "h",
+     "l": 3,
+     "html": "Température et humidité, pièce par pièce"
+    },
+    {
+     "t": "p",
+     "html": "Dans les pièces de vie, des capteurs Legrand de température et d’humidité, compacts et sans fil, suivent le climat intérieur en continu."
+    },
+    {
+     "t": "p",
+     "html": "Vous consultez les mesures depuis votre smartphone et vous pouvez programmer une alerte ou un automatisme au-delà d’un seuil : fermer les volets d’une chambre qui chauffe en plein après-midi, ou être prévenu d’un taux d’humidité trop élevé dans une salle de bains ou un sous-sol, pour aérer avant que la condensation et les moisissures ne s’installent."
+    },
+    {
+     "t": "p",
+     "html": "On peut aussi déclencher un ventilateur ou un brasseur d’air au plafond."
+    },
+    {
+     "t": "p",
+     "html": "En tant qu’Électricien Certifié Legrand, HQT Systèmes vous conseille sur l’emplacement des capteurs, les installe et paramètre avec vous les scénarios adaptés à votre logement."
+    },
+    {
+     "t": "p",
+     "html": "Ces automatismes se combinent avec le reste de la maison : pilotage de votre <a href=\"/climatisation-reversible-atlantic\">climatisation réversible</a>, <a href=\"/conseils-actualite/radiateur-electrique-connecte-guide\">radiateurs électriques connectés</a> ou démarche globale d’<a href=\"/optimisation-energetique\">optimisation énergétique</a>. Pour les bureaux et locaux professionnels, découvrez aussi notre offre de <a href=\"/gtb\">gestion technique du bâtiment (GTB)</a>."
+    },
+    {
+     "t": "cta",
+     "html": "Demander un devis domotique",
+     "href": "/contact"
+    }
+   ]
+  },
+  {
+   "kind": "free",
+   "nodes": [
+    {
+     "t": "h",
+     "l": 2,
+     "html": "Comment se déroule votre projet ?"
+    },
+    {
+     "t": "ol",
+     "items": [
+      "<strong>Étude gratuite.</strong> Nous faisons le point sur vos usages et sur votre installation électrique : tableau, interrupteurs, volets déjà motorisés ou non.",
+      "<strong>Devis détaillé.</strong> Pièce par pièce, avec le matériel prévu et les scénarios envisagés. Nous posons principalement du matériel Legrand ; si Legrand ne propose pas de produit adapté à votre besoin, nous retenons une solution compatible.",
+      "<strong>Installation.</strong> En rénovation, les interrupteurs et prises connectés prennent la place des appareillages existants, sans saignée ni reprise de peinture dans la plupart des cas.",
+      "<strong>Paramétrage avec vous.</strong> Nous créons vos scénarios (départ, arrivée, coucher…) dans l'application Legrand Home + Control et nous vous montrons comment les modifier."
+     ]
+    },
+    {
+     "t": "p",
+     "html": "Le budget dépend du nombre de points à connecter et de l'état de l'existant : il est chiffré après l'étude, et vous pouvez avancer par étapes. <a href=\"/contact\">Demander un devis domotique</a>."
+    },
+    {
+     "t": "h",
+     "l": 2,
+     "html": "Zone d'intervention"
+    },
+    {
+     "t": "p",
+     "html": "<strong>Yvelines</strong> : depuis Voisins-le-Bretonneux, dans un rayon d'environ 45 minutes, notamment à Voisins-le-Bretonneux, Montigny-le-Bretonneux, Guyancourt, Magny-les-Hameaux, Élancourt, Maurepas, Plaisir, Versailles et Saint-Cyr-l'École."
+    },
+    {
+     "t": "p",
+     "html": "<strong>Seine-Maritime</strong> : depuis notre agence du Havre, au Havre et dans son agglomération (Sainte-Adresse, Harfleur, Montivilliers, Gonfreville-l'Orcher…)."
+    },
+    {
+     "t": "h",
+     "l": 2,
+     "html": "Questions fréquentes"
+    },
+    {
+     "t": "h",
+     "l": 3,
+     "html": "Faut-il refaire l'installation électrique pour passer à la domotique ?"
+    },
+    {
+     "t": "p",
+     "html": "Non, dans la plupart des cas. Les interrupteurs et prises connectés remplacent les appareillages existants et communiquent entre eux par radio, sans nouveau câblage. Une vérification du tableau électrique est faite lors de l'étude."
+    },
+    {
+     "t": "h",
+     "l": 3,
+     "html": "Peut-on commencer par une seule pièce ?"
+    },
+    {
+     "t": "p",
+     "html": "Oui. L'installation est évolutive : beaucoup de clients commencent par le séjour ou les volets, puis complètent au fil du temps."
+    },
+    {
+     "t": "h",
+     "l": 3,
+     "html": "Mes volets roulants actuels peuvent-ils devenir connectés ?"
+    },
+    {
+     "t": "p",
+     "html": "S'ils sont déjà motorisés et commandés par un interrupteur, il suffit en général de remplacer cet interrupteur par un modèle connecté. S'ils sont manuels, il faut d'abord les motoriser."
+    },
+    {
+     "t": "h",
+     "l": 3,
+     "html": "La maison connectée fonctionne-t-elle sans Internet ?"
+    },
+    {
+     "t": "p",
+     "html": "Les interrupteurs et les commandes murales continuent de fonctionner normalement. La connexion Internet est nécessaire pour le pilotage à distance depuis le smartphone et pour les assistants vocaux."
+    },
+    {
+     "t": "h",
+     "l": 3,
+     "html": "Est-ce compatible avec les assistants vocaux ?"
+    },
+    {
+     "t": "p",
+     "html": "Oui : l'installation se pilote à la voix avec les principaux assistants du marché (Amazon Alexa, Google Assistant, Apple Maison)."
+    },
+    {
+     "t": "h",
+     "l": 3,
+     "html": "La domotique permet-elle de faire des économies d'énergie ?"
+    },
+    {
+     "t": "p",
+     "html": "Oui, en évitant les consommations inutiles : volets qui protègent du soleil ou du froid, chauffage abaissé pendant vos absences, appareils en veille coupés. Pour aller plus loin, consultez notre page <a href=\"/optimisation-energetique\">optimisation énergétique</a>."
+    },
+    {
+     "t": "h",
+     "l": 3,
+     "html": "Quelle différence entre domotique et GTB ?"
+    },
+    {
+     "t": "p",
+     "html": "Le principe est le même. La domotique s'adresse aux logements ; la <a href=\"/gtb\">gestion technique du bâtiment (GTB)</a> vise les bureaux et les locaux professionnels, avec un suivi des consommations par usage."
+    },
+    {
+     "t": "h",
+     "l": 3,
+     "html": "Intervenez-vous dans ma commune ?"
+    },
+    {
+     "t": "p",
+     "html": "Nous intervenons dans les Yvelines, autour de Voisins-le-Bretonneux, et au Havre et son agglomération. Pour une autre commune, <a href=\"/contact\">contactez-nous</a>."
+    }
+   ]
+  }
+ ]
+}

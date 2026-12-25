@@ -1,0 +1,21 @@
+---
+import { Image } from 'astro:assets';
+import logo from '../assets/img/logo-hqt-systemes.png';
+import { SITE } from '../data/site';
+---
+<footer class="foot">
+  <div class="wrap">
+    <a class="foot-phone" href={SITE.phoneHref}>{SITE.phone}</a>
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <span class="plate"><Image src={logo} alt="HQT Systèmes" width={150} densities={[1, 2]} /></span>
+        <p>Votre partenaire de confiance en électricité, domotique et infrastructures IRVE dans les Yvelines et au Havre.</p>
+      </div>
+      <div><h2>Localisations</h2><p>78960 Voisins-le-Bretonneux</p><p>76620 Le Havre</p></div>
+      <div><h2>Contact</h2><p><a href={`mailto:${SITE.email}`}>{SITE.email}</a></p><p><a href={SITE.phoneHref}>{SITE.phone}</a></p></div>
+      <div><h2>Nos Services</h2><p><a href="/optimisation-energetique">Particuliers</a></p><p><a href="/reseau">Professionnels</a></p><p><a href="/maintenance">Copropriété</a></p></div>
+      <div><h2>Informations</h2><p><a href="/mentions-legales">Mentions légales</a></p><p><a href="/confidentialite">Confidentialité</a></p></div>
+    </div>
+    <p class="legal">© 2026 HQT Systèmes - Tous droits réservés</p>
+  </div>
+</footer>

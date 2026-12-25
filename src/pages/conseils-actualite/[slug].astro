@@ -1,0 +1,29 @@
+---
+import Base from '../../layouts/Base.astro';
+import Chunk from '../../components/Chunk.astro';
+import Nodes from '../../components/Nodes.astro';
+import { chunks, getPage, plain } from '../../lib/content';
+import { ARTICLES, AUTHOR, frDate } from '../../data/articles';
+export const getStaticPaths = () => ARTICLES.map((a, i) => ({ params: { slug: a.slug }, props: { a, newer: ARTICLES[i - 1], older: ARTICLES[i + 1] } }));
+const { a, newer, older } = Astro.props;
+const page = getPage(`conseils-actualite/${a.slug}`);
+const all = chunks(page);
+const titleOf = (slug: string) => getPage(`conseils-actualite/${slug}`).h1!;
+const path = `/conseils-actualite/${a.slug}`;
+---
+<Base title={page.title} description={page.description} ld={page.ld} type="article"
+  crumbs={[{ name: 'Conseils et Actualités', path: '/conseils-actualite' }, { name: plain(page.h1!), path }]}>
+  <article class="post">
+    <header class="hero inner plain"><div class="wrap"><div class="hero-text">
+      <h1 set:html={page.h1} />
+      <p class="byline">Écrit par {AUTHOR}<time datetime={a.date}>{frDate(a.date)}</time></p>
+    </div></div></header>
+    {all.map((c) => c.layout === 'faq'
+      ? <Chunk chunk={c} />
+      : <section class="prose"><div class="wrap">{c.title && <h2 set:html={c.title} />}<Nodes nodes={c.nodes} sizes="(min-width: 900px) 720px, 100vw" /></div></section>)}
+  </article>
+  <nav class="pager" aria-label="Autres articles"><div class="wrap">
+    {newer && <a href={`/conseils-actualite/${newer.slug}`}><span>Précédent</span><b set:html={titleOf(newer.slug)} /></a>}
+    {older && <a href={`/conseils-actualite/${older.slug}`}><span>Suivant</span><b set:html={titleOf(older.slug)} /></a>}
+  </div></nav>
+</Base>

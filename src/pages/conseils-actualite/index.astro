@@ -1,0 +1,28 @@
+---
+import Base from '../../layouts/Base.astro';
+import Pic from '../../components/Pic.astro';
+import { getPage, plain } from '../../lib/content';
+import { ARTICLES, AUTHOR, frDate } from '../../data/articles';
+const org = getPage('mentions-legales').ld;
+const list = ARTICLES.map((a) => ({ ...a, h1: getPage(`conseils-actualite/${a.slug}`).h1! }));
+const ld = [...org, { '@context': 'https://schema.org', '@type': 'CollectionPage', name: 'Conseils et Actualités', url: 'https://www.hqtsystemes.fr/conseils-actualite',
+  mainEntity: { '@type': 'ItemList', itemListElement: list.map((a, i) => ({ '@type': 'ListItem', position: i + 1, url: `https://www.hqtsystemes.fr/conseils-actualite/${a.slug}`, name: plain(a.h1) })) } }];
+---
+<Base title="Conseils et actualités électricité & domotique | HQT Systèmes"
+  description="Conseils d'HQT Systèmes sur l'électricité, la domotique et les bornes de recharge, pour particuliers et pros des Yvelines et de Seine-Maritime."
+  ld={ld} crumbs={[{ name: 'Conseils et Actualités', path: '/conseils-actualite' }]}>
+  <section class="hero inner plain"><div class="wrap"><div class="hero-text"><h1>Conseils et Actualités</h1></div></div></section>
+  <section class="chunk index"><div class="wrap">
+    {list.map((a, i) => (
+      <article>
+        <a href={`/conseils-actualite/${a.slug}`} tabindex="-1" aria-hidden="true"><Pic src={a.cover} alt="" eager={i === 0} /></a>
+        <div>
+          <p class="byline">{AUTHOR}<time datetime={a.date}>{frDate(a.date)}</time></p>
+          <h2><a href={`/conseils-actualite/${a.slug}`} set:html={a.h1} /></h2>
+          {a.excerpt && <p>{a.excerpt}</p>}
+          <a class="more" href={`/conseils-actualite/${a.slug}`} aria-label={`Lire la suite : ${plain(a.h1)}`}>Lire la suite</a>
+        </div>
+      </article>
+    ))}
+  </div></section>
+</Base>

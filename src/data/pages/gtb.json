@@ -1,0 +1,788 @@
+{
+ "slug": "gtb",
+ "title": "GTB bâtiments tertiaires Yvelines & Le Havre | HQT Systèmes",
+ "description": "GTB pour bâtiments professionnels : pilotage du chauffage, de l’éclairage et de la CVC, suivi énergétique et conformité aux décrets BACS et Tertiaire.",
+ "ld": [
+  {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "Organization",
+     "@id": "https://www.hqtsystemes.fr/#organization",
+     "name": "HQT Systèmes",
+     "url": "https://www.hqtsystemes.fr/",
+     "logo": "https://images.squarespace-cdn.com/content/v1/6a31ade540a720118634aa19/1781640684497-MVIWLAFLVYULC2DJ2071/LogoHQTSyst%C3%A8mes_v0.png",
+     "image": "https://images.squarespace-cdn.com/content/v1/6a31ade540a720118634aa19/1781640684497-MVIWLAFLVYULC2DJ2071/LogoHQTSyst%C3%A8mes_v0.png",
+     "email": "hqt@hqtsystemes.com",
+     "telephone": "+33743538448",
+     "foundingDate": "2026",
+     "founder": {
+      "@id": "https://www.hqtsystemes.fr/#founder"
+     },
+     "description": "Électricien certifié Legrand et installateur Tesla, spécialisé en installation de bornes de recharge IRVE, climatisation réversible (PAC air-air), domotique, gestion technique du bâtiment (GTB) et infrastructures réseaux. Intervention dans les Yvelines (45 min autour de Voisins-le-Bretonneux) et en Seine-Maritime (45 min autour du Havre)",
+     "sameAs": [
+      "https://www.pagesjaunes.fr/pros/65281142",
+      "https://ringtwice.fr/fr/listworkers/535938-jeremie-h",
+      "https://fr.trustpilot.com/review/hqtsystemes.fr",
+      "https://www.linkedin.com/company/hqt-systemes/",
+      "https://www.societe.com/societe/hqt-systemes-103867735.html",
+      "https://www.google.com/maps?cid=14452813097013271619",
+      "https://www.bing.com/maps?ss=ypid.YN71C2DE08350F7DF3"
+     ],
+     "subOrganization": [
+      {
+       "@id": "https://www.hqtsystemes.fr/#agence-yvelines"
+      },
+      {
+       "@id": "https://www.hqtsystemes.fr/#agence-havre"
+      }
+     ]
+    },
+    {
+     "@type": "Person",
+     "@id": "https://www.hqtsystemes.fr/#founder",
+     "name": "Jérémie Haquet",
+     "jobTitle": "Fondateur et dirigeant",
+     "worksFor": {
+      "@id": "https://www.hqtsystemes.fr/#organization"
+     },
+     "description": "Jérémie Haquet a passé 25 ans en ingénierie automobile — logiciels de contrôle moteur, développement de véhicules électriques — avant de se former comme électricien du bâtiment et de fonder HQT Systèmes en 2026. Propriétaire d'un véhicule électrique, il est sociétaire de la coopérative climat Team for the Planet et actionnaire du fabricant de véhicules utilitaires électriques Midipile.",
+     "memberOf": {
+      "@type": "Organization",
+      "name": "Team for the Planet"
+     },
+     "hasCredential": [
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "diplôme",
+       "name": "Titre professionnel Électricien d'équipement du bâtiment",
+       "recognizedBy": {
+        "@type": "GovernmentOrganization",
+        "name": "Ministère du Travail et des Solidarités"
+       },
+       "dateCreated": "2026-03-06",
+       "educationalLevel": "Niveau 3 du cadre national des certifications professionnelles"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "formation",
+       "name": "Formation IRVE niveau 1 (P1) : bornes de recharge non communicantes, référentiel EV Ready 1.4",
+       "recognizedBy": {
+        "@type": "Organization",
+        "name": "Legrand (formation clients)",
+        "url": "https://www.legrand.fr/"
+       },
+       "dateCreated": "2025-10-21"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "formation",
+       "name": "Formation IRVE niveau 2 (P2) : bornes communicantes, habitat collectif et tertiaire, pilotage de puissance",
+       "recognizedBy": {
+        "@type": "Organization",
+        "name": "Legrand (formation clients)",
+        "url": "https://www.legrand.fr/"
+       },
+       "dateCreated": "2025-10-23"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "formation",
+       "name": "Formation maintenance des infrastructures de recharge jusqu'à 22 kW (MA1, NF X 60-000)",
+       "recognizedBy": {
+        "@type": "Organization",
+        "name": "Legrand (formation clients)",
+        "url": "https://www.legrand.fr/"
+       },
+       "dateCreated": "2025-12-12"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "formation",
+       "name": "Formation Dimensionner et sélectionner une pompe à chaleur air/air réversible (CLM1-01)",
+       "recognizedBy": {
+        "@type": "Organization",
+        "name": "Groupe Atlantic (CESC, centre de formation de Maxéville)",
+        "url": "https://www.atlantic.fr/"
+       },
+       "dateCreated": "2026-10-19"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "formation",
+       "name": "Formation Installer et préparer la mise en service d'une pompe à chaleur air/air réversible (CLM1-13)",
+       "recognizedBy": {
+        "@type": "Organization",
+        "name": "Groupe Atlantic (CESC, centre de formation de Maxéville)",
+        "url": "https://www.atlantic.fr/"
+       },
+       "dateCreated": "2026-11-05"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "habilitation",
+       "name": "Formation à l'habilitation électrique B2V / B2 basse tension (NF C 18-510)",
+       "recognizedBy": {
+        "@type": "Organization",
+        "name": "Certalis"
+       },
+       "dateCreated": "2026-03-24"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "habilitation",
+       "name": "Formation à l'habilitation électrique BR photovoltaïque (NF C 18-510)",
+       "dateCreated": "2026-03-02"
+      }
+     ]
+    },
+    {
+     "@type": "OfferCatalog",
+     "@id": "https://www.hqtsystemes.fr/#services",
+     "name": "Domaines d'expertise HQT Systèmes",
+     "itemListElement": [
+      {
+       "@type": "Offer",
+       "itemOffered": {
+        "@type": "Service",
+        "name": "Électricité & Rénovation",
+        "url": "https://www.hqtsystemes.fr/renovationsmiseauxnormes"
+       }
+      },
+      {
+       "@type": "Offer",
+       "itemOffered": {
+        "@type": "Service",
+        "name": "Infrastructures IRVE (bornes de recharge)",
+        "url": "https://www.hqtsystemes.fr/borne-de-recharge"
+       }
+      },
+      {
+       "@type": "Offer",
+       "itemOffered": {
+        "@type": "Service",
+        "name": "Domotique & Connecté",
+        "url": "https://www.hqtsystemes.fr/domoconnect"
+       }
+      },
+      {
+       "@type": "Offer",
+       "itemOffered": {
+        "@type": "Service",
+        "name": "Autoconsommation & Énergie",
+        "url": "https://www.hqtsystemes.fr/optimisation-energetique"
+       }
+      },
+      {
+       "@type": "Offer",
+       "itemOffered": {
+        "@type": "Service",
+        "name": "Infrastructures Réseaux",
+        "url": "https://www.hqtsystemes.fr/reseau"
+       }
+      },
+      {
+       "@type": "Offer",
+       "itemOffered": {
+        "@type": "Service",
+        "name": "Gestion Technique du Bâtiment (GTB)",
+        "url": "https://www.hqtsystemes.fr/gtb"
+       }
+      },
+      {
+       "@type": "Offer",
+       "itemOffered": {
+        "@type": "Service",
+        "name": "Installation de cuisines",
+        "url": "https://www.hqtsystemes.fr/autres-chantiers"
+       }
+      },
+      {
+       "@type": "Offer",
+       "itemOffered": {
+        "@type": "Service",
+        "name": "Climatisation réversible",
+        "url": "https://www.hqtsystemes.fr/climatisation-reversible-atlantic"
+       }
+      }
+     ]
+    },
+    {
+     "@type": "Electrician",
+     "@id": "https://www.hqtsystemes.fr/#agence-yvelines",
+     "name": "HQT Systèmes — Agence Yvelines",
+     "url": "https://www.hqtsystemes.fr/",
+     "parentOrganization": {
+      "@id": "https://www.hqtsystemes.fr/#organization"
+     },
+     "image": "https://images.squarespace-cdn.com/content/v1/6a31ade540a720118634aa19/1781640684497-MVIWLAFLVYULC2DJ2071/LogoHQTSyst%C3%A8mes_v0.png",
+     "description": "Électricien certifié Legrand et installateur Tesla, spécialisé en installation de bornes de recharge IRVE, climatisation réversible (PAC air-air), domotique, gestion technique du bâtiment (GTB) et infrastructures réseaux. Intervention dans les Yvelines (45 min autour de Voisins-le-Bretonneux) et en Seine-Maritime (45 min autour du Havre)",
+     "email": "hqt@hqtsystemes.com",
+     "telephone": "+33743538448",
+     "priceRange": "$$",
+     "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "2 Rue Rachel Carson",
+      "postalCode": "78960",
+      "addressLocality": "Voisins-le-Bretonneux",
+      "addressRegion": "Île-de-France",
+      "addressCountry": "FR"
+     },
+     "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 48.7630455,
+      "longitude": 2.0416964
+     },
+     "areaServed": [
+      {
+       "@type": "AdministrativeArea",
+       "name": "Yvelines"
+      },
+      {
+       "@type": "AdministrativeArea",
+       "name": "Essonne"
+      },
+      {
+       "@type": "AdministrativeArea",
+       "name": "Hauts-de-Seine"
+      }
+     ],
+     "openingHoursSpecification": {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday",
+       "Saturday"
+      ],
+      "opens": "08:00",
+      "closes": "19:00"
+     },
+     "hasCredential": [
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "certification",
+       "name": "Qualification Qualifelec IRVE indices 1, 2 et maintenance 1 (probatoire), certificat n° 167489 valable jusqu'au 06/07/2027",
+       "recognizedBy": {
+        "@type": "Organization",
+        "name": "Qualifelec",
+        "url": "https://www.qualifelec.fr/"
+       },
+       "url": "https://www.qualifelec.fr/certifmoteur/62928/1046447.pdf"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "référencement",
+       "name": "Installateur référencé Advenir (bornes de recharge)",
+       "recognizedBy": {
+        "@type": "Organization",
+        "name": "Programme Advenir (Avere-France)",
+        "url": "https://advenir.mobi/"
+       },
+       "url": "https://advenir.mobi/trouver-un-installateur/?data=HQT&postcode=78"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "certification",
+       "name": "Électricien certifié Legrand"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "certification",
+       "name": "Installateur certifié Tesla"
+      }
+     ],
+     "sameAs": [
+      "https://maps.app.goo.gl/VVk9mPWPA2rG8Exr9",
+      "https://share.google/sjsGGPWWroimJM58m",
+      "https://www.google.com/maps?cid=14452813097013271619"
+     ],
+     "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": 5,
+      "bestRating": 5,
+      "reviewCount": 26
+     },
+     "hasOfferCatalog": {
+      "@id": "https://www.hqtsystemes.fr/#services"
+     }
+    },
+    {
+     "@type": "Electrician",
+     "@id": "https://www.hqtsystemes.fr/#agence-havre",
+     "name": "HQT Systèmes — Agence Le Havre",
+     "url": "https://www.hqtsystemes.fr/",
+     "parentOrganization": {
+      "@id": "https://www.hqtsystemes.fr/#organization"
+     },
+     "image": "https://images.squarespace-cdn.com/content/v1/6a31ade540a720118634aa19/1781640684497-MVIWLAFLVYULC2DJ2071/LogoHQTSyst%C3%A8mes_v0.png",
+     "description": "Agence HQT Systèmes au Havre : électricien certifié Legrand et installateur Tesla, spécialisé en bornes de recharge IRVE, climatisation réversible (PAC air-air), domotique, GTB et infrastructures réseaux. Intervention dans un rayon de 45 minutes autour du Havre (Seine-Maritime).",
+     "email": "hqt@hqtsystemes.com",
+     "telephone": "+33743538448",
+     "priceRange": "$$",
+     "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "9 rue Louis Leprevost",
+      "postalCode": "76620",
+      "addressLocality": "Le Havre",
+      "addressRegion": "Normandie",
+      "addressCountry": "FR"
+     },
+     "areaServed": [
+      {
+       "@type": "AdministrativeArea",
+       "name": "Seine-Maritime"
+      }
+     ],
+     "openingHoursSpecification": {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday",
+       "Saturday"
+      ],
+      "opens": "08:00",
+      "closes": "19:00"
+     },
+     "hasCredential": [
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "certification",
+       "name": "Qualification Qualifelec IRVE indices 1, 2 et maintenance 1 (probatoire), certificat n° 167489 valable jusqu'au 06/07/2027",
+       "recognizedBy": {
+        "@type": "Organization",
+        "name": "Qualifelec",
+        "url": "https://www.qualifelec.fr/"
+       },
+       "url": "https://www.qualifelec.fr/certifmoteur/62928/1046447.pdf"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "référencement",
+       "name": "Installateur référencé Advenir (bornes de recharge)",
+       "recognizedBy": {
+        "@type": "Organization",
+        "name": "Programme Advenir (Avere-France)",
+        "url": "https://advenir.mobi/"
+       },
+       "url": "https://advenir.mobi/trouver-un-installateur/?data=HQT&postcode=78"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "certification",
+       "name": "Électricien certifié Legrand"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "certification",
+       "name": "Installateur certifié Tesla"
+      }
+     ],
+     "hasOfferCatalog": {
+      "@id": "https://www.hqtsystemes.fr/#services"
+     }
+    }
+   ]
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Mon bâtiment est-il concerné par le décret BACS ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Relevez la puissance nominale utile de votre chauffage et de votre climatisation, indiquée sur leur plaque signalétique ou dans le dossier technique. Pour une pompe à chaleur réversible, retenez la plus élevée des deux puissances (chaud ou froid), sans les additionner ; en revanche, plusieurs pompes à chaleur d'un même bâtiment s'additionnent. En dessous de 70 kW, vous n'êtes pas concerné. Entre 70 et 290 kW, l'échéance est le 1er janvier 2030. Au-delà de 290 kW, l'obligation s'applique déjà. Nous faisons ce relevé avec vous lors de la visite."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Je loue mes locaux : qui doit agir ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Pour le décret tertiaire, le propriétaire et le locataire sont co-responsables, et le bail répartit les actions entre eux. Pour le décret BACS, l'obligation suit en général les équipements de chauffage et de climatisation. Le plus simple est d'en parler avec votre bailleur avant de lancer l'étude."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Mon bâtiment n'est concerné par aucun des deux décrets : une GTB a-t-elle un intérêt ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Oui. Selon l'ADEME, une GTB permet en moyenne 20 à 30 % d'économies d'énergie. Weoz est pensée pour les petits et moyens bâtiments : agences, cabinets, commerces, petits bureaux. Elle est aussi utile pour suivre plusieurs sites depuis une seule application."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Existe-t-il des aides pour installer une GTB ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Oui, les Certificats d'Économies d'Énergie (CEE) peuvent financer une partie d'une GTB de classe A ou B, au titre de la fiche BAT-TH-116, sous conditions. Nous vous orientons vers les bons interlocuteurs pour vérifier l'éligibilité de votre projet et monter le dossier."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Pouvez-vous m'aider pour la déclaration OPERAT ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Oui. La GTB Weoz historise vos consommations par usage, ce qui facilite la déclaration annuelle. Pour la déclaration elle-même, nous vous proposons le Service Pack décret tertiaire de Legrand, conçu pour répondre aux obligations déclaratives annuelles."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Quelle différence entre GTB et domotique ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Le principe est le même : automatiser et piloter les équipements. La domotique s'adresse aux logements, la GTB aux bâtiments professionnels, avec en plus le suivi des consommations par usage et les fonctions exigées par le décret BACS. Voir notre page domotique."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Combien coûte une GTB ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Une GTB comprend un coût initial, qui dépend de la taille et de la complexité du bâtiment : nombre de zones, équipements à raccorder et capacité de ces équipements à communiquer. S'y ajoute un abonnement mensuel pour le pilotage et le suivi à distance. Nous chiffrons les deux précisément lors de l'étude, qui est gratuite."
+     }
+    }
+   ]
+  }
+ ],
+ "sections": [
+  {
+   "kind": "free",
+   "nodes": [
+    {
+     "t": "eyebrow",
+     "html": "Professionnels"
+    },
+    {
+     "t": "h",
+     "l": 1,
+     "html": "Gestion Technique Bâtiment (GTB)"
+    },
+    {
+     "t": "p",
+     "html": "Pilotez le chauffage, la climatisation, la ventilation et l'éclairage de vos locaux depuis une seule application. HQT Systèmes, Électricien Certifié Legrand, installe la GTB Weoz dans les Yvelines et au Havre pour réduire vos consommations et répondre aux décrets BACS et tertiaire."
+    },
+    {
+     "t": "cta",
+     "html": "Demander une étude gratuite",
+     "href": "/contact"
+    },
+    {
+     "t": "cta",
+     "html": "07 43 53 84 48",
+     "href": "tel:+33743538448"
+    }
+   ]
+  },
+  {
+   "kind": "free",
+   "nodes": [
+    {
+     "t": "img",
+     "src": "gestion-technique-batiment.png",
+     "alt": "Batiment géré par une GTB Weoz"
+    },
+    {
+     "t": "p",
+     "html": "<em>Exemple de bâtiment supervisé par la GTB Weoz de Legrand.</em>"
+    }
+   ]
+  },
+  {
+   "kind": "free",
+   "nodes": [
+    {
+     "t": "h",
+     "l": 2,
+     "html": "La solution dépend de votre bâtiment"
+    },
+    {
+     "t": "p",
+     "html": "Bureaux, commerce, cabinet médical, école, hôtel, entrepôt avec bureaux : chaque bâtiment a ses équipements, ses horaires et ses contraintes. Avant de parler matériel, il faut savoir ce que la réglementation vous impose réellement et où se trouvent vos gisements d'économies."
+    },
+    {
+     "t": "p",
+     "html": "<strong>Une GTB ne se résume pas à poser un automate. Il faut aussi vérifier :</strong>"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "La puissance de vos équipements de chauffage et de climatisation : c'est elle qui détermine si le décret BACS s'applique.",
+      "La surface tertiaire de votre bâtiment : à partir de 1 000 m², le décret tertiaire s'applique.",
+      "Les équipements à raccorder (chaudière, pompe à chaleur, climatisation, ventilation, éclairage, eau chaude) et leur capacité à communiquer.",
+      "La place disponible dans le tableau électrique pour les compteurs d'énergie par usage.",
+      "La connexion internet du site, de préférence en Ethernet, pour le pilotage à distance."
+     ]
+    },
+    {
+     "t": "p",
+     "html": "Cet inventaire est fait ensemble lors de la visite de devis. Bâtiment neuf ou ancien, il existe une solution adaptée."
+    },
+    {
+     "t": "h",
+     "l": 2,
+     "html": "Bien comprendre : deux décrets, deux logiques"
+    },
+    {
+     "t": "p",
+     "html": "Le décret tertiaire fixe un <strong>résultat</strong> à atteindre (consommer moins)."
+    },
+    {
+     "t": "p",
+     "html": "Le décret BACS impose un <strong>moyen</strong> pour y arriver (un système d'automatisation et de contrôle, c'est-à-dire une GTB)."
+    },
+    {
+     "t": "p",
+     "html": "Les deux se complètent : une GTB bien réglée est souvent le levier le plus rapide pour tenir la trajectoire du décret tertiaire."
+    },
+    {
+     "t": "h",
+     "l": 3,
+     "html": "Le décret BACS : équiper le bâtiment d'une GTB"
+    },
+    {
+     "t": "p",
+     "html": "<strong>Qui est concerné ?</strong> Les bâtiments tertiaires (bureaux, commerces, hôtels, santé, enseignement, bâtiments publics) dont le système de chauffage ou de climatisation, éventuellement combiné à la ventilation, dépasse <strong>70 kW</strong> de puissance nominale utile."
+    },
+    {
+     "t": "p",
+     "html": "<strong>À partir de quand ?</strong>"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Plus de 290 kW : obligation en vigueur depuis le 1er janvier 2025.",
+      "De 70 à 290 kW : au plus tard le <strong>1er janvier 2030</strong> (échéance reportée de 2027 à 2030 par le décret du 26 décembre 2025).",
+      "Bâtiment neuf de plus de 70 kW : la GTB fait partie du projet dès la construction.",
+      "Remplacement d'une chaudière ou d'une climatisation de plus de 70 kW : le raccordement à une GTB se fait à l'occasion des travaux, sans attendre 2030."
+     ]
+    },
+    {
+     "t": "p",
+     "html": "<strong>Qu'est-ce que ça implique ?</strong> Le système doit :"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "suivre et enregistrer les consommations d'énergie par zone, au pas horaire, et conserver les données mensuelles pendant 5 ans ;",
+      "comparer ces consommations à des valeurs de référence et alerter l'exploitant en cas de dérive ;",
+      "communiquer avec les différents équipements techniques, quelle que soit leur marque ;",
+      "permettre un arrêt manuel et une gestion autonome des équipements."
+     ]
+    },
+    {
+     "t": "p",
+     "html": "Le niveau minimum demandé correspond à la classe C de la norme EN ISO 52120-1. Le système est ensuite inspecté périodiquement. Le décret prévoit une exemption si une étude montre un temps de retour sur investissement supérieur à 10 ans."
+    },
+    {
+     "t": "h",
+     "l": 3,
+     "html": "Le décret tertiaire : réduire ses consommations"
+    },
+    {
+     "t": "p",
+     "html": "<strong>Qui est concerné ?</strong> Les propriétaires et les locataires de bâtiments, publics ou privés, qui accueillent des activités tertiaires sur au moins <strong>1 000 m²</strong> cumulés. Propriétaire et locataire sont co-responsables ; le bail précise qui fait quoi."
+    },
+    {
+     "t": "p",
+     "html": "<strong>Qu'est-ce que ça implique ?</strong>"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Déclarer chaque année, avant le 30 septembre, les consommations de l'année précédente sur la plateforme OPERAT de l'ADEME.",
+      "Réduire la consommation d'énergie finale de <strong>40 % en 2030</strong>, 50 % en 2040 et 60 % en 2050, par rapport à une année de référence choisie entre 2010 et 2019 (ou atteindre un seuil fixé en valeur absolue)."
+     ]
+    },
+    {
+     "t": "p",
+     "html": "<strong>Et si l'objectif n'est pas tenu ?</strong> Après mise en demeure, le préfet peut publier le nom de l'entreprise sur un site de l'État et infliger une amende jusqu'à 7 500 € pour une personne morale (1 500 € pour une personne physique)."
+    }
+   ]
+  },
+  {
+   "kind": "free",
+   "nodes": [
+    {
+     "t": "h",
+     "l": 2,
+     "html": "La GTB Weoz de Legrand"
+    },
+    {
+     "t": "p",
+     "html": "Weoz est la solution de gestion technique du bâtiment de Legrand, conçue pour les bâtiments de petite et moyenne taille, en construction neuve comme en rénovation."
+    },
+    {
+     "t": "p",
+     "html": "Elle permet de viser les classes A ou B de la norme EN ISO 52120-1, au-delà du minimum exigé par le décret BACS."
+    },
+    {
+     "t": "h",
+     "l": 3,
+     "html": "Comment ça fonctionne"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "<strong>Des compteurs d'énergie dans le tableau électrique</strong> mesurent les consommations par usage : chauffage, climatisation, éclairage, prises.",
+      "<strong>Des gestionnaires de zones</strong> pilotent chaque espace (open space, salle de réunion, accueil) selon ses horaires et son occupation.",
+      "<strong>Des détecteurs Light Up</strong> mesurent la présence, le nombre d'occupants, la température, l'humidité, le bruit et la qualité de l'air.",
+      "<strong>La climatisation existante</strong>, de la plupart des grandes marques, se raccorde grâce aux passerelles Airzone intégrées à Weoz.",
+      "<strong>L'application Building + Manager</strong> et un tableau de bord permettent de tout suivre et ajuster à distance, y compris sur plusieurs sites."
+     ]
+    },
+    {
+     "t": "h",
+     "l": 3,
+     "html": "Concrètement, au quotidien"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Le chauffage et la climatisation passent automatiquement en réduit le soir, le week-end et pendant les congés.",
+      "L'éclairage s'éteint automatiquement dans une salle vide.",
+      "Une alerte vous prévient si une consommation anormale apparaît la nuit ou si un équipement tombe en panne.",
+      "Les consommations sont historisées et exportables pour préparer votre déclaration OPERAT."
+     ]
+    },
+    {
+     "t": "p",
+     "html": "La climatisation est souvent le premier poste à piloter : découvrez nos solutions de <a href=\"/climatisation-reversible-atlantic\">climatisation réversible</a>. Pour les petits locaux et les habitations, la <a href=\"/domoconnect\">domotique</a> offre le même principe à plus petite échelle."
+    }
+   ]
+  },
+  {
+   "kind": "free",
+   "nodes": [
+    {
+     "t": "h",
+     "l": 2,
+     "html": "Questions fréquentes"
+    },
+    {
+     "t": "h",
+     "l": 3,
+     "html": "Mon bâtiment est-il concerné par le décret BACS ?"
+    },
+    {
+     "t": "p",
+     "html": "Relevez la puissance nominale utile de votre chauffage et de votre climatisation, indiquée sur leur plaque signalétique ou dans le dossier technique. Pour une pompe à chaleur réversible, retenez la plus élevée des deux puissances (chaud ou froid), sans les additionner ; en revanche, plusieurs pompes à chaleur d'un même bâtiment s'additionnent. En dessous de 70 kW, vous n'êtes pas concerné. Entre 70 et 290 kW, l'échéance est le 1er janvier 2030. Au-delà de 290 kW, l'obligation s'applique déjà. Nous faisons ce relevé avec vous lors de la visite."
+    },
+    {
+     "t": "h",
+     "l": 3,
+     "html": "Je loue mes locaux : qui doit agir ?"
+    },
+    {
+     "t": "p",
+     "html": "Pour le décret tertiaire, le propriétaire et le locataire sont co-responsables, et le bail répartit les actions entre eux. Pour le décret BACS, l'obligation suit en général les équipements de chauffage et de climatisation. Le plus simple est d'en parler avec votre bailleur avant de lancer l'étude."
+    },
+    {
+     "t": "h",
+     "l": 3,
+     "html": "Mon bâtiment n'est concerné par aucun des deux décrets : une GTB a-t-elle un intérêt ?"
+    },
+    {
+     "t": "p",
+     "html": "Oui. Selon l'ADEME, une GTB permet en moyenne 20 à 30 % d'économies d'énergie. Weoz est pensée pour les petits et moyens bâtiments : agences, cabinets, commerces, petits bureaux. Elle est aussi utile pour suivre plusieurs sites depuis une seule application."
+    },
+    {
+     "t": "h",
+     "l": 3,
+     "html": "Existe-t-il des aides pour installer une GTB ?"
+    },
+    {
+     "t": "p",
+     "html": "Oui, les Certificats d'Économies d'Énergie (CEE) peuvent financer une partie d'une GTB de classe A ou B, au titre de la fiche BAT-TH-116, sous conditions. Nous vous orientons vers les bons interlocuteurs pour vérifier l'éligibilité de votre projet et monter le dossier."
+    },
+    {
+     "t": "h",
+     "l": 3,
+     "html": "Pouvez-vous m'aider pour la déclaration OPERAT ?"
+    },
+    {
+     "t": "p",
+     "html": "Oui. La GTB Weoz historise vos consommations par usage, ce qui facilite la déclaration annuelle. Pour la déclaration elle-même, nous vous proposons le Service Pack décret tertiaire de Legrand, conçu pour répondre aux obligations déclaratives annuelles."
+    },
+    {
+     "t": "h",
+     "l": 3,
+     "html": "Quelle différence entre GTB et domotique ?"
+    },
+    {
+     "t": "p",
+     "html": "Le principe est le même : automatiser et piloter les équipements. La domotique s'adresse aux logements, la GTB aux bâtiments professionnels, avec en plus le suivi des consommations par usage et les fonctions exigées par le décret BACS. Voir notre page <a href=\"/domoconnect\">domotique</a>."
+    },
+    {
+     "t": "h",
+     "l": 3,
+     "html": "Combien coûte une GTB ?"
+    },
+    {
+     "t": "p",
+     "html": "Une GTB comprend un coût initial, qui dépend de la taille et de la complexité du bâtiment : nombre de zones, équipements à raccorder et capacité de ces équipements à communiquer."
+    },
+    {
+     "t": "p",
+     "html": "S'y ajoute un abonnement mensuel pour le pilotage et le suivi à distance."
+    },
+    {
+     "t": "p",
+     "html": "Nous chiffrons les deux précisément lors de l'étude, qui est gratuite."
+    },
+    {
+     "t": "h",
+     "l": 3,
+     "html": "Zone d'intervention"
+    },
+    {
+     "t": "p",
+     "html": "HQT Systèmes accompagne les bureaux, commerces et établissements recevant du public dans les Yvelines (Saint-Quentin-en-Yvelines, Versailles), l'Essonne et les Hauts-de-Seine, ainsi qu'au Havre et en Seine-Maritime. <a href=\"/contact\">Demandez votre étude gratuite</a> : nous vérifions avec vous ce que les décrets imposent à votre bâtiment."
+    }
+   ]
+  },
+  {
+   "kind": "list",
+   "nodes": [
+    {
+     "t": "p",
+     "html": "Notre accompagnement sur-mesure"
+    },
+    {
+     "t": "h",
+     "l": 2,
+     "html": "Diagnostic réglementaire et technique"
+    },
+    {
+     "t": "p",
+     "html": "Relevé des puissances, des surfaces et des équipements en place. Nous vous disons clairement si les décrets BACS et tertiaire vous concernent, à quelle date, et quels postes piloter en premier."
+    },
+    {
+     "t": "h",
+     "l": 2,
+     "html": "Installation et paramétrage Weoz"
+    },
+    {
+     "t": "p",
+     "html": "Pose des compteurs d'énergie et des gestionnaires de zones, raccordement du chauffage, de la climatisation et de l'éclairage, câblage <a href=\"/reseau\">réseau</a>. Les scénarios sont réglés sur vos horaires réels, avec vous. Électricien Certifié Legrand, nous sommes formés par Legrand à la GTB Weoz et installons son matériel d'origine."
+    },
+    {
+     "t": "h",
+     "l": 2,
+     "html": "Suivi dans la durée"
+    },
+    {
+     "t": "p",
+     "html": "Alertes en cas de dérive et ajustement des réglages après quelques semaines d'usage. Pour la déclaration OPERAT, nous vous proposons le Service Pack décret tertiaire de Legrand. Un contrat de <a href=\"/maintenance\">maintenance</a> peut compléter l'installation. Pour aller plus loin : <a href=\"/optimisation-energetique\">optimisation énergétique</a>."
+    }
+   ]
+  }
+ ]
+}

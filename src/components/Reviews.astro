@@ -1,0 +1,8 @@
+---
+import { SITE } from '../data/site';
+const { id } = Astro.props;
+---
+<div class="reviews" data-reviews>
+  <div class="sk-ww-google-reviews" data-embed-id={id}></div>
+  <a class="btn alt" href={SITE.maps}>Voir les avis sur Google</a>
+</div>

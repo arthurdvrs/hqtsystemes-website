@@ -1,0 +1,773 @@
+{
+ "slug": "reseau",
+ "title": "Câblage RJ45 & Wi-Fi pro Yvelines & Le Havre | HQT Systèmes",
+ "description": "Installation de réseaux informatiques, câblage RJ45, baies de brassage et Wi-Fi professionnel dans les Yvelines et au Havre avec HQT Systèmes",
+ "ld": [
+  {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "Organization",
+     "@id": "https://www.hqtsystemes.fr/#organization",
+     "name": "HQT Systèmes",
+     "url": "https://www.hqtsystemes.fr/",
+     "logo": "https://images.squarespace-cdn.com/content/v1/6a31ade540a720118634aa19/1781640684497-MVIWLAFLVYULC2DJ2071/LogoHQTSyst%C3%A8mes_v0.png",
+     "image": "https://images.squarespace-cdn.com/content/v1/6a31ade540a720118634aa19/1781640684497-MVIWLAFLVYULC2DJ2071/LogoHQTSyst%C3%A8mes_v0.png",
+     "email": "hqt@hqtsystemes.com",
+     "telephone": "+33743538448",
+     "foundingDate": "2026",
+     "founder": {
+      "@id": "https://www.hqtsystemes.fr/#founder"
+     },
+     "description": "Électricien certifié Legrand et installateur Tesla, spécialisé en installation de bornes de recharge IRVE, climatisation réversible (PAC air-air), domotique, gestion technique du bâtiment (GTB) et infrastructures réseaux. Intervention dans les Yvelines (45 min autour de Voisins-le-Bretonneux) et en Seine-Maritime (45 min autour du Havre)",
+     "sameAs": [
+      "https://www.pagesjaunes.fr/pros/65281142",
+      "https://ringtwice.fr/fr/listworkers/535938-jeremie-h",
+      "https://fr.trustpilot.com/review/hqtsystemes.fr",
+      "https://www.linkedin.com/company/hqt-systemes/",
+      "https://www.societe.com/societe/hqt-systemes-103867735.html",
+      "https://www.google.com/maps?cid=14452813097013271619",
+      "https://www.bing.com/maps?ss=ypid.YN71C2DE08350F7DF3"
+     ],
+     "subOrganization": [
+      {
+       "@id": "https://www.hqtsystemes.fr/#agence-yvelines"
+      },
+      {
+       "@id": "https://www.hqtsystemes.fr/#agence-havre"
+      }
+     ]
+    },
+    {
+     "@type": "Person",
+     "@id": "https://www.hqtsystemes.fr/#founder",
+     "name": "Jérémie Haquet",
+     "jobTitle": "Fondateur et dirigeant",
+     "worksFor": {
+      "@id": "https://www.hqtsystemes.fr/#organization"
+     },
+     "description": "Jérémie Haquet a passé 25 ans en ingénierie automobile — logiciels de contrôle moteur, développement de véhicules électriques — avant de se former comme électricien du bâtiment et de fonder HQT Systèmes en 2026. Propriétaire d'un véhicule électrique, il est sociétaire de la coopérative climat Team for the Planet et actionnaire du fabricant de véhicules utilitaires électriques Midipile.",
+     "memberOf": {
+      "@type": "Organization",
+      "name": "Team for the Planet"
+     },
+     "hasCredential": [
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "diplôme",
+       "name": "Titre professionnel Électricien d'équipement du bâtiment",
+       "recognizedBy": {
+        "@type": "GovernmentOrganization",
+        "name": "Ministère du Travail et des Solidarités"
+       },
+       "dateCreated": "2026-03-06",
+       "educationalLevel": "Niveau 3 du cadre national des certifications professionnelles"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "formation",
+       "name": "Formation IRVE niveau 1 (P1) : bornes de recharge non communicantes, référentiel EV Ready 1.4",
+       "recognizedBy": {
+        "@type": "Organization",
+        "name": "Legrand (formation clients)",
+        "url": "https://www.legrand.fr/"
+       },
+       "dateCreated": "2025-10-21"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "formation",
+       "name": "Formation IRVE niveau 2 (P2) : bornes communicantes, habitat collectif et tertiaire, pilotage de puissance",
+       "recognizedBy": {
+        "@type": "Organization",
+        "name": "Legrand (formation clients)",
+        "url": "https://www.legrand.fr/"
+       },
+       "dateCreated": "2025-10-23"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "formation",
+       "name": "Formation maintenance des infrastructures de recharge jusqu'à 22 kW (MA1, NF X 60-000)",
+       "recognizedBy": {
+        "@type": "Organization",
+        "name": "Legrand (formation clients)",
+        "url": "https://www.legrand.fr/"
+       },
+       "dateCreated": "2025-12-12"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "formation",
+       "name": "Formation Dimensionner et sélectionner une pompe à chaleur air/air réversible (CLM1-01)",
+       "recognizedBy": {
+        "@type": "Organization",
+        "name": "Groupe Atlantic (CESC, centre de formation de Maxéville)",
+        "url": "https://www.atlantic.fr/"
+       },
+       "dateCreated": "2026-10-19"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "formation",
+       "name": "Formation Installer et préparer la mise en service d'une pompe à chaleur air/air réversible (CLM1-13)",
+       "recognizedBy": {
+        "@type": "Organization",
+        "name": "Groupe Atlantic (CESC, centre de formation de Maxéville)",
+        "url": "https://www.atlantic.fr/"
+       },
+       "dateCreated": "2026-11-05"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "habilitation",
+       "name": "Formation à l'habilitation électrique B2V / B2 basse tension (NF C 18-510)",
+       "recognizedBy": {
+        "@type": "Organization",
+        "name": "Certalis"
+       },
+       "dateCreated": "2026-03-24"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "habilitation",
+       "name": "Formation à l'habilitation électrique BR photovoltaïque (NF C 18-510)",
+       "dateCreated": "2026-03-02"
+      }
+     ]
+    },
+    {
+     "@type": "OfferCatalog",
+     "@id": "https://www.hqtsystemes.fr/#services",
+     "name": "Domaines d'expertise HQT Systèmes",
+     "itemListElement": [
+      {
+       "@type": "Offer",
+       "itemOffered": {
+        "@type": "Service",
+        "name": "Électricité & Rénovation",
+        "url": "https://www.hqtsystemes.fr/renovationsmiseauxnormes"
+       }
+      },
+      {
+       "@type": "Offer",
+       "itemOffered": {
+        "@type": "Service",
+        "name": "Infrastructures IRVE (bornes de recharge)",
+        "url": "https://www.hqtsystemes.fr/borne-de-recharge"
+       }
+      },
+      {
+       "@type": "Offer",
+       "itemOffered": {
+        "@type": "Service",
+        "name": "Domotique & Connecté",
+        "url": "https://www.hqtsystemes.fr/domoconnect"
+       }
+      },
+      {
+       "@type": "Offer",
+       "itemOffered": {
+        "@type": "Service",
+        "name": "Autoconsommation & Énergie",
+        "url": "https://www.hqtsystemes.fr/optimisation-energetique"
+       }
+      },
+      {
+       "@type": "Offer",
+       "itemOffered": {
+        "@type": "Service",
+        "name": "Infrastructures Réseaux",
+        "url": "https://www.hqtsystemes.fr/reseau"
+       }
+      },
+      {
+       "@type": "Offer",
+       "itemOffered": {
+        "@type": "Service",
+        "name": "Gestion Technique du Bâtiment (GTB)",
+        "url": "https://www.hqtsystemes.fr/gtb"
+       }
+      },
+      {
+       "@type": "Offer",
+       "itemOffered": {
+        "@type": "Service",
+        "name": "Installation de cuisines",
+        "url": "https://www.hqtsystemes.fr/autres-chantiers"
+       }
+      },
+      {
+       "@type": "Offer",
+       "itemOffered": {
+        "@type": "Service",
+        "name": "Climatisation réversible",
+        "url": "https://www.hqtsystemes.fr/climatisation-reversible-atlantic"
+       }
+      }
+     ]
+    },
+    {
+     "@type": "Electrician",
+     "@id": "https://www.hqtsystemes.fr/#agence-yvelines",
+     "name": "HQT Systèmes — Agence Yvelines",
+     "url": "https://www.hqtsystemes.fr/",
+     "parentOrganization": {
+      "@id": "https://www.hqtsystemes.fr/#organization"
+     },
+     "image": "https://images.squarespace-cdn.com/content/v1/6a31ade540a720118634aa19/1781640684497-MVIWLAFLVYULC2DJ2071/LogoHQTSyst%C3%A8mes_v0.png",
+     "description": "Électricien certifié Legrand et installateur Tesla, spécialisé en installation de bornes de recharge IRVE, climatisation réversible (PAC air-air), domotique, gestion technique du bâtiment (GTB) et infrastructures réseaux. Intervention dans les Yvelines (45 min autour de Voisins-le-Bretonneux) et en Seine-Maritime (45 min autour du Havre)",
+     "email": "hqt@hqtsystemes.com",
+     "telephone": "+33743538448",
+     "priceRange": "$$",
+     "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "2 Rue Rachel Carson",
+      "postalCode": "78960",
+      "addressLocality": "Voisins-le-Bretonneux",
+      "addressRegion": "Île-de-France",
+      "addressCountry": "FR"
+     },
+     "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 48.7630455,
+      "longitude": 2.0416964
+     },
+     "areaServed": [
+      {
+       "@type": "AdministrativeArea",
+       "name": "Yvelines"
+      },
+      {
+       "@type": "AdministrativeArea",
+       "name": "Essonne"
+      },
+      {
+       "@type": "AdministrativeArea",
+       "name": "Hauts-de-Seine"
+      }
+     ],
+     "openingHoursSpecification": {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday",
+       "Saturday"
+      ],
+      "opens": "08:00",
+      "closes": "19:00"
+     },
+     "hasCredential": [
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "certification",
+       "name": "Qualification Qualifelec IRVE indices 1, 2 et maintenance 1 (probatoire), certificat n° 167489 valable jusqu'au 06/07/2027",
+       "recognizedBy": {
+        "@type": "Organization",
+        "name": "Qualifelec",
+        "url": "https://www.qualifelec.fr/"
+       },
+       "url": "https://www.qualifelec.fr/certifmoteur/62928/1046447.pdf"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "référencement",
+       "name": "Installateur référencé Advenir (bornes de recharge)",
+       "recognizedBy": {
+        "@type": "Organization",
+        "name": "Programme Advenir (Avere-France)",
+        "url": "https://advenir.mobi/"
+       },
+       "url": "https://advenir.mobi/trouver-un-installateur/?data=HQT&postcode=78"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "certification",
+       "name": "Électricien certifié Legrand"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "certification",
+       "name": "Installateur certifié Tesla"
+      }
+     ],
+     "sameAs": [
+      "https://maps.app.goo.gl/VVk9mPWPA2rG8Exr9",
+      "https://share.google/sjsGGPWWroimJM58m",
+      "https://www.google.com/maps?cid=14452813097013271619"
+     ],
+     "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": 5,
+      "bestRating": 5,
+      "reviewCount": 26
+     },
+     "hasOfferCatalog": {
+      "@id": "https://www.hqtsystemes.fr/#services"
+     }
+    },
+    {
+     "@type": "Electrician",
+     "@id": "https://www.hqtsystemes.fr/#agence-havre",
+     "name": "HQT Systèmes — Agence Le Havre",
+     "url": "https://www.hqtsystemes.fr/",
+     "parentOrganization": {
+      "@id": "https://www.hqtsystemes.fr/#organization"
+     },
+     "image": "https://images.squarespace-cdn.com/content/v1/6a31ade540a720118634aa19/1781640684497-MVIWLAFLVYULC2DJ2071/LogoHQTSyst%C3%A8mes_v0.png",
+     "description": "Agence HQT Systèmes au Havre : électricien certifié Legrand et installateur Tesla, spécialisé en bornes de recharge IRVE, climatisation réversible (PAC air-air), domotique, GTB et infrastructures réseaux. Intervention dans un rayon de 45 minutes autour du Havre (Seine-Maritime).",
+     "email": "hqt@hqtsystemes.com",
+     "telephone": "+33743538448",
+     "priceRange": "$$",
+     "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "9 rue Louis Leprevost",
+      "postalCode": "76620",
+      "addressLocality": "Le Havre",
+      "addressRegion": "Normandie",
+      "addressCountry": "FR"
+     },
+     "areaServed": [
+      {
+       "@type": "AdministrativeArea",
+       "name": "Seine-Maritime"
+      }
+     ],
+     "openingHoursSpecification": {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday",
+       "Saturday"
+      ],
+      "opens": "08:00",
+      "closes": "19:00"
+     },
+     "hasCredential": [
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "certification",
+       "name": "Qualification Qualifelec IRVE indices 1, 2 et maintenance 1 (probatoire), certificat n° 167489 valable jusqu'au 06/07/2027",
+       "recognizedBy": {
+        "@type": "Organization",
+        "name": "Qualifelec",
+        "url": "https://www.qualifelec.fr/"
+       },
+       "url": "https://www.qualifelec.fr/certifmoteur/62928/1046447.pdf"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "référencement",
+       "name": "Installateur référencé Advenir (bornes de recharge)",
+       "recognizedBy": {
+        "@type": "Organization",
+        "name": "Programme Advenir (Avere-France)",
+        "url": "https://advenir.mobi/"
+       },
+       "url": "https://advenir.mobi/trouver-un-installateur/?data=HQT&postcode=78"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "certification",
+       "name": "Électricien certifié Legrand"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "certification",
+       "name": "Installateur certifié Tesla"
+      }
+     ],
+     "hasOfferCatalog": {
+      "@id": "https://www.hqtsystemes.fr/#services"
+     }
+    }
+   ]
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "@id": "https://www.hqtsystemes.fr/reseau#faq",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Câble ou Wi-Fi : que choisir ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Les deux se complètent. Le câble relie les postes fixes, les imprimantes, les caméras et les points d'accès : il est stable et rapide. Le Wi-Fi sert à la mobilité. Un bon Wi-Fi repose d'ailleurs sur des points d'accès reliés par câble."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Quelle différence entre un câble de catégorie 6 et 6A ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "La catégorie 6 convient à un débit de 1 Gbit/s sur 100 mètres. La catégorie 6A permet 10 Gbit/s sur la même distance : c'est le choix à privilégier pour une installation neuve appelée à durer."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Combien de points d'accès Wi-Fi faut-il ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Cela dépend de la surface, des murs et du nombre d'appareils. Nous réalisons une étude de couverture, comme dans l'exemple du parking de copropriété présenté sur cette page."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Pouvez-vous travailler avec notre service ou notre prestataire informatique ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Oui, c'est souvent le cas. Nous réalisons l'infrastructure physique et validons l'architecture avec vos interlocuteurs informatiques, comme pour le projet Vectio Consulting."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Le réseau peut-il alimenter des caméras ou des téléphones ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Oui. Avec la technologie PoE, le câble réseau transporte à la fois les données et l'alimentation des caméras, des téléphones IP et des points d'accès Wi-Fi."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Combien coûte une installation ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Le prix dépend du nombre de prises, de la longueur des câbles et du matériel actif. Il est chiffré après l'étude ; l'étude et le devis sont gratuits."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Intervenez-vous dans ma commune ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Nous intervenons dans les Yvelines, autour de Voisins-le-Bretonneux, et au Havre et son agglomération. Pour une autre commune, contactez-nous."
+     }
+    }
+   ]
+  }
+ ],
+ "sections": [
+  {
+   "kind": "free",
+   "nodes": [
+    {
+     "t": "h",
+     "l": 1,
+     "html": "Câblage Informatique et Réseaux VDI"
+    },
+    {
+     "t": "p",
+     "html": "Assurez une connectivité performante et infaillible à votre entreprise. Nous concevons et déployons des infrastructures réseaux sur-mesure pour répondre à vos exigences de débit, de communication et de sécurité."
+    },
+    {
+     "t": "cta",
+     "html": "Demander une étude gratuite",
+     "href": "/contact"
+    },
+    {
+     "t": "cta",
+     "html": "📞 07 43 53 84 48",
+     "href": "tel:+33743538448"
+    },
+    {
+     "t": "img",
+     "src": "routeur-lan-wifi-wan-dlink.jpg",
+     "alt": "Un routeur de marque Netgear connecté, dans une baie, à un switch Netgear, une box fibre Orange et une box fibre Free"
+    }
+   ]
+  },
+  {
+   "kind": "free",
+   "nodes": [
+    {
+     "t": "h",
+     "l": 2,
+     "html": "Un réseau pour répondre à des besoins variés"
+    },
+    {
+     "t": "p",
+     "html": "Dans le cadre professionnel, vous avez besoin de développer une nouvelle infrastructure afin de répondre au cahier des charges de l’ISO 27001 ?"
+    },
+    {
+     "t": "p",
+     "html": "Au sein d’une copropriété, les parkings tous-terrains ne sont pas couverts par la 5G ?"
+    },
+    {
+     "t": "p",
+     "html": "Dans votre maison, vous aimeriez disposer d’une couverture parfaite, de structurer vos réseaux selon leurs utilisations ?"
+    },
+    {
+     "t": "p",
+     "html": "Vous avez besoin d’une couverture jusqu’au fond du jardin ? Des solutions existent !"
+    },
+    {
+     "t": "p",
+     "html": "Je suis en mesure de vous proposer la solution la plus adaptée : filaire, wifi, fibrée ou mixte."
+    },
+    {
+     "t": "p",
+     "html": "À la maison, un Wi-Fi qui ne couvre pas tout le logement se règle souvent sans tout recâbler : voir notre article sur le <a href=\"/conseils-actualite/wifi-qui-ne-capte-pas-partout-dans-la-maison-voici-comment-y-remdier-durablement\">Wi-Fi qui ne capte pas partout</a>. Le réseau sert aussi de support à la <a href=\"/domoconnect\">domotique</a> et à la <a href=\"/gtb\">GTB</a>."
+    }
+   ]
+  },
+  {
+   "kind": "free",
+   "nodes": [
+    {
+     "t": "h",
+     "l": 2,
+     "html": "Pour qui ?"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "<strong>Entreprises et bureaux.</strong> Câblage des postes de travail, baie de brassage, Wi-Fi couvrant tout le plateau, réseau séparé pour les invités. Le réseau VDI (voix, données, images) transporte sur un même câblage l'informatique, la téléphonie et la vidéo.",
+      "<strong>Copropriétés.</strong> Couverture Wi-Fi des parkings souterrains et des parties communes, réseau administrable par le conseil syndical.",
+      "<strong>Particuliers.</strong> Prises RJ45 dans les pièces qui en ont besoin, points d'accès Wi-Fi reliés par câble, coffret de communication rangé et repéré. Voir notre article sur le <a href=\"/conseils-actualite/wifi-qui-ne-capte-pas-partout-dans-la-maison-voici-comment-y-remdier-durablement\">Wi-Fi qui ne capte pas partout</a>."
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "free",
+   "nodes": [
+    {
+     "t": "h",
+     "l": 2,
+     "html": "Exemple d’étude pour la société <a href=\"https://www.vectio-consulting.fr/\">Vectio Consulting</a>"
+    },
+    {
+     "t": "p",
+     "html": "La société souhaitait équiper son plateau d’ingénierie d’un réseau mixte filaire et wifi sécurisé, administrable à distance et répondant aux contraintes de la norme ISO 27001."
+    },
+    {
+     "t": "p",
+     "html": "Le plateau, lors de leur sollicitation, n’était pas du tout aménagé. Je leur ai proposé un visuel afin de pouvoir placer les prises RJ45 et positionner au mieux le point d’accès wifi."
+    },
+    {
+     "t": "img",
+     "src": "conception-3d-plateau-vectio.jpg",
+     "alt": "Conception 3D de l'aménagement d'un plateau d'ingénierie afin d'implanter des prises réseaux et des points d'accès Wifi pour la société Vectio consulting"
+    },
+    {
+     "t": "img",
+     "src": "architecture-simplifiee-reseau-plateau-vectio.jpg",
+     "alt": "Schéma de réseau informatique montrant une architecture simplifiée comprenant deux modems fibre, un routeur, un switch, plusieurs ordinateurs en espace de travail, une gestion informatique distante, un point d'accès sans fil et une liaison sans fil."
+    },
+    {
+     "t": "p",
+     "html": "J’ai proposé et schématisé l’architecture que j’imaginais mettre en place afin que la société puisse valider le concept en interne avec le service IT"
+    },
+    {
+     "t": "img",
+     "src": "conception-3d-integration-plateau-vectio.jpg",
+     "alt": "Plan d'une installation réseau domestique montrant un routeur, un switch, des modems, un point d'accès Wi-Fi, et un câblage Ethernet non représenté."
+    },
+    {
+     "t": "p",
+     "html": "J’ai complété la conception 3D du plateau avec les différents éléments constitutifs de l’infrastructure réseau : baie, modems, routeur, switch et point d’accès."
+    }
+   ]
+  },
+  {
+   "kind": "free",
+   "nodes": [
+    {
+     "t": "h",
+     "l": 2,
+     "html": "Exemple d’étude pour une copropriété"
+    },
+    {
+     "t": "p",
+     "html": "Une copropriété souhaitait disposer d’une couverture réseau wifi dans son parking souterrain."
+    },
+    {
+     "t": "p",
+     "html": "En effet, certains copropriétaires voulaient disposer d’internet pour mettre à jour les logiciels de leurs véhicules la nuit, d’autres piloter leur borne de recharge et encore d’autres, pouvoir appeler les urgences en cas de malaise ou de problème de sécurité."
+    },
+    {
+     "t": "p",
+     "html": "La réponse : installer un réseau wifi fiable et administrable par le conseil syndical."
+    },
+    {
+     "t": "p",
+     "html": "« Un Wi-Fi dans le parking permet aux résidents âgés d'appeler les secours… » Jérémie Haquet, dans <a href=\"/about#presse\">Le MAG Vicinois n° 128</a> (novembre 2026)."
+    },
+    {
+     "t": "p",
+     "html": "Etude de couverture avec différents nombres de points d’accès."
+    },
+    {
+     "t": "p",
+     "html": "Cheminement des câbles dans les chemins existants"
+    },
+    {
+     "t": "p",
+     "html": "Proposition de matériels"
+    },
+    {
+     "t": "img",
+     "src": "couverture-wifi-theorique.jpg",
+     "alt": "Plan détaillé d'un parking souterrain, mettant en évidence des zones de couverture pour chaque point d'accès wifi sur une surface totale de 920 m²."
+    },
+    {
+     "t": "img",
+     "src": "cheminement-cables-ethernet.jpg",
+     "alt": "Plan détaillé d'un parking souterrain, mettant en évidence des zones de couverture pour chaque point d'accès wifi et le cheminement des cables ethernet"
+    },
+    {
+     "t": "img",
+     "src": "propostion-materiels-reseau.jpg",
+     "alt": "Boîtier de serveur vide en haut, panneau de connexion réseau avec câbles Ethernet en bas"
+    }
+   ]
+  },
+  {
+   "kind": "list",
+   "nodes": [
+    {
+     "t": "p",
+     "html": "Une infrastructure solide pour vos données :"
+    },
+    {
+     "t": "h",
+     "l": 2,
+     "html": "Câblage Structuré (RJ45)"
+    },
+    {
+     "t": "p",
+     "html": "Déploiement de prises RJ45 (Catégorie 6, 6A) pour vos postes de travail, caméras et téléphones IP, avec un cheminement de câbles discret et normé."
+    },
+    {
+     "t": "h",
+     "l": 2,
+     "html": "Baies de Brassage"
+    },
+    {
+     "t": "p",
+     "html": "Fourniture, pose et câblage de baies informatiques ou coffrets de communication pour centraliser, organiser et sécuriser l'ensemble de vos flux de données."
+    },
+    {
+     "t": "h",
+     "l": 2,
+     "html": "Couverture Wi-Fi Professionnelle"
+    },
+    {
+     "t": "p",
+     "html": "Étude d'implantation et installation de bornes Wi-Fi performantes pour garantir une couverture optimale et sans coupure dans tous vos bureaux ou entrepôts."
+    }
+   ]
+  },
+  {
+   "kind": "free",
+   "nodes": [
+    {
+     "t": "h",
+     "l": 2,
+     "html": "Comment se déroule un projet réseau ?"
+    },
+    {
+     "t": "ol",
+     "items": [
+      "<strong>Étude gratuite.</strong> Visite ou travail sur plan : nombre de postes, usages, contraintes du bâtiment, sécurité attendue.",
+      "<strong>Architecture et visuel.</strong> Un schéma du réseau et une implantation des prises, de la baie et des points d'accès, à valider avec vous ou avec votre service informatique.",
+      "<strong>Installation.</strong> Passage des câbles dans les cheminements existants quand c'est possible, pose des prises, de la baie et des points d'accès.",
+      "<strong>Tests et mise en service.</strong> Chaque liaison est testée et repérée, le Wi-Fi est configuré et sa couverture vérifiée. Vous recevez le plan ou le schéma de l'installation en fin de chantier."
+     ]
+    },
+    {
+     "t": "p",
+     "html": "Matériel posé : Netgear, TP-Link et Gigamedia."
+    },
+    {
+     "t": "h",
+     "l": 2,
+     "html": "Zone d'intervention"
+    },
+    {
+     "t": "p",
+     "html": "<strong>Yvelines</strong> : depuis Voisins-le-Bretonneux, dans un rayon d'environ 45 minutes, notamment à Voisins-le-Bretonneux, Montigny-le-Bretonneux, Guyancourt, Magny-les-Hameaux, Élancourt, Maurepas, Plaisir, Versailles et Saint-Cyr-l'École."
+    },
+    {
+     "t": "p",
+     "html": "<strong>Seine-Maritime</strong> : depuis notre agence du Havre, au Havre et dans son agglomération (Sainte-Adresse, Harfleur, Montivilliers, Gonfreville-l'Orcher…)."
+    },
+    {
+     "t": "h",
+     "l": 2,
+     "html": "Questions fréquentes"
+    },
+    {
+     "t": "h",
+     "l": 3,
+     "html": "Câble ou Wi-Fi : que choisir ?"
+    },
+    {
+     "t": "p",
+     "html": "Les deux se complètent. Le câble relie les postes fixes, les imprimantes, les caméras et les points d'accès : il est stable et rapide. Le Wi-Fi sert à la mobilité. Un bon Wi-Fi repose d'ailleurs sur des points d'accès reliés par câble."
+    },
+    {
+     "t": "h",
+     "l": 3,
+     "html": "Quelle différence entre un câble de catégorie 6 et 6A ?"
+    },
+    {
+     "t": "p",
+     "html": "La catégorie 6 convient à un débit de 1 Gbit/s sur 100 mètres. La catégorie 6A permet 10 Gbit/s sur la même distance : c'est le choix à privilégier pour une installation neuve appelée à durer."
+    },
+    {
+     "t": "h",
+     "l": 3,
+     "html": "Combien de points d'accès Wi-Fi faut-il ?"
+    },
+    {
+     "t": "p",
+     "html": "Cela dépend de la surface, des murs et du nombre d'appareils. Nous réalisons une étude de couverture, comme dans l'exemple du parking de copropriété présenté sur cette page."
+    },
+    {
+     "t": "h",
+     "l": 3,
+     "html": "Pouvez-vous travailler avec notre service ou notre prestataire informatique ?"
+    },
+    {
+     "t": "p",
+     "html": "Oui, c'est souvent le cas. Nous réalisons l'infrastructure physique et validons l'architecture avec vos interlocuteurs informatiques, comme pour le projet Vectio Consulting."
+    },
+    {
+     "t": "h",
+     "l": 3,
+     "html": "Le réseau peut-il alimenter des caméras ou des téléphones ?"
+    },
+    {
+     "t": "p",
+     "html": "Oui. Avec la technologie PoE, le câble réseau transporte à la fois les données et l'alimentation des caméras, des téléphones IP et des points d'accès Wi-Fi."
+    },
+    {
+     "t": "h",
+     "l": 3,
+     "html": "Combien coûte une installation ?"
+    },
+    {
+     "t": "p",
+     "html": "Le prix dépend du nombre de prises, de la longueur des câbles et du matériel actif. Il est chiffré après l'étude ; l'étude et le devis sont gratuits."
+    },
+    {
+     "t": "h",
+     "l": 3,
+     "html": "Intervenez-vous dans ma commune ?"
+    },
+    {
+     "t": "p",
+     "html": "Nous intervenons dans les Yvelines, autour de Voisins-le-Bretonneux, et au Havre et son agglomération. Pour une autre commune, <a href=\"/contact\">contactez-nous</a>."
+    }
+   ]
+  }
+ ]
+}

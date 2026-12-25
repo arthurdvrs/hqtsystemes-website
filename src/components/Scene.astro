@@ -1,0 +1,12 @@
+---
+import type { Station } from '../scripts/house';
+interface Props { station: Station; night?: boolean }
+const { station, night } = Astro.props;
+const n = night ? '-nuit' : '';
+---
+<div class="scene" data-scene={station} data-night={night ? '1' : '0'} aria-hidden="true">
+  <picture>
+    <source media="(max-width: 899px)" srcset={`/scene/${station}${n}-m.webp`} />
+    <img src={`/scene/${station}${n}.webp`} alt="" width="1440" height="900" fetchpriority="high" />
+  </picture>
+</div>

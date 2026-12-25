@@ -1,0 +1,36 @@
+---
+import Base from '../layouts/Base.astro';
+import Chunk from './Chunk.astro';
+import Nodes from './Nodes.astro';
+import Scene from './Scene.astro';
+import { chunks, plain, type Page } from '../lib/content';
+import { STATIONS } from '../data/site';
+interface Props { page: Page }
+const { page } = Astro.props;
+const all = chunks(page);
+const i = all.findIndex((c) => c.layout === 'hero');
+const hero = all[i];
+const station = STATIONS[page.slug];
+// Le haut de page garde le texte d'introduction et les boutons ; le reste passe dessous.
+const stops = hero.nodes.findIndex((n, k) => ['img', 'form', 'ul', 'eyebrow'].includes(n.t) || (n.t === 'p' && k > 1));
+const cut = !station ? 0 : stops < 0 ? hero.nodes.length : stops;
+const late = hero.nodes.slice(cut);
+const intro = [...hero.nodes.slice(0, cut), ...late.filter((n) => n.t === 'cta')];
+const under = late.filter((n) => n.t !== 'cta');
+const rest = all.slice(i + 1);
+let n = 0;
+---
+<Base title={page.title} description={page.description} ld={page.ld} crumbs={[{ name: plain(hero.title!), path: `/${page.slug}` }]}>
+  <section class:list={['hero', 'inner', station ? 'night' : 'plain']}>
+    {station && <Scene station={station} night />}
+    <div class="wrap">
+      <div class="hero-text">
+        {hero.eyebrow && <p class="label" set:html={hero.eyebrow} />}
+        <h1 set:html={hero.title} />
+        <Nodes nodes={intro} />
+      </div>
+    </div>
+  </section>
+  {under.length > 0 && <Chunk chunk={{ level: 0, layout: under.some((x) => x.t === 'img') ? 'split' : 'text', nodes: under }} />}
+  {rest.map((c) => <Chunk chunk={c} flip={c.layout === 'split' && n++ % 2 === 1} />)}
+</Base>

@@ -1,0 +1,803 @@
+{
+ "slug": "renovationsmiseauxnormes",
+ "title": "Rénovation électrique Yvelines & Le Havre | HQT Systèmes",
+ "description": "Rénovation et mise aux normes électriques dans les Yvelines et au Havre : remplacement de tableau, mise en sécurité, conformité NF C 15-100.",
+ "ld": [
+  {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "Organization",
+     "@id": "https://www.hqtsystemes.fr/#organization",
+     "name": "HQT Systèmes",
+     "url": "https://www.hqtsystemes.fr/",
+     "logo": "https://images.squarespace-cdn.com/content/v1/6a31ade540a720118634aa19/1781640684497-MVIWLAFLVYULC2DJ2071/LogoHQTSyst%C3%A8mes_v0.png",
+     "image": "https://images.squarespace-cdn.com/content/v1/6a31ade540a720118634aa19/1781640684497-MVIWLAFLVYULC2DJ2071/LogoHQTSyst%C3%A8mes_v0.png",
+     "email": "hqt@hqtsystemes.com",
+     "telephone": "+33743538448",
+     "foundingDate": "2026",
+     "founder": {
+      "@id": "https://www.hqtsystemes.fr/#founder"
+     },
+     "description": "Électricien certifié Legrand et installateur Tesla, spécialisé en installation de bornes de recharge IRVE, climatisation réversible (PAC air-air), domotique, gestion technique du bâtiment (GTB) et infrastructures réseaux. Intervention dans les Yvelines (45 min autour de Voisins-le-Bretonneux) et en Seine-Maritime (45 min autour du Havre)",
+     "sameAs": [
+      "https://www.pagesjaunes.fr/pros/65281142",
+      "https://ringtwice.fr/fr/listworkers/535938-jeremie-h",
+      "https://fr.trustpilot.com/review/hqtsystemes.fr",
+      "https://www.linkedin.com/company/hqt-systemes/",
+      "https://www.societe.com/societe/hqt-systemes-103867735.html",
+      "https://www.google.com/maps?cid=14452813097013271619",
+      "https://www.bing.com/maps?ss=ypid.YN71C2DE08350F7DF3"
+     ],
+     "subOrganization": [
+      {
+       "@id": "https://www.hqtsystemes.fr/#agence-yvelines"
+      },
+      {
+       "@id": "https://www.hqtsystemes.fr/#agence-havre"
+      }
+     ]
+    },
+    {
+     "@type": "Person",
+     "@id": "https://www.hqtsystemes.fr/#founder",
+     "name": "Jérémie Haquet",
+     "jobTitle": "Fondateur et dirigeant",
+     "worksFor": {
+      "@id": "https://www.hqtsystemes.fr/#organization"
+     },
+     "description": "Jérémie Haquet a passé 25 ans en ingénierie automobile — logiciels de contrôle moteur, développement de véhicules électriques — avant de se former comme électricien du bâtiment et de fonder HQT Systèmes en 2026. Propriétaire d'un véhicule électrique, il est sociétaire de la coopérative climat Team for the Planet et actionnaire du fabricant de véhicules utilitaires électriques Midipile.",
+     "memberOf": {
+      "@type": "Organization",
+      "name": "Team for the Planet"
+     },
+     "hasCredential": [
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "diplôme",
+       "name": "Titre professionnel Électricien d'équipement du bâtiment",
+       "recognizedBy": {
+        "@type": "GovernmentOrganization",
+        "name": "Ministère du Travail et des Solidarités"
+       },
+       "dateCreated": "2026-03-06",
+       "educationalLevel": "Niveau 3 du cadre national des certifications professionnelles"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "formation",
+       "name": "Formation IRVE niveau 1 (P1) : bornes de recharge non communicantes, référentiel EV Ready 1.4",
+       "recognizedBy": {
+        "@type": "Organization",
+        "name": "Legrand (formation clients)",
+        "url": "https://www.legrand.fr/"
+       },
+       "dateCreated": "2025-10-21"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "formation",
+       "name": "Formation IRVE niveau 2 (P2) : bornes communicantes, habitat collectif et tertiaire, pilotage de puissance",
+       "recognizedBy": {
+        "@type": "Organization",
+        "name": "Legrand (formation clients)",
+        "url": "https://www.legrand.fr/"
+       },
+       "dateCreated": "2025-10-23"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "formation",
+       "name": "Formation maintenance des infrastructures de recharge jusqu'à 22 kW (MA1, NF X 60-000)",
+       "recognizedBy": {
+        "@type": "Organization",
+        "name": "Legrand (formation clients)",
+        "url": "https://www.legrand.fr/"
+       },
+       "dateCreated": "2025-12-12"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "formation",
+       "name": "Formation Dimensionner et sélectionner une pompe à chaleur air/air réversible (CLM1-01)",
+       "recognizedBy": {
+        "@type": "Organization",
+        "name": "Groupe Atlantic (CESC, centre de formation de Maxéville)",
+        "url": "https://www.atlantic.fr/"
+       },
+       "dateCreated": "2026-10-19"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "formation",
+       "name": "Formation Installer et préparer la mise en service d'une pompe à chaleur air/air réversible (CLM1-13)",
+       "recognizedBy": {
+        "@type": "Organization",
+        "name": "Groupe Atlantic (CESC, centre de formation de Maxéville)",
+        "url": "https://www.atlantic.fr/"
+       },
+       "dateCreated": "2026-11-05"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "habilitation",
+       "name": "Formation à l'habilitation électrique B2V / B2 basse tension (NF C 18-510)",
+       "recognizedBy": {
+        "@type": "Organization",
+        "name": "Certalis"
+       },
+       "dateCreated": "2026-03-24"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "habilitation",
+       "name": "Formation à l'habilitation électrique BR photovoltaïque (NF C 18-510)",
+       "dateCreated": "2026-03-02"
+      }
+     ]
+    },
+    {
+     "@type": "OfferCatalog",
+     "@id": "https://www.hqtsystemes.fr/#services",
+     "name": "Domaines d'expertise HQT Systèmes",
+     "itemListElement": [
+      {
+       "@type": "Offer",
+       "itemOffered": {
+        "@type": "Service",
+        "name": "Électricité & Rénovation",
+        "url": "https://www.hqtsystemes.fr/renovationsmiseauxnormes"
+       }
+      },
+      {
+       "@type": "Offer",
+       "itemOffered": {
+        "@type": "Service",
+        "name": "Infrastructures IRVE (bornes de recharge)",
+        "url": "https://www.hqtsystemes.fr/borne-de-recharge"
+       }
+      },
+      {
+       "@type": "Offer",
+       "itemOffered": {
+        "@type": "Service",
+        "name": "Domotique & Connecté",
+        "url": "https://www.hqtsystemes.fr/domoconnect"
+       }
+      },
+      {
+       "@type": "Offer",
+       "itemOffered": {
+        "@type": "Service",
+        "name": "Autoconsommation & Énergie",
+        "url": "https://www.hqtsystemes.fr/optimisation-energetique"
+       }
+      },
+      {
+       "@type": "Offer",
+       "itemOffered": {
+        "@type": "Service",
+        "name": "Infrastructures Réseaux",
+        "url": "https://www.hqtsystemes.fr/reseau"
+       }
+      },
+      {
+       "@type": "Offer",
+       "itemOffered": {
+        "@type": "Service",
+        "name": "Gestion Technique du Bâtiment (GTB)",
+        "url": "https://www.hqtsystemes.fr/gtb"
+       }
+      },
+      {
+       "@type": "Offer",
+       "itemOffered": {
+        "@type": "Service",
+        "name": "Installation de cuisines",
+        "url": "https://www.hqtsystemes.fr/autres-chantiers"
+       }
+      },
+      {
+       "@type": "Offer",
+       "itemOffered": {
+        "@type": "Service",
+        "name": "Climatisation réversible",
+        "url": "https://www.hqtsystemes.fr/climatisation-reversible-atlantic"
+       }
+      }
+     ]
+    },
+    {
+     "@type": "Electrician",
+     "@id": "https://www.hqtsystemes.fr/#agence-yvelines",
+     "name": "HQT Systèmes — Agence Yvelines",
+     "url": "https://www.hqtsystemes.fr/",
+     "parentOrganization": {
+      "@id": "https://www.hqtsystemes.fr/#organization"
+     },
+     "image": "https://images.squarespace-cdn.com/content/v1/6a31ade540a720118634aa19/1781640684497-MVIWLAFLVYULC2DJ2071/LogoHQTSyst%C3%A8mes_v0.png",
+     "description": "Électricien certifié Legrand et installateur Tesla, spécialisé en installation de bornes de recharge IRVE, climatisation réversible (PAC air-air), domotique, gestion technique du bâtiment (GTB) et infrastructures réseaux. Intervention dans les Yvelines (45 min autour de Voisins-le-Bretonneux) et en Seine-Maritime (45 min autour du Havre)",
+     "email": "hqt@hqtsystemes.com",
+     "telephone": "+33743538448",
+     "priceRange": "$$",
+     "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "2 Rue Rachel Carson",
+      "postalCode": "78960",
+      "addressLocality": "Voisins-le-Bretonneux",
+      "addressRegion": "Île-de-France",
+      "addressCountry": "FR"
+     },
+     "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 48.7630455,
+      "longitude": 2.0416964
+     },
+     "areaServed": [
+      {
+       "@type": "AdministrativeArea",
+       "name": "Yvelines"
+      },
+      {
+       "@type": "AdministrativeArea",
+       "name": "Essonne"
+      },
+      {
+       "@type": "AdministrativeArea",
+       "name": "Hauts-de-Seine"
+      }
+     ],
+     "openingHoursSpecification": {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday",
+       "Saturday"
+      ],
+      "opens": "08:00",
+      "closes": "19:00"
+     },
+     "hasCredential": [
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "certification",
+       "name": "Qualification Qualifelec IRVE indices 1, 2 et maintenance 1 (probatoire), certificat n° 167489 valable jusqu'au 06/07/2027",
+       "recognizedBy": {
+        "@type": "Organization",
+        "name": "Qualifelec",
+        "url": "https://www.qualifelec.fr/"
+       },
+       "url": "https://www.qualifelec.fr/certifmoteur/62928/1046447.pdf"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "référencement",
+       "name": "Installateur référencé Advenir (bornes de recharge)",
+       "recognizedBy": {
+        "@type": "Organization",
+        "name": "Programme Advenir (Avere-France)",
+        "url": "https://advenir.mobi/"
+       },
+       "url": "https://advenir.mobi/trouver-un-installateur/?data=HQT&postcode=78"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "certification",
+       "name": "Électricien certifié Legrand"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "certification",
+       "name": "Installateur certifié Tesla"
+      }
+     ],
+     "sameAs": [
+      "https://maps.app.goo.gl/VVk9mPWPA2rG8Exr9",
+      "https://share.google/sjsGGPWWroimJM58m",
+      "https://www.google.com/maps?cid=14452813097013271619"
+     ],
+     "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": 5,
+      "bestRating": 5,
+      "reviewCount": 26
+     },
+     "hasOfferCatalog": {
+      "@id": "https://www.hqtsystemes.fr/#services"
+     }
+    },
+    {
+     "@type": "Electrician",
+     "@id": "https://www.hqtsystemes.fr/#agence-havre",
+     "name": "HQT Systèmes — Agence Le Havre",
+     "url": "https://www.hqtsystemes.fr/",
+     "parentOrganization": {
+      "@id": "https://www.hqtsystemes.fr/#organization"
+     },
+     "image": "https://images.squarespace-cdn.com/content/v1/6a31ade540a720118634aa19/1781640684497-MVIWLAFLVYULC2DJ2071/LogoHQTSyst%C3%A8mes_v0.png",
+     "description": "Agence HQT Systèmes au Havre : électricien certifié Legrand et installateur Tesla, spécialisé en bornes de recharge IRVE, climatisation réversible (PAC air-air), domotique, GTB et infrastructures réseaux. Intervention dans un rayon de 45 minutes autour du Havre (Seine-Maritime).",
+     "email": "hqt@hqtsystemes.com",
+     "telephone": "+33743538448",
+     "priceRange": "$$",
+     "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "9 rue Louis Leprevost",
+      "postalCode": "76620",
+      "addressLocality": "Le Havre",
+      "addressRegion": "Normandie",
+      "addressCountry": "FR"
+     },
+     "areaServed": [
+      {
+       "@type": "AdministrativeArea",
+       "name": "Seine-Maritime"
+      }
+     ],
+     "openingHoursSpecification": {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday",
+       "Saturday"
+      ],
+      "opens": "08:00",
+      "closes": "19:00"
+     },
+     "hasCredential": [
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "certification",
+       "name": "Qualification Qualifelec IRVE indices 1, 2 et maintenance 1 (probatoire), certificat n° 167489 valable jusqu'au 06/07/2027",
+       "recognizedBy": {
+        "@type": "Organization",
+        "name": "Qualifelec",
+        "url": "https://www.qualifelec.fr/"
+       },
+       "url": "https://www.qualifelec.fr/certifmoteur/62928/1046447.pdf"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "référencement",
+       "name": "Installateur référencé Advenir (bornes de recharge)",
+       "recognizedBy": {
+        "@type": "Organization",
+        "name": "Programme Advenir (Avere-France)",
+        "url": "https://advenir.mobi/"
+       },
+       "url": "https://advenir.mobi/trouver-un-installateur/?data=HQT&postcode=78"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "certification",
+       "name": "Électricien certifié Legrand"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "certification",
+       "name": "Installateur certifié Tesla"
+      }
+     ],
+     "hasOfferCatalog": {
+      "@id": "https://www.hqtsystemes.fr/#services"
+     }
+    }
+   ]
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "@id": "https://www.hqtsystemes.fr/renovationsmiseauxnormes#faq",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Faut-il refaire toute l'installation ou seulement le tableau ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Cela dépend de l'état des circuits. Un tableau ancien peut être remplacé seul si le câblage est sain ; si les fils sont vétustes ou sans terre, il faut reprendre les circuits. Toutes les variantes entre ces deux cas sont possibles."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Mon diagnostic électrique signale des anomalies : que faire ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Le diagnostic liste les défauts, il n'oblige pas à tout refaire. Nous partons de ce rapport pour chiffrer les travaux de mise en sécurité correspondants."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Le diagnostic électrique est-il obligatoire ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Oui, pour vendre ou louer un logement dont l'installation a plus de 15 ans. Il est valable 3 ans pour une vente et 6 ans pour une location."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Faut-il une attestation Consuel après une rénovation ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Elle est exigée après une rénovation complète avec mise hors tension par Enedis. Pour un remplacement de tableau ou une rénovation partielle, elle n'est pas obligatoire."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Peut-on rester dans le logement pendant les travaux ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "C'est souvent possible : le chantier peut avancer pièce par pièce, avec le courant rétabli chaque soir. Cela dépend de vos contraintes et de la faisabilité technique, et se décide ensemble lors de l'étude."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Combien de temps durent les travaux ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Un tableau se remplace en général en une journée. Une rénovation complète prend de quelques jours à plusieurs semaines selon la surface et le mode de pose."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Combien coûte une rénovation électrique ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Le prix dépend de la surface, du nombre de circuits et du cheminement choisi (encastré ou apparent). Il est chiffré après l'étude, qui est gratuite."
+     }
+    }
+   ]
+  }
+ ],
+ "sections": [
+  {
+   "kind": "free",
+   "nodes": [
+    {
+     "t": "eyebrow",
+     "html": "Particuliers"
+    },
+    {
+     "t": "h",
+     "l": 1,
+     "html": "Rénovation électrique complète et sécurisée"
+    },
+    {
+     "t": "p",
+     "html": "Mise en conformité, remplacement de tableau électrique et modernisation de vos équipements. Un accompagnement de A à Z pour une maison sûre et adaptée à vos nouveaux besoins."
+    },
+    {
+     "t": "cta",
+     "html": "Demander une étude gratuite",
+     "href": "/contact"
+    },
+    {
+     "t": "cta",
+     "html": "07 43 53 84 48",
+     "href": "tel:+33743538448"
+    }
+   ]
+  },
+  {
+   "kind": "free",
+   "nodes": [
+    {
+     "t": "eyebrow",
+     "html": "Le Résultat"
+    },
+    {
+     "t": "h",
+     "l": 2,
+     "html": "Pour passer de ça, à ça"
+    },
+    {
+     "t": "img",
+     "src": "tableau-electrique-ancien.jpg",
+     "alt": "Tableau électrique ancien à rénover avec plusieurs disjoncteurs, avec des notes manuscrites"
+    },
+    {
+     "t": "eyebrow",
+     "html": "Avant"
+    },
+    {
+     "t": "img",
+     "src": "tableau-electrique-refait-a-neuf.jpg",
+     "alt": "Tableau électrique refait à neuf, aux normes installé sur une goulotte GTL"
+    },
+    {
+     "t": "eyebrow",
+     "html": "Après"
+    }
+   ]
+  },
+  {
+   "kind": "free",
+   "nodes": [
+    {
+     "t": "h",
+     "l": 2,
+     "html": "Quand faut-il rénover son installation électrique ?"
+    },
+    {
+     "t": "p",
+     "html": "Quelques signes ne trompent pas :"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "un tableau à fusibles, ou sans interrupteur différentiel 30 mA ;",
+      "des prises sans terre, ou trop peu nombreuses, qui obligent à multiplier les multiprises ;",
+      "des disjonctions fréquentes ou des prises qui chauffent ;",
+      "des fils apparents, des interrupteurs ou des douilles anciens et abîmés ;",
+      "un diagnostic électrique qui signale des anomalies, avant une vente ou une mise en location."
+     ]
+    },
+    {
+     "t": "p",
+     "html": "Une installation de plus de 30 ans mérite au minimum un état des lieux."
+    },
+    {
+     "t": "h",
+     "l": 2,
+     "html": "Mise en sécurité ou mise en conformité ?"
+    },
+    {
+     "t": "p",
+     "html": "<strong>La mise en sécurité</strong> corrige les défauts dangereux d'une installation existante, sans tout refaire : protection différentielle, protection de chaque circuit, mise à la terre, liaison équipotentielle dans la salle d'eau, suppression des matériels vétustes, conducteurs protégés."
+    },
+    {
+     "t": "p",
+     "html": "<strong>La mise en conformité</strong> amène l'installation au niveau de la norme NF C 15-100 en vigueur, comme dans le neuf. Elle s'applique lors d'une rénovation complète."
+    },
+    {
+     "t": "p",
+     "html": "L'étude sert à choisir le bon niveau selon l'état de l'installation, votre projet et votre budget."
+    }
+   ]
+  },
+  {
+   "kind": "free",
+   "nodes": [
+    {
+     "t": "eyebrow",
+     "html": "Comprendre votre projet"
+    },
+    {
+     "t": "h",
+     "l": 2,
+     "html": "Tableau seul ou rénovation complète ?"
+    },
+    {
+     "t": "p",
+     "html": "Plusieurs types de rénovations sont, en effet, possibles."
+    },
+    {
+     "t": "ul",
+     "items": [
+      "La réfection / mise aux normes du tableau, sans autre modification.",
+      "Le remplacement de tous les circuits électriques : fils neufs, tableau neuf. Et toutes les variantes entre ces deux types."
+     ]
+    },
+    {
+     "t": "p",
+     "html": "Lorsque l'on se lance dans une rénovation tableau + circuits électriques, on peut en profiter pour concevoir ensemble un nouveau schéma architectural répondant au mieux à vos besoins."
+    },
+    {
+     "t": "p",
+     "html": "Une fois ce schéma défini, il faut parler cheminement des câbles et choix de l'appareillage. Souhaitez-vous ne rien voir de la rénovation, avec des fils, gaines et câbles encastrés dans les murs ? Êtes-vous d'accord pour des moulures ou des plinthes électriques ?"
+    },
+    {
+     "t": "p",
+     "html": "<strong>Parlons-en ensemble, contactez-moi !</strong>"
+    },
+    {
+     "t": "img",
+     "src": "saignees-beton.jpg",
+     "alt": "Une photo montrant des saignées pratiquées dans un mur en béton"
+    },
+    {
+     "t": "p",
+     "html": "Un exemple de saignées dans un mur en béton afin de faire une rénovation électrique avec gaines électriques encastrées donc invisibles, une fois le chantier terminé. On utilise une rainureuse à béton pour faire ces saignées. Il s’agit d’un outil rotation disposant de 2 disques diamantés pour tronçonner les matériaux les plus durs."
+    }
+   ]
+  },
+  {
+   "kind": "free",
+   "nodes": [
+    {
+     "t": "h",
+     "l": 3,
+     "html": "Le cheminement invisible"
+    },
+    {
+     "t": "p",
+     "html": "Pour le cheminement invisible horizontal, on peut fabriquer un faux-plafond. C'est l'occasion d'intégrer des spots ou encore un système de diffusion sonore immersif. (Regarder <a href=\"/audio-immersif\">ici</a> et <a href=\"https://sonaya.global/fr\">là</a>)."
+    },
+    {
+     "t": "p",
+     "html": "Afin de limiter les coûts et d'être moins intrusif par rapport à l'existant, il est aussi possible d'utiliser des plinthes électriques ou des moulures."
+    },
+    {
+     "t": "p",
+     "html": "On peut aussi envisager un travail mixte : circulation en encastré selon les pièces et la facilité de mise en œuvre, et circulation en plinthes/moulures afin d'éviter des modifications trop lourdes."
+    },
+    {
+     "t": "img",
+     "src": "creation-faux-plafond.jpg",
+     "alt": "Construction d'un faux-plafond autoportant dans une salle de bain"
+    },
+    {
+     "t": "p",
+     "html": "Construction d'un faux-plafond autoportant dans une salle de bain."
+    },
+    {
+     "t": "img",
+     "src": "faux-plafond-ferme.jpg",
+     "alt": "Faux plafond sur ossature autoportante et placo fermé, enduit et peint"
+    },
+    {
+     "t": "p",
+     "html": "Le même faux-plafond une fois plaqué, enduit et peint"
+    }
+   ]
+  },
+  {
+   "kind": "list",
+   "nodes": [
+    {
+     "t": "p",
+     "html": "Notre expertise en rénovation :"
+    },
+    {
+     "t": "h",
+     "l": 2,
+     "html": "Mise aux normes et Sécurité"
+    },
+    {
+     "t": "p",
+     "html": "Audit complet de votre installation existante et mise en conformité (norme NF C 15-100) pour garantir la sécurité de votre foyer contre les risques électriques."
+    },
+    {
+     "t": "h",
+     "l": 2,
+     "html": "Remplacement de tableau"
+    },
+    {
+     "t": "p",
+     "html": "Changement de votre ancien appareillage, ajout de disjoncteurs différentiels et structuration propre de l'ensemble de vos circuits électriques."
+    },
+    {
+     "t": "h",
+     "l": 2,
+     "html": "Modernisation et Extensions"
+    },
+    {
+     "t": "p",
+     "html": "Ajout de nouvelles prises, création de points d'éclairage et préparation de votre réseau pour intégrer de futures solutions domotiques."
+    }
+   ]
+  },
+  {
+   "kind": "free",
+   "nodes": [
+    {
+     "t": "h",
+     "l": 2,
+     "html": "Comment se déroule une rénovation ?"
+    },
+    {
+     "t": "ol",
+     "items": [
+      "<strong>Étude gratuite.</strong> État des lieux du tableau et des circuits, échange sur vos besoins et sur le cheminement des câbles (encastré, plinthes, moulures).",
+      "<strong>Schéma et devis.</strong> Un nouveau schéma de l'installation et un devis détaillé, poste par poste.",
+      "<strong>Travaux.</strong> Remplacement du tableau, tirage des nouveaux circuits, pose de l'appareillage. L'organisation du chantier, par exemple pièce par pièce, est définie avec vous selon vos contraintes et la faisabilité technique.",
+      "<strong>Contrôles.</strong> Essais et repérage des circuits au tableau. En rénovation complète, l'attestation Consuel est établie quand elle est requise."
+     ]
+    },
+    {
+     "t": "h",
+     "l": 2,
+     "html": "Zone d'intervention"
+    },
+    {
+     "t": "p",
+     "html": "<strong>Yvelines</strong> : depuis Voisins-le-Bretonneux, dans un rayon d'environ 45 minutes, notamment à Voisins-le-Bretonneux, Montigny-le-Bretonneux, Guyancourt, Magny-les-Hameaux, Élancourt, Maurepas, Plaisir, Versailles et Saint-Cyr-l'École."
+    },
+    {
+     "t": "p",
+     "html": "<strong>Seine-Maritime</strong> : depuis notre agence du Havre, au Havre et dans son agglomération (Sainte-Adresse, Harfleur, Montivilliers, Gonfreville-l'Orcher…)."
+    },
+    {
+     "t": "p",
+     "html": "Un projet de rénovation électrique ou de mise aux normes ? <a href=\"/contact\">Contactez-nous pour une étude gratuite</a>."
+    },
+    {
+     "t": "h",
+     "l": 2,
+     "html": "Questions fréquentes"
+    },
+    {
+     "t": "h",
+     "l": 3,
+     "html": "Faut-il refaire toute l'installation ou seulement le tableau ?"
+    },
+    {
+     "t": "p",
+     "html": "Cela dépend de l'état des circuits. Un tableau ancien peut être remplacé seul si le câblage est sain ; si les fils sont vétustes ou sans terre, il faut reprendre les circuits. Toutes les variantes entre ces deux cas sont possibles."
+    },
+    {
+     "t": "h",
+     "l": 3,
+     "html": "Mon diagnostic électrique signale des anomalies : que faire ?"
+    },
+    {
+     "t": "p",
+     "html": "Le diagnostic liste les défauts, il n'oblige pas à tout refaire. Nous partons de ce rapport pour chiffrer les travaux de mise en sécurité correspondants."
+    },
+    {
+     "t": "h",
+     "l": 3,
+     "html": "Le diagnostic électrique est-il obligatoire ?"
+    },
+    {
+     "t": "p",
+     "html": "Oui, pour vendre ou louer un logement dont l'installation a plus de 15 ans. Il est valable 3 ans pour une vente et 6 ans pour une location."
+    },
+    {
+     "t": "h",
+     "l": 3,
+     "html": "Faut-il une attestation Consuel après une rénovation ?"
+    },
+    {
+     "t": "p",
+     "html": "Elle est exigée après une rénovation complète avec mise hors tension par Enedis. Pour un remplacement de tableau ou une rénovation partielle, elle n'est pas obligatoire."
+    },
+    {
+     "t": "h",
+     "l": 3,
+     "html": "Peut-on rester dans le logement pendant les travaux ?"
+    },
+    {
+     "t": "p",
+     "html": "C'est souvent possible : le chantier peut avancer pièce par pièce, avec le courant rétabli chaque soir. Cela dépend de vos contraintes et de la faisabilité technique, et se décide ensemble lors de l'étude."
+    },
+    {
+     "t": "h",
+     "l": 3,
+     "html": "Combien de temps durent les travaux ?"
+    },
+    {
+     "t": "p",
+     "html": "Un tableau se remplace en général en une journée. Une rénovation complète prend de quelques jours à plusieurs semaines selon la surface et le mode de pose."
+    },
+    {
+     "t": "h",
+     "l": 3,
+     "html": "Combien coûte une rénovation électrique ?"
+    },
+    {
+     "t": "p",
+     "html": "Le prix dépend de la surface, du nombre de circuits et du cheminement choisi (encastré ou apparent). Il est chiffré après l'étude, qui est gratuite."
+    },
+    {
+     "t": "h",
+     "l": 2,
+     "html": "Pour aller plus loin"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "<a href=\"/borne-de-recharge\">Borne de recharge</a> : à prévoir dès la rénovation du tableau électrique",
+      "<a href=\"/domoconnect\">Domotique et maison connectée</a> : éclairage connecté et pilotage de la maison",
+      "<a href=\"/optimisation-energetique\">Optimisation énergétique</a> : réduire sa consommation électrique",
+      "<a href=\"/maintenance\">Maintenance et dépannage électrique</a> : entretien et interventions"
+     ]
+    }
+   ]
+  }
+ ]
+}

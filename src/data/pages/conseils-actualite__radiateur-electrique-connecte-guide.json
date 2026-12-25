@@ -1,0 +1,589 @@
+{
+ "slug": "conseils-actualite/radiateur-electrique-connecte-guide",
+ "title": "Radiateur électrique connecté : bien le choisir | HQT Systèmes",
+ "description": "Radiateur électrique connecté : comment choisir la puissance et les fonctions pour des économies durables. Conseils et installation par HQT Systèmes.",
+ "ld": [
+  {
+   "name": "Radiateur électrique connecté : bien le choisir | HQT Systèmes",
+   "url": "https://www.hqtsystemes.fr/conseils-actualite/radiateur-electrique-connecte-guide",
+   "datePublished": "2026-08-20T07:13:10+0200",
+   "dateModified": "2026-10-24T21:49:02+0200",
+   "headline": "Radiateur électrique connecté : le guide pour bien choisir et bien dimensionner son installation",
+   "author": "Jeremie Haquet",
+   "publisher": {
+    "name": "HQT Systèmes",
+    "logo": {
+     "@type": "ImageObject",
+     "url": "https://static1.squarespace.com/static/6a31ade540a720118634aa19/t/6a31adec40a720118634aadc/1797619759117/"
+    },
+    "@context": "http://schema.org",
+    "@type": "Organization"
+   },
+   "image": "http://static1.squarespace.com/static/6a31ade540a720118634aa19/6a9048227e2ea06ccf8cebad/6a9048227e2ea06ccf8cebae/1792871342792/mc_beladoo-n_photohda_bas_anth_M153323.jpg.webp?format=1500w",
+   "@context": "http://schema.org",
+   "@type": "Article"
+  },
+  {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "Organization",
+     "@id": "https://www.hqtsystemes.fr/#organization",
+     "name": "HQT Systèmes",
+     "url": "https://www.hqtsystemes.fr/",
+     "logo": "https://images.squarespace-cdn.com/content/v1/6a31ade540a720118634aa19/1781640684497-MVIWLAFLVYULC2DJ2071/LogoHQTSyst%C3%A8mes_v0.png",
+     "image": "https://images.squarespace-cdn.com/content/v1/6a31ade540a720118634aa19/1781640684497-MVIWLAFLVYULC2DJ2071/LogoHQTSyst%C3%A8mes_v0.png",
+     "email": "hqt@hqtsystemes.com",
+     "telephone": "+33743538448",
+     "foundingDate": "2026",
+     "founder": {
+      "@id": "https://www.hqtsystemes.fr/#founder"
+     },
+     "description": "Électricien certifié Legrand et installateur Tesla, spécialisé en installation de bornes de recharge IRVE, climatisation réversible (PAC air-air), domotique, gestion technique du bâtiment (GTB) et infrastructures réseaux. Intervention dans les Yvelines (45 min autour de Voisins-le-Bretonneux) et en Seine-Maritime (45 min autour du Havre)",
+     "sameAs": [
+      "https://www.pagesjaunes.fr/pros/65281142",
+      "https://ringtwice.fr/fr/listworkers/535938-jeremie-h",
+      "https://fr.trustpilot.com/review/hqtsystemes.fr",
+      "https://www.linkedin.com/company/hqt-systemes/",
+      "https://www.societe.com/societe/hqt-systemes-103867735.html",
+      "https://www.google.com/maps?cid=14452813097013271619",
+      "https://www.bing.com/maps?ss=ypid.YN71C2DE08350F7DF3"
+     ],
+     "subOrganization": [
+      {
+       "@id": "https://www.hqtsystemes.fr/#agence-yvelines"
+      },
+      {
+       "@id": "https://www.hqtsystemes.fr/#agence-havre"
+      }
+     ]
+    },
+    {
+     "@type": "Person",
+     "@id": "https://www.hqtsystemes.fr/#founder",
+     "name": "Jérémie Haquet",
+     "jobTitle": "Fondateur et dirigeant",
+     "worksFor": {
+      "@id": "https://www.hqtsystemes.fr/#organization"
+     },
+     "description": "Jérémie Haquet a passé 25 ans en ingénierie automobile — logiciels de contrôle moteur, développement de véhicules électriques — avant de se former comme électricien du bâtiment et de fonder HQT Systèmes en 2026. Propriétaire d'un véhicule électrique, il est sociétaire de la coopérative climat Team for the Planet et actionnaire du fabricant de véhicules utilitaires électriques Midipile.",
+     "memberOf": {
+      "@type": "Organization",
+      "name": "Team for the Planet"
+     },
+     "hasCredential": [
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "diplôme",
+       "name": "Titre professionnel Électricien d'équipement du bâtiment",
+       "recognizedBy": {
+        "@type": "GovernmentOrganization",
+        "name": "Ministère du Travail et des Solidarités"
+       },
+       "dateCreated": "2026-03-06",
+       "educationalLevel": "Niveau 3 du cadre national des certifications professionnelles"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "formation",
+       "name": "Formation IRVE niveau 1 (P1) : bornes de recharge non communicantes, référentiel EV Ready 1.4",
+       "recognizedBy": {
+        "@type": "Organization",
+        "name": "Legrand (formation clients)",
+        "url": "https://www.legrand.fr/"
+       },
+       "dateCreated": "2025-10-21"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "formation",
+       "name": "Formation IRVE niveau 2 (P2) : bornes communicantes, habitat collectif et tertiaire, pilotage de puissance",
+       "recognizedBy": {
+        "@type": "Organization",
+        "name": "Legrand (formation clients)",
+        "url": "https://www.legrand.fr/"
+       },
+       "dateCreated": "2025-10-23"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "formation",
+       "name": "Formation maintenance des infrastructures de recharge jusqu'à 22 kW (MA1, NF X 60-000)",
+       "recognizedBy": {
+        "@type": "Organization",
+        "name": "Legrand (formation clients)",
+        "url": "https://www.legrand.fr/"
+       },
+       "dateCreated": "2025-12-12"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "formation",
+       "name": "Formation Dimensionner et sélectionner une pompe à chaleur air/air réversible (CLM1-01)",
+       "recognizedBy": {
+        "@type": "Organization",
+        "name": "Groupe Atlantic (CESC, centre de formation de Maxéville)",
+        "url": "https://www.atlantic.fr/"
+       },
+       "dateCreated": "2026-10-19"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "formation",
+       "name": "Formation Installer et préparer la mise en service d'une pompe à chaleur air/air réversible (CLM1-13)",
+       "recognizedBy": {
+        "@type": "Organization",
+        "name": "Groupe Atlantic (CESC, centre de formation de Maxéville)",
+        "url": "https://www.atlantic.fr/"
+       },
+       "dateCreated": "2026-11-05"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "habilitation",
+       "name": "Formation à l'habilitation électrique B2V / B2 basse tension (NF C 18-510)",
+       "recognizedBy": {
+        "@type": "Organization",
+        "name": "Certalis"
+       },
+       "dateCreated": "2026-03-24"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "habilitation",
+       "name": "Formation à l'habilitation électrique BR photovoltaïque (NF C 18-510)",
+       "dateCreated": "2026-03-02"
+      }
+     ]
+    },
+    {
+     "@type": "OfferCatalog",
+     "@id": "https://www.hqtsystemes.fr/#services",
+     "name": "Domaines d'expertise HQT Systèmes",
+     "itemListElement": [
+      {
+       "@type": "Offer",
+       "itemOffered": {
+        "@type": "Service",
+        "name": "Électricité & Rénovation",
+        "url": "https://www.hqtsystemes.fr/renovationsmiseauxnormes"
+       }
+      },
+      {
+       "@type": "Offer",
+       "itemOffered": {
+        "@type": "Service",
+        "name": "Infrastructures IRVE (bornes de recharge)",
+        "url": "https://www.hqtsystemes.fr/borne-de-recharge"
+       }
+      },
+      {
+       "@type": "Offer",
+       "itemOffered": {
+        "@type": "Service",
+        "name": "Domotique & Connecté",
+        "url": "https://www.hqtsystemes.fr/domoconnect"
+       }
+      },
+      {
+       "@type": "Offer",
+       "itemOffered": {
+        "@type": "Service",
+        "name": "Autoconsommation & Énergie",
+        "url": "https://www.hqtsystemes.fr/optimisation-energetique"
+       }
+      },
+      {
+       "@type": "Offer",
+       "itemOffered": {
+        "@type": "Service",
+        "name": "Infrastructures Réseaux",
+        "url": "https://www.hqtsystemes.fr/reseau"
+       }
+      },
+      {
+       "@type": "Offer",
+       "itemOffered": {
+        "@type": "Service",
+        "name": "Gestion Technique du Bâtiment (GTB)",
+        "url": "https://www.hqtsystemes.fr/gtb"
+       }
+      },
+      {
+       "@type": "Offer",
+       "itemOffered": {
+        "@type": "Service",
+        "name": "Installation de cuisines",
+        "url": "https://www.hqtsystemes.fr/autres-chantiers"
+       }
+      },
+      {
+       "@type": "Offer",
+       "itemOffered": {
+        "@type": "Service",
+        "name": "Climatisation réversible",
+        "url": "https://www.hqtsystemes.fr/climatisation-reversible-atlantic"
+       }
+      }
+     ]
+    },
+    {
+     "@type": "Electrician",
+     "@id": "https://www.hqtsystemes.fr/#agence-yvelines",
+     "name": "HQT Systèmes — Agence Yvelines",
+     "url": "https://www.hqtsystemes.fr/",
+     "parentOrganization": {
+      "@id": "https://www.hqtsystemes.fr/#organization"
+     },
+     "image": "https://images.squarespace-cdn.com/content/v1/6a31ade540a720118634aa19/1781640684497-MVIWLAFLVYULC2DJ2071/LogoHQTSyst%C3%A8mes_v0.png",
+     "description": "Électricien certifié Legrand et installateur Tesla, spécialisé en installation de bornes de recharge IRVE, climatisation réversible (PAC air-air), domotique, gestion technique du bâtiment (GTB) et infrastructures réseaux. Intervention dans les Yvelines (45 min autour de Voisins-le-Bretonneux) et en Seine-Maritime (45 min autour du Havre)",
+     "email": "hqt@hqtsystemes.com",
+     "telephone": "+33743538448",
+     "priceRange": "$$",
+     "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "2 Rue Rachel Carson",
+      "postalCode": "78960",
+      "addressLocality": "Voisins-le-Bretonneux",
+      "addressRegion": "Île-de-France",
+      "addressCountry": "FR"
+     },
+     "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 48.7630455,
+      "longitude": 2.0416964
+     },
+     "areaServed": [
+      {
+       "@type": "AdministrativeArea",
+       "name": "Yvelines"
+      },
+      {
+       "@type": "AdministrativeArea",
+       "name": "Essonne"
+      },
+      {
+       "@type": "AdministrativeArea",
+       "name": "Hauts-de-Seine"
+      }
+     ],
+     "openingHoursSpecification": {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday",
+       "Saturday"
+      ],
+      "opens": "08:00",
+      "closes": "19:00"
+     },
+     "hasCredential": [
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "certification",
+       "name": "Qualification Qualifelec IRVE indices 1, 2 et maintenance 1 (probatoire), certificat n° 167489 valable jusqu'au 06/07/2027",
+       "recognizedBy": {
+        "@type": "Organization",
+        "name": "Qualifelec",
+        "url": "https://www.qualifelec.fr/"
+       },
+       "url": "https://www.qualifelec.fr/certifmoteur/62928/1046447.pdf"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "référencement",
+       "name": "Installateur référencé Advenir (bornes de recharge)",
+       "recognizedBy": {
+        "@type": "Organization",
+        "name": "Programme Advenir (Avere-France)",
+        "url": "https://advenir.mobi/"
+       },
+       "url": "https://advenir.mobi/trouver-un-installateur/?data=HQT&postcode=78"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "certification",
+       "name": "Électricien certifié Legrand"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "certification",
+       "name": "Installateur certifié Tesla"
+      }
+     ],
+     "sameAs": [
+      "https://maps.app.goo.gl/VVk9mPWPA2rG8Exr9",
+      "https://share.google/sjsGGPWWroimJM58m",
+      "https://www.google.com/maps?cid=14452813097013271619"
+     ],
+     "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": 5,
+      "bestRating": 5,
+      "reviewCount": 26
+     },
+     "hasOfferCatalog": {
+      "@id": "https://www.hqtsystemes.fr/#services"
+     }
+    },
+    {
+     "@type": "Electrician",
+     "@id": "https://www.hqtsystemes.fr/#agence-havre",
+     "name": "HQT Systèmes — Agence Le Havre",
+     "url": "https://www.hqtsystemes.fr/",
+     "parentOrganization": {
+      "@id": "https://www.hqtsystemes.fr/#organization"
+     },
+     "image": "https://images.squarespace-cdn.com/content/v1/6a31ade540a720118634aa19/1781640684497-MVIWLAFLVYULC2DJ2071/LogoHQTSyst%C3%A8mes_v0.png",
+     "description": "Agence HQT Systèmes au Havre : électricien certifié Legrand et installateur Tesla, spécialisé en bornes de recharge IRVE, climatisation réversible (PAC air-air), domotique, GTB et infrastructures réseaux. Intervention dans un rayon de 45 minutes autour du Havre (Seine-Maritime).",
+     "email": "hqt@hqtsystemes.com",
+     "telephone": "+33743538448",
+     "priceRange": "$$",
+     "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "9 rue Louis Leprevost",
+      "postalCode": "76620",
+      "addressLocality": "Le Havre",
+      "addressRegion": "Normandie",
+      "addressCountry": "FR"
+     },
+     "areaServed": [
+      {
+       "@type": "AdministrativeArea",
+       "name": "Seine-Maritime"
+      }
+     ],
+     "openingHoursSpecification": {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday",
+       "Saturday"
+      ],
+      "opens": "08:00",
+      "closes": "19:00"
+     },
+     "hasCredential": [
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "certification",
+       "name": "Qualification Qualifelec IRVE indices 1, 2 et maintenance 1 (probatoire), certificat n° 167489 valable jusqu'au 06/07/2027",
+       "recognizedBy": {
+        "@type": "Organization",
+        "name": "Qualifelec",
+        "url": "https://www.qualifelec.fr/"
+       },
+       "url": "https://www.qualifelec.fr/certifmoteur/62928/1046447.pdf"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "référencement",
+       "name": "Installateur référencé Advenir (bornes de recharge)",
+       "recognizedBy": {
+        "@type": "Organization",
+        "name": "Programme Advenir (Avere-France)",
+        "url": "https://advenir.mobi/"
+       },
+       "url": "https://advenir.mobi/trouver-un-installateur/?data=HQT&postcode=78"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "certification",
+       "name": "Électricien certifié Legrand"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "certification",
+       "name": "Installateur certifié Tesla"
+      }
+     ],
+     "hasOfferCatalog": {
+      "@id": "https://www.hqtsystemes.fr/#services"
+     }
+    }
+   ]
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Un radiateur connecté consomme-t-il vraiment moins qu'un convecteur classique ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "À confort égal, oui : la régulation continue évite les surchauffes et les oublis qu'entraîne un pilotage tout-ou-rien. L'ampleur du gain dépend cependant fortement de l'état du réglage initial et de l'isolation du logement."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Faut-il changer tous les radiateurs du logement en même temps ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Non, une transition pièce par pièce est tout à fait possible, en commençant par les pièces les plus utilisées ou les moins bien régulées actuellement."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Le radiateur connecté fonctionne-t-il sans box domotique ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "La plupart des modèles fonctionnent en autonomie via leur propre application et une connexion Wi-Fi. Une box ou un système domotique/GTB devient utile pour centraliser le pilotage avec d'autres équipements du logement."
+     }
+    }
+   ]
+  }
+ ],
+ "dateText": "20 août",
+ "h1": "Radiateur électrique connecté : le guide pour bien choisir et bien dimensionner son installation",
+ "sections": [
+  {
+   "nodes": [
+    {
+     "t": "p",
+     "html": "Remplacer de vieux convecteurs \"grille-pain\" par des radiateurs connectés est l'un des investissements les plus rentables pour réduire une facture de chauffage électrique, tout en gagnant en confort au quotidien. Mais un radiateur connecté mal dimensionné ou mal choisi peut décevoir : surconsommation, régulation approximative, ou fonctionnalités jamais utilisées faute d'une installation pensée pour l'usage réel du logement. Voici comment faire les bons choix, pièce par pièce."
+    },
+    {
+     "t": "img",
+     "src": "mc-beladoo-n-photohda-bas-blanc-53315.jpg",
+     "alt": "Image montrant un radiateur connecté installé sur le mur d'un salon"
+    },
+    {
+     "t": "caption",
+     "html": "<em>Radiateur électrique connecté installé dans une pièce à vivre</em>"
+    },
+    {
+     "t": "h",
+     "l": 2,
+     "html": "Pourquoi passer à un radiateur connecté ?"
+    },
+    {
+     "t": "p",
+     "html": "Un radiateur connecté ne se contente pas de chauffer : il régule sa puissance en continu selon la température réelle de la pièce (et non plus par tout-ou-rien comme un convecteur basique), se programme selon les horaires de vie du foyer, se pilote à distance depuis un smartphone, et peut réagir automatiquement à l'ouverture d'une fenêtre ou à une absence prolongée. Résultat : une consommation ajustée au besoin réel, sans les surchauffes ni les oublis qui plombent une facture. Le gain constaté dépend beaucoup de l'état du parc existant, mais le passage d'anciens convecteurs à une gamme connectée bien réglée permet fréquemment de réduire la facture de chauffage électrique de manière significative."
+    },
+    {
+     "t": "h",
+     "l": 2,
+     "html": "Comment bien dimensionner son radiateur électrique"
+    },
+    {
+     "t": "p",
+     "html": "C'est l'étape la plus souvent bâclée, y compris par des particuliers qui achètent en magasin sans étude préalable. La puissance nécessaire dépend de plusieurs facteurs qu'il faut croiser, pas seulement de la surface au sol :"
+    },
+    {
+     "t": "p",
+     "html": "<strong>La surface et le volume de la pièce</strong>, bien sûr, mais aussi sa hauteur sous plafond — une pièce de 15 m² sous 2,50 m ne demande pas la même puissance que la même surface sous 3,50 m de plafond."
+    },
+    {
+     "t": "p",
+     "html": "<strong>Le niveau d'isolation du logement.</strong> Une maison ancienne mal isolée peut nécessiter jusqu'à deux fois plus de puissance par m² qu'un logement récent RT2012 ou RE2020 pour atteindre le même confort."
+    },
+    {
+     "t": "p",
+     "html": "<strong>L'exposition et la situation de la pièce dans le logement</strong> : une chambre à l'angle nord-est ou au-dessus d'un garage non chauffé perd davantage de calories qu'une pièce centrale exposée sud."
+    },
+    {
+     "t": "p",
+     "html": "<strong>L'usage de la pièce</strong> : une chambre (température cible autour de 17-19°C) n'a pas besoin de la même réactivité qu'une salle de bain (montée en température rapide et ponctuelle) ou qu'un séjour occupé toute la journée."
+    },
+    {
+     "t": "img",
+     "src": "calcul-des-puissances-necessaires-radiateurs-electriques.jpg",
+     "alt": "image montrant un plan et un calcul de dimensionnement des puissances des radiateurs en fonction des surfaces, volumes et qualité d'isolation"
+    },
+    {
+     "t": "caption",
+     "html": "Exemple de<em> dimensionnement de la puissance d'un radiateur électrique selon la surface et l'isolation de la pièce</em>"
+    },
+    {
+     "t": "p",
+     "html": "Une règle de coin de table (autour de 100 W/m² pour un logement bien isolé, jusqu'à 150-180 W/m² pour un logement ancien peu isolé) donne un ordre de grandeur, mais elle ne remplace pas un calcul tenant compte de l'ensemble de ces paramètres — c'est justement ce qu'apporte un diagnostic sur place."
+    },
+    {
+     "t": "h",
+     "l": 2,
+     "html": "Les fonctionnalités qui font vraiment la différence"
+    },
+    {
+     "t": "p",
+     "html": "Toutes les gammes connectées n'affichent pas le même niveau d'intelligence réelle. Quelques critères à regarder avant de choisir un modèle plutôt qu'un autre :"
+    },
+    {
+     "t": "p",
+     "html": "La <strong>détection d'ouverture de fenêtre</strong> coupe automatiquement le chauffage en cas d'aération, évitant de chauffer pour rien."
+    },
+    {
+     "t": "p",
+     "html": "La <strong>programmation fine par plage horaire et par pièce</strong> permet d'adapter le chauffage aux rythmes réels du foyer (réduit la nuit, confort le matin, absence la journée en semaine) plutôt qu'un seul réglage uniforme pour tout le logement."
+    },
+    {
+     "t": "p",
+     "html": "Le <strong>pilotage à distance via application</strong> est utile pour anticiper un retour ou couper à distance en cas d'oubli, mais sa valeur réelle dépend surtout de la qualité de la régulation derrière — une appli ne compense pas un radiateur mal dimensionné."
+    },
+    {
+     "t": "p",
+     "html": "La <strong>compatibilité avec un système domotique ou une GTB</strong> (gestion technique du bâtiment) permet d'intégrer le chauffage dans un pilotage global du logement (scénarios, centralisation avec l'éclairage et les volets, suivi de consommation par pièce) plutôt que de gérer chaque radiateur isolément depuis son appli propriétaire."
+    },
+    {
+     "t": "img",
+     "src": "appli-home-control-legrand.png",
+     "alt": "Image montrant qu'une seule application suffit pour piloter sa maison"
+    },
+    {
+     "t": "caption",
+     "html": "<em>Pilotage à distance d'un radiateur électrique connecté depuis une application mobile</em>"
+    },
+    {
+     "t": "h",
+     "l": 2,
+     "html": "Radiateur connecté neuf ou thermostat connecté sur radiateur existant ?"
+    },
+    {
+     "t": "p",
+     "html": "Deux approches sont possibles selon le budget et l'état du parc existant. Remplacer entièrement les radiateurs par des modèles connectés offre la meilleure précision de régulation et les fonctions les plus abouties, mais représente un investissement plus important. Ajouter des têtes ou modules connectés sur des radiateurs existants (quand c'est compatible) permet de gagner en régulation et en programmation à moindre coût, sans changer le corps de chauffe — une solution pertinente quand les radiateurs en place sont encore performants et qu'il ne manque que le pilotage intelligent."
+    },
+    {
+     "t": "h",
+     "l": 2,
+     "html": "Comment se déroule une installation avec HQT Systèmes"
+    },
+    {
+     "t": "p",
+     "html": "Nous commençons systématiquement par un diagnostic pièce par pièce : isolation, exposition, usage réel de chaque espace, et état de l'installation électrique existante. Nous calculons ensuite la puissance adaptée à chaque pièce plutôt que d'appliquer une règle uniforme, sélectionnons du matériel adapté au budget et aux usages (avec ou sans intégration domotique/GTB selon vos besoins), réalisons le raccordement électrique dans les règles, puis paramétrons la programmation avec vous pour que les fonctionnalités soient réellement utilisées au quotidien — et non laissées par défaut."
+    },
+    {
+     "t": "h",
+     "l": 2,
+     "html": "Questions fréquentes"
+    },
+    {
+     "t": "p",
+     "html": "<strong>Un radiateur connecté consomme-t-il vraiment moins qu'un convecteur classique ?</strong> À confort égal, oui : la régulation continue évite les surchauffes et les oublis qu'entraîne un pilotage tout-ou-rien. L'ampleur du gain dépend cependant fortement de l'état du réglage initial et de l'isolation du logement."
+    },
+    {
+     "t": "p",
+     "html": "<strong>Faut-il changer tous les radiateurs du logement en même temps ?</strong> Non, une transition pièce par pièce est tout à fait possible, en commençant par les pièces les plus utilisées ou les moins bien régulées actuellement."
+    },
+    {
+     "t": "p",
+     "html": "<strong>Le radiateur connecté fonctionne-t-il sans box domotique ?</strong> La plupart des modèles fonctionnent en autonomie via leur propre application et une connexion Wi-Fi. Une box ou un système domotique/GTB devient utile pour centraliser le pilotage avec d'autres équipements du logement."
+    },
+    {
+     "t": "h",
+     "l": 2,
+     "html": "Conclusion et appel à l'action"
+    },
+    {
+     "t": "p",
+     "html": "Un radiateur connecté bien dimensionné et bien paramétré change réellement la donne sur une facture de chauffage électrique — mais le matériel seul ne fait pas tout le travail. HQT Systèmes intervient dans les Yvelines (autour de Voisins-le-Bretonneux) et en Seine-Maritime (autour du Havre) pour diagnostiquer vos besoins pièce par pièce et vous proposer une solution dimensionnée à votre logement. Pour aller plus loin, découvrez nos <a href=\"/optimisation-energetique\">solutions d'optimisation énergétique</a> ou <a href=\"/contact\">contactez-nous</a> pour un devis."
+    }
+   ]
+  }
+ ]
+}

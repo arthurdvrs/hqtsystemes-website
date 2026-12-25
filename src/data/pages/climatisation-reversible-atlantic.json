@@ -1,0 +1,698 @@
+{
+ "slug": "climatisation-reversible-atlantic",
+ "title": "Climatisation réversible Yvelines & Le Havre | HQT Systèmes",
+ "description": "Climatisation réversible Atlantic à Voisins-le-Bretonneux, Saint-Quentin-en-Yvelines et au Havre, pour particuliers et copropriétés. Devis gratuit.",
+ "ld": [
+  {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "Organization",
+     "@id": "https://www.hqtsystemes.fr/#organization",
+     "name": "HQT Systèmes",
+     "url": "https://www.hqtsystemes.fr/",
+     "logo": "https://images.squarespace-cdn.com/content/v1/6a31ade540a720118634aa19/1781640684497-MVIWLAFLVYULC2DJ2071/LogoHQTSyst%C3%A8mes_v0.png",
+     "image": "https://images.squarespace-cdn.com/content/v1/6a31ade540a720118634aa19/1781640684497-MVIWLAFLVYULC2DJ2071/LogoHQTSyst%C3%A8mes_v0.png",
+     "email": "hqt@hqtsystemes.com",
+     "telephone": "+33743538448",
+     "foundingDate": "2026",
+     "founder": {
+      "@id": "https://www.hqtsystemes.fr/#founder"
+     },
+     "description": "Électricien certifié Legrand et installateur Tesla, spécialisé en installation de bornes de recharge IRVE, climatisation réversible (PAC air-air), domotique, gestion technique du bâtiment (GTB) et infrastructures réseaux. Intervention dans les Yvelines (45 min autour de Voisins-le-Bretonneux) et en Seine-Maritime (45 min autour du Havre)",
+     "sameAs": [
+      "https://www.pagesjaunes.fr/pros/65281142",
+      "https://ringtwice.fr/fr/listworkers/535938-jeremie-h",
+      "https://fr.trustpilot.com/review/hqtsystemes.fr",
+      "https://www.linkedin.com/company/hqt-systemes/",
+      "https://www.societe.com/societe/hqt-systemes-103867735.html",
+      "https://www.google.com/maps?cid=14452813097013271619",
+      "https://www.bing.com/maps?ss=ypid.YN71C2DE08350F7DF3"
+     ],
+     "subOrganization": [
+      {
+       "@id": "https://www.hqtsystemes.fr/#agence-yvelines"
+      },
+      {
+       "@id": "https://www.hqtsystemes.fr/#agence-havre"
+      }
+     ]
+    },
+    {
+     "@type": "Person",
+     "@id": "https://www.hqtsystemes.fr/#founder",
+     "name": "Jérémie Haquet",
+     "jobTitle": "Fondateur et dirigeant",
+     "worksFor": {
+      "@id": "https://www.hqtsystemes.fr/#organization"
+     },
+     "description": "Jérémie Haquet a passé 25 ans en ingénierie automobile — logiciels de contrôle moteur, développement de véhicules électriques — avant de se former comme électricien du bâtiment et de fonder HQT Systèmes en 2026. Propriétaire d'un véhicule électrique, il est sociétaire de la coopérative climat Team for the Planet et actionnaire du fabricant de véhicules utilitaires électriques Midipile.",
+     "memberOf": {
+      "@type": "Organization",
+      "name": "Team for the Planet"
+     },
+     "hasCredential": [
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "diplôme",
+       "name": "Titre professionnel Électricien d'équipement du bâtiment",
+       "recognizedBy": {
+        "@type": "GovernmentOrganization",
+        "name": "Ministère du Travail et des Solidarités"
+       },
+       "dateCreated": "2026-03-06",
+       "educationalLevel": "Niveau 3 du cadre national des certifications professionnelles"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "formation",
+       "name": "Formation IRVE niveau 1 (P1) : bornes de recharge non communicantes, référentiel EV Ready 1.4",
+       "recognizedBy": {
+        "@type": "Organization",
+        "name": "Legrand (formation clients)",
+        "url": "https://www.legrand.fr/"
+       },
+       "dateCreated": "2025-10-21"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "formation",
+       "name": "Formation IRVE niveau 2 (P2) : bornes communicantes, habitat collectif et tertiaire, pilotage de puissance",
+       "recognizedBy": {
+        "@type": "Organization",
+        "name": "Legrand (formation clients)",
+        "url": "https://www.legrand.fr/"
+       },
+       "dateCreated": "2025-10-23"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "formation",
+       "name": "Formation maintenance des infrastructures de recharge jusqu'à 22 kW (MA1, NF X 60-000)",
+       "recognizedBy": {
+        "@type": "Organization",
+        "name": "Legrand (formation clients)",
+        "url": "https://www.legrand.fr/"
+       },
+       "dateCreated": "2025-12-12"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "formation",
+       "name": "Formation Dimensionner et sélectionner une pompe à chaleur air/air réversible (CLM1-01)",
+       "recognizedBy": {
+        "@type": "Organization",
+        "name": "Groupe Atlantic (CESC, centre de formation de Maxéville)",
+        "url": "https://www.atlantic.fr/"
+       },
+       "dateCreated": "2026-10-19"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "formation",
+       "name": "Formation Installer et préparer la mise en service d'une pompe à chaleur air/air réversible (CLM1-13)",
+       "recognizedBy": {
+        "@type": "Organization",
+        "name": "Groupe Atlantic (CESC, centre de formation de Maxéville)",
+        "url": "https://www.atlantic.fr/"
+       },
+       "dateCreated": "2026-11-05"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "habilitation",
+       "name": "Formation à l'habilitation électrique B2V / B2 basse tension (NF C 18-510)",
+       "recognizedBy": {
+        "@type": "Organization",
+        "name": "Certalis"
+       },
+       "dateCreated": "2026-03-24"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "habilitation",
+       "name": "Formation à l'habilitation électrique BR photovoltaïque (NF C 18-510)",
+       "dateCreated": "2026-03-02"
+      }
+     ]
+    },
+    {
+     "@type": "OfferCatalog",
+     "@id": "https://www.hqtsystemes.fr/#services",
+     "name": "Domaines d'expertise HQT Systèmes",
+     "itemListElement": [
+      {
+       "@type": "Offer",
+       "itemOffered": {
+        "@type": "Service",
+        "name": "Électricité & Rénovation",
+        "url": "https://www.hqtsystemes.fr/renovationsmiseauxnormes"
+       }
+      },
+      {
+       "@type": "Offer",
+       "itemOffered": {
+        "@type": "Service",
+        "name": "Infrastructures IRVE (bornes de recharge)",
+        "url": "https://www.hqtsystemes.fr/borne-de-recharge"
+       }
+      },
+      {
+       "@type": "Offer",
+       "itemOffered": {
+        "@type": "Service",
+        "name": "Domotique & Connecté",
+        "url": "https://www.hqtsystemes.fr/domoconnect"
+       }
+      },
+      {
+       "@type": "Offer",
+       "itemOffered": {
+        "@type": "Service",
+        "name": "Autoconsommation & Énergie",
+        "url": "https://www.hqtsystemes.fr/optimisation-energetique"
+       }
+      },
+      {
+       "@type": "Offer",
+       "itemOffered": {
+        "@type": "Service",
+        "name": "Infrastructures Réseaux",
+        "url": "https://www.hqtsystemes.fr/reseau"
+       }
+      },
+      {
+       "@type": "Offer",
+       "itemOffered": {
+        "@type": "Service",
+        "name": "Gestion Technique du Bâtiment (GTB)",
+        "url": "https://www.hqtsystemes.fr/gtb"
+       }
+      },
+      {
+       "@type": "Offer",
+       "itemOffered": {
+        "@type": "Service",
+        "name": "Installation de cuisines",
+        "url": "https://www.hqtsystemes.fr/autres-chantiers"
+       }
+      },
+      {
+       "@type": "Offer",
+       "itemOffered": {
+        "@type": "Service",
+        "name": "Climatisation réversible",
+        "url": "https://www.hqtsystemes.fr/climatisation-reversible-atlantic"
+       }
+      }
+     ]
+    },
+    {
+     "@type": "Electrician",
+     "@id": "https://www.hqtsystemes.fr/#agence-yvelines",
+     "name": "HQT Systèmes — Agence Yvelines",
+     "url": "https://www.hqtsystemes.fr/",
+     "parentOrganization": {
+      "@id": "https://www.hqtsystemes.fr/#organization"
+     },
+     "image": "https://images.squarespace-cdn.com/content/v1/6a31ade540a720118634aa19/1781640684497-MVIWLAFLVYULC2DJ2071/LogoHQTSyst%C3%A8mes_v0.png",
+     "description": "Électricien certifié Legrand et installateur Tesla, spécialisé en installation de bornes de recharge IRVE, climatisation réversible (PAC air-air), domotique, gestion technique du bâtiment (GTB) et infrastructures réseaux. Intervention dans les Yvelines (45 min autour de Voisins-le-Bretonneux) et en Seine-Maritime (45 min autour du Havre)",
+     "email": "hqt@hqtsystemes.com",
+     "telephone": "+33743538448",
+     "priceRange": "$$",
+     "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "2 Rue Rachel Carson",
+      "postalCode": "78960",
+      "addressLocality": "Voisins-le-Bretonneux",
+      "addressRegion": "Île-de-France",
+      "addressCountry": "FR"
+     },
+     "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 48.7630455,
+      "longitude": 2.0416964
+     },
+     "areaServed": [
+      {
+       "@type": "AdministrativeArea",
+       "name": "Yvelines"
+      },
+      {
+       "@type": "AdministrativeArea",
+       "name": "Essonne"
+      },
+      {
+       "@type": "AdministrativeArea",
+       "name": "Hauts-de-Seine"
+      }
+     ],
+     "openingHoursSpecification": {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday",
+       "Saturday"
+      ],
+      "opens": "08:00",
+      "closes": "19:00"
+     },
+     "hasCredential": [
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "certification",
+       "name": "Qualification Qualifelec IRVE indices 1, 2 et maintenance 1 (probatoire), certificat n° 167489 valable jusqu'au 06/07/2027",
+       "recognizedBy": {
+        "@type": "Organization",
+        "name": "Qualifelec",
+        "url": "https://www.qualifelec.fr/"
+       },
+       "url": "https://www.qualifelec.fr/certifmoteur/62928/1046447.pdf"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "référencement",
+       "name": "Installateur référencé Advenir (bornes de recharge)",
+       "recognizedBy": {
+        "@type": "Organization",
+        "name": "Programme Advenir (Avere-France)",
+        "url": "https://advenir.mobi/"
+       },
+       "url": "https://advenir.mobi/trouver-un-installateur/?data=HQT&postcode=78"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "certification",
+       "name": "Électricien certifié Legrand"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "certification",
+       "name": "Installateur certifié Tesla"
+      }
+     ],
+     "sameAs": [
+      "https://maps.app.goo.gl/VVk9mPWPA2rG8Exr9",
+      "https://share.google/sjsGGPWWroimJM58m",
+      "https://www.google.com/maps?cid=14452813097013271619"
+     ],
+     "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": 5,
+      "bestRating": 5,
+      "reviewCount": 26
+     },
+     "hasOfferCatalog": {
+      "@id": "https://www.hqtsystemes.fr/#services"
+     }
+    },
+    {
+     "@type": "Electrician",
+     "@id": "https://www.hqtsystemes.fr/#agence-havre",
+     "name": "HQT Systèmes — Agence Le Havre",
+     "url": "https://www.hqtsystemes.fr/",
+     "parentOrganization": {
+      "@id": "https://www.hqtsystemes.fr/#organization"
+     },
+     "image": "https://images.squarespace-cdn.com/content/v1/6a31ade540a720118634aa19/1781640684497-MVIWLAFLVYULC2DJ2071/LogoHQTSyst%C3%A8mes_v0.png",
+     "description": "Agence HQT Systèmes au Havre : électricien certifié Legrand et installateur Tesla, spécialisé en bornes de recharge IRVE, climatisation réversible (PAC air-air), domotique, GTB et infrastructures réseaux. Intervention dans un rayon de 45 minutes autour du Havre (Seine-Maritime).",
+     "email": "hqt@hqtsystemes.com",
+     "telephone": "+33743538448",
+     "priceRange": "$$",
+     "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "9 rue Louis Leprevost",
+      "postalCode": "76620",
+      "addressLocality": "Le Havre",
+      "addressRegion": "Normandie",
+      "addressCountry": "FR"
+     },
+     "areaServed": [
+      {
+       "@type": "AdministrativeArea",
+       "name": "Seine-Maritime"
+      }
+     ],
+     "openingHoursSpecification": {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday",
+       "Saturday"
+      ],
+      "opens": "08:00",
+      "closes": "19:00"
+     },
+     "hasCredential": [
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "certification",
+       "name": "Qualification Qualifelec IRVE indices 1, 2 et maintenance 1 (probatoire), certificat n° 167489 valable jusqu'au 06/07/2027",
+       "recognizedBy": {
+        "@type": "Organization",
+        "name": "Qualifelec",
+        "url": "https://www.qualifelec.fr/"
+       },
+       "url": "https://www.qualifelec.fr/certifmoteur/62928/1046447.pdf"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "référencement",
+       "name": "Installateur référencé Advenir (bornes de recharge)",
+       "recognizedBy": {
+        "@type": "Organization",
+        "name": "Programme Advenir (Avere-France)",
+        "url": "https://advenir.mobi/"
+       },
+       "url": "https://advenir.mobi/trouver-un-installateur/?data=HQT&postcode=78"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "certification",
+       "name": "Électricien certifié Legrand"
+      },
+      {
+       "@type": "EducationalOccupationalCredential",
+       "credentialCategory": "certification",
+       "name": "Installateur certifié Tesla"
+      }
+     ],
+     "hasOfferCatalog": {
+      "@id": "https://www.hqtsystemes.fr/#services"
+     }
+    }
+   ]
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Climatisation réversible ou pompe à chaleur air-air : quelle différence ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Aucune sur le plan technique : c'est le même appareil, qui rafraîchit l'été et chauffe l'hiver en inversant son cycle. On parle de « climatisation réversible » quand on pense d'abord au confort d'été, et de « pompe à chaleur air-air » quand on s'intéresse surtout au chauffage et aux économies d'énergie. Nous l'expliquons en détail dans notre article sur la différence entre climatisation réversible et PAC air-air."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Quelle puissance choisir pour ma pièce ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Il n'existe pas de règle unique : la puissance dépend du volume de la pièce, de son isolation, de son exposition et de l'usage (chauffage d'appoint ou principal). C'est l'objet de l'étude de dimensionnement réalisée lors de la visite technique. Un appareil bien dimensionné consomme moins et fonctionne plus silencieusement qu'un appareil surdimensionné."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Une climatisation réversible est-elle bruyante ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Les appareils Atlantic Takao que nous installons sont conçus pour un usage résidentiel, y compris la nuit : moins de 20 dB pour les unités intérieures et moins de 50 dB pour les unités extérieures. L'unité extérieure est posée sur des plots antivibratiles (silentblocs) pour éviter de transmettre les vibrations au bâtiment. Il existe aussi des écrans acoustiques dédiés qui permettent une atténuation supplémentaire de 20 dB."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Split mural ou console : que choisir ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Le split mural, posé en haut de mur, convient à la plupart des pièces. La console, posée en bas de mur comme un radiateur, est plus adaptée dans les combles et sous les rampants, sous une fenêtre, ou quand le chauffage est prioritaire. Les deux peuvent être raccordés à la même unité extérieure en multisplit."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Faut-il une autorisation pour installer l'unité extérieure ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "En copropriété, l'installation de l'unité extérieure doit être autorisée par l'assemblée générale : nous vous aidons à préparer le dossier technique. En maison individuelle, une déclaration préalable en mairie peut être nécessaire selon les règles d'urbanisme de votre commune, notamment si l'unité est visible depuis la rue."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Quel entretien prévoir ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Les filtres de l'unité intérieure doivent être nettoyés régulièrement par l'utilisateur, une opération simple. Un entretien par un professionnel est recommandé une fois par an pour contrôler l'appareil, nettoyer les échangeurs et vérifier l'évacuation des condensats. HQT Systèmes assure le suivi et l'entretien des installations qu'il réalise."
+     }
+    }
+   ]
+  }
+ ],
+ "sections": [
+  {
+   "kind": "free",
+   "nodes": [
+    {
+     "t": "h",
+     "l": 1,
+     "html": "Climatisation réversible pour particuliers et copropriétés"
+    },
+    {
+     "t": "p",
+     "html": "Installateur électricien certifié, HQT Systèmes vous accompagne dans l'installation de climatiseurs réversibles, PAC air-air Atlantic — confort d'été, chauffage d'appoint l'hiver, et un interlocuteur unique du devis à la mise en service."
+    },
+    {
+     "t": "cta",
+     "html": "DEMANDER UNE étude gratuite",
+     "href": "/contact"
+    },
+    {
+     "t": "cta",
+     "html": "0743538448",
+     "href": "tel:0743538448"
+    }
+   ]
+  },
+  {
+   "kind": "free",
+   "nodes": [
+    {
+     "t": "p",
+     "html": "Formé par <a href=\"https://www.atlantic.fr/\">Atlantic</a>, je travaille avec la gamme <strong>Takao</strong> qui offre de nombreuses variantes de produits permettant de couvrir l’ensemble des besoins : splits, console, unités gainables, grand choix de puissances avec un niveau de pression acoustique parmi les plus faible du marché. C’est cette gamme qui coiffe l’offre d’Atlantic et propose les performances énergétiques les meilleures."
+    },
+    {
+     "t": "p",
+     "html": "Atlantic est un fabricant reconnu du chauffage et du confort thermique en France et dans le monde."
+    },
+    {
+     "t": "p",
+     "html": "Ainsi, je vous propose des solutions fiables, silencieuses et économes en énergie — que vous soyez propriétaire d'une maison individuelle ou copropriétaire en appartement."
+    },
+    {
+     "t": "img",
+     "src": "atlantic-takao-split.png",
+     "alt": "image montrant une unité intérieur en split Atlantic Takao"
+    },
+    {
+     "t": "h",
+     "l": 3,
+     "html": "<strong>Pompe à chaleur air-air</strong>"
+    },
+    {
+     "t": "p",
+     "html": "Climatisation réversible et pompe à chaleur air-air désignent le même type d'appareil : un système qui rafraîchit l'été et chauffe l'hiver grâce à une pompe à chaleur réversible. Que vous cherchiez à installer une climatisation ou une PAC air-air, la technologie et l'installation sont identiques — nous détaillons <a href=\"/conseils-actualite/climatisation-reversible-et-pompe-a-chaleur-air-air-est-ce-la-meme-chose\">ici</a> les différences de vocabulaire dans notre article dédié."
+    },
+    {
+     "t": "h",
+     "l": 2,
+     "html": "<strong>Pourquoi la gamme Atlantic Takao ?</strong>"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "<strong>Une marque française reconnue</strong> dans le chauffage et le confort thermique, avec un réseau de service après-vente établi et parmi les plus réactifs.",
+      "<strong>Un haut de gamme</strong> couvrant l’ensemble des besoins : <em>Takao</em> (technologie Inverter, classe A+++/A++++ chaud et froid, détecteur de présence pour optimiser la consommation, diffusion d'air optimisée), en split, console ou gainable.",
+      "<strong>Fonctionnement silencieux</strong>, pensé pour un usage résidentiel au quotidien, y compris la nuit. Unités Extérieures &lt; 50dB et Unités Intérieurs &lt; 20dB.",
+      "<strong>Design soigné</strong>, qui s'intègre dans un intérieur moderne sans dénaturer la pièce.",
+      "<strong>Monosplit ou multisplit</strong> : une seule pièce à climatiser, ou toute une maison/tout un appartement depuis un seul groupe extérieur. Les consoles sont également disponibles.",
+      "<strong>Pilotage à distance</strong> via l'application WiFi (selon modèle), pour ajuster la température avant même de rentrer chez soi."
+     ]
+    },
+    {
+     "t": "img",
+     "src": "atlantic-takao-unite-exterieure.png",
+     "alt": "image montrant une unité extérieure atlantic takao"
+    }
+   ]
+  },
+  {
+   "kind": "free",
+   "nodes": [
+    {
+     "t": "h",
+     "l": 2,
+     "html": "Une solution adaptée à votre maison ou à votre appartement"
+    },
+    {
+     "t": "p",
+     "html": "Que vous souhaitiez climatiser une seule pièce (chambre, bureau, salon) ou l'ensemble de votre logement, nous étudions avec vous la configuration la plus adaptée : un monosplit pour un besoin ciblé, un multisplit pour couvrir plusieurs pièces depuis une seule unité extérieure. Réversible, votre climatiseur devient aussi un appoint de chauffage économique en intersaison. Pour mieux comprendre chaque élément, consultez notre <a href=\"/conseils-actualite/composants-pompe-a-chaleur-air-air-split-console\">guide sur les composants d'une pompe à chaleur air-air</a>."
+    },
+    {
+     "t": "p",
+     "html": "<strong>Ce que nous prenons en charge :</strong>"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Visite technique et étude de dimensionnement (puissance adaptée au(x) volume(s) à traiter)",
+      "Devis détaillé et transparent",
+      "Installation par un professionnel certifié (électricité, fixation, mise en service, essais)",
+      "Mise en service et prise en main de l'application de pilotage",
+      "Suivi et entretien"
+     ]
+    },
+    {
+     "t": "p",
+     "html": "Dans les bureaux et locaux professionnels, la climatisation peut être pilotée pièce par pièce par une <a href=\"/gtb\">GTB</a>. Pour le suivi dans la durée, voir aussi notre page <a href=\"/maintenance\">maintenance</a>."
+    }
+   ]
+  },
+  {
+   "kind": "free",
+   "nodes": [
+    {
+     "t": "h",
+     "l": 2,
+     "html": "Formé par le Groupe Atlantic"
+    },
+    {
+     "t": "p",
+     "html": "Pour vous conseiller la bonne puissance et poser votre climatisation dans les règles de l'art, j'ai suivi les formations du fabricant :"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "<strong>Dimensionner et sélectionner une pompe à chaleur air/air réversible</strong>Groupe Atlantic, centre de formation de Maxéville (54) · octobre 2026",
+      "<strong>Installer et préparer la mise en service d'une pompe à chaleur air/air réversible</strong>Groupe Atlantic, centre de formation de Maxéville (54) · novembre 2026"
+     ]
+    },
+    {
+     "t": "p",
+     "html": "Électricien titulaire du titre professionnel Électricien d'équipement du bâtiment et habilité B2V en basse tension. <a href=\"/about\">Voir toutes mes qualifications</a>."
+    },
+    {
+     "t": "h",
+     "l": 2,
+     "html": "Zone d'intervention"
+    },
+    {
+     "t": "p",
+     "html": "HQT Systèmes installe et met en service des climatisations réversibles (pompes à chaleur air-air) Atlantic dans deux secteurs :"
+    },
+    {
+     "t": "p",
+     "html": "<strong>Yvelines</strong> : depuis Voisins-le-Bretonneux, dans un rayon d'environ 45 minutes, notamment à Voisins-le-Bretonneux, Montigny-le-Bretonneux, Guyancourt, Magny-les-Hameaux, Élancourt, Maurepas, Plaisir, Versailles et Saint-Cyr-l'École."
+    },
+    {
+     "t": "p",
+     "html": "<strong>Seine-Maritime</strong> : depuis notre agence du Havre, au Havre et dans son agglomération (Sainte-Adresse, Harfleur, Montivilliers, Gonfreville-l'Orcher…)."
+    },
+    {
+     "t": "p",
+     "html": "Votre commune n'est pas citée ? <a href=\"/contact\">Contactez-nous</a> pour vérifier si nous pouvons intervenir."
+    }
+   ]
+  },
+  {
+   "kind": "free",
+   "nodes": [
+    {
+     "t": "h",
+     "l": 2,
+     "html": "FAQ - Les questions courantes"
+    },
+    {
+     "t": "h",
+     "l": 3,
+     "html": "Climatisation réversible ou pompe à chaleur air-air : quelle différence ?"
+    },
+    {
+     "t": "p",
+     "html": "Aucune sur le plan technique : c'est le même appareil, qui rafraîchit l'été et chauffe l'hiver en inversant son cycle. On parle de « climatisation réversible » quand on pense d'abord au confort d'été, et de « pompe à chaleur air-air » quand on s'intéresse surtout au chauffage et aux économies d'énergie. Nous l'expliquons en détail dans notre <a href=\"/conseils-actualite/climatisation-reversible-et-pompe-a-chaleur-air-air-est-ce-la-meme-chose\">article sur la différence entre climatisation réversible et PAC air-air</a>."
+    },
+    {
+     "t": "h",
+     "l": 3,
+     "html": "Quelle puissance choisir pour ma pièce ?"
+    },
+    {
+     "t": "p",
+     "html": "Il n'existe pas de règle unique : la puissance dépend du volume de la pièce, de son isolation, de son exposition et de l'usage (chauffage d'appoint ou principal). C'est l'objet de l'étude de dimensionnement réalisée lors de la visite technique. Un appareil bien dimensionné consomme moins et fonctionne plus silencieusement qu'un appareil surdimensionné."
+    },
+    {
+     "t": "h",
+     "l": 3,
+     "html": "Split mural ou console : que choisir ?"
+    },
+    {
+     "t": "p",
+     "html": "Le split mural, posé en haut de mur, convient à la plupart des pièces. La console, posée en bas de mur comme un radiateur, est plus adaptée dans les combles et sous les rampants, sous une fenêtre, ou quand le chauffage est prioritaire. Les deux peuvent être raccordés à la même unité extérieure en multisplit."
+    },
+    {
+     "t": "h",
+     "l": 3,
+     "html": "Une climatisation réversible est-elle bruyante ?"
+    },
+    {
+     "t": "p",
+     "html": "Les appareils Atlantic Takao que nous installons sont conçus pour un usage résidentiel, y compris la nuit : moins de 20 dB pour les unités intérieures et moins de 50 dB pour les unités extérieures. L'unité extérieure est posée sur des plots antivibratiles (silentblocs) pour éviter de transmettre les vibrations au bâtiment."
+    },
+    {
+     "t": "p",
+     "html": "Il existe aussi des écrans acoustiques dédiés qui permettent une atténuation supplémentaire de 20 dB."
+    },
+    {
+     "t": "h",
+     "l": 3,
+     "html": "Faut-il une autorisation pour installer l'unité extérieure ?"
+    },
+    {
+     "t": "p",
+     "html": "En copropriété, l'installation de l'unité extérieure doit être autorisée par l'assemblée générale : nous vous aidons à préparer le dossier technique. En maison individuelle, une déclaration préalable en mairie peut être nécessaire selon les règles d'urbanisme de votre commune, notamment si l'unité est visible depuis la rue."
+    },
+    {
+     "t": "h",
+     "l": 3,
+     "html": "Quel entretien prévoir ?"
+    },
+    {
+     "t": "p",
+     "html": "Les filtres de l'unité intérieure doivent être nettoyés régulièrement par l'utilisateur, une opération simple. Un entretien par un professionnel est recommandé une fois par an pour contrôler l'appareil, nettoyer les échangeurs et vérifier l'évacuation des condensats. HQT Systèmes assure le suivi et l'entretien des installations qu'il réalise."
+    }
+   ]
+  },
+  {
+   "kind": "free",
+   "nodes": [
+    {
+     "t": "h",
+     "l": 2,
+     "html": "Dossier technique pour les copropriétés"
+    },
+    {
+     "t": "p",
+     "html": "Installer une climatisation en copropriété implique des règles particulières : autorisation de l'assemblée générale pour l'installation de l'unité extérieure, respect du règlement de copropriété, discrétion esthétique vis-à-vis de la façade, et attention portée au bruit pour la tranquillité du voisinage. C'est un terrain que nous connaissons bien, notamment via nos installations de bornes de recharge en copropriété."
+    },
+    {
+     "t": "p",
+     "html": "<strong>Ce que nous vous proposons :</strong>"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Un accompagnement côté conseil syndical ou syndic pour rédiger un cahier des charges",
+      "Un dossier technique clair à présenter en assemblée générale (implantation, esthétique, nuisances sonores)",
+      "Une implantation soignée de l'unité extérieure (discrétion, accessibilité pour l'entretien)",
+      "Une seule interface avec le syndic et les copropriétaires concernés, du dossier à la réception des travaux"
+     ]
+    }
+   ]
+  }
+ ]
+}

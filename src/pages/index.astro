@@ -1,0 +1,99 @@
+---
+import Base from '../layouts/Base.astro';
+import Chunk from '../components/Chunk.astro';
+import Nodes from '../components/Nodes.astro';
+import Pic from '../components/Pic.astro';
+import Scene from '../components/Scene.astro';
+import { chunks, getPage, groups, type Node } from '../lib/content';
+import { SERVICE_STATIONS } from '../data/site';
+const page = getPage('index');
+// La section des chiffres n'a pas de titre : elle est lue à part.
+const [heroSection, statsSection, ...others] = page.sections;
+const [hero, services, partner, zone, advice, reviews] = chunks({ ...page, sections: [heroSection, ...others] });
+const stats = groups(statsSection.nodes).items;
+const heroImg = hero.nodes.find((n) => n.t === 'img');
+const heroNote = hero.nodes.find((n) => n.t === 'caption');
+const intro = hero.nodes.filter((n) => n.t === 'p' || n.t === 'cta');
+const steps = groups(services.nodes).items;
+const isMedia = (n: Node) => n.t === 'img';
+const partnerItems = groups(partner.nodes.filter((n) => !isMedia(n) && n.t !== 'cta'));
+const zoneImg = zone.nodes.find((n) => n.t === 'img');
+const links = advice.nodes.filter((n) => n.t === 'link');
+const [adviceLead, ...adviceNotes] = advice.nodes.filter((n) => n.t === 'p');
+---
+<Base title={page.title} description={page.description} ld={page.ld}>
+  <div class="journey">
+    <div class="track"><div class="stage"><Scene station="overview" /></div></div>
+    <section class="hero home" data-station="overview" data-night="0">
+      <div class="wrap"><div class="hero-text">
+        <p class="label" set:html={hero.eyebrow} />
+        <h1 set:html={hero.title} />
+        <Nodes nodes={intro} />
+      </div></div>
+    </section>
+    <section class="proof">
+      <div class="wrap">
+        <figure>{heroImg?.t === 'img' && <Pic src={heroImg.src} alt={heroImg.alt} sizes="(min-width: 900px) 30vw, 100vw" />}<figcaption>{heroNote?.t === 'caption' && heroNote.html}</figcaption></figure>
+        <dl>{stats.map((s) => <div><dt><Nodes nodes={s.nodes} /></dt><dd set:html={s.title} /></div>)}</dl>
+      </div>
+    </section>
+    <section class="services">
+      <div class="services-title" data-station="building" data-night="1"><div class="wrap"><h2 set:html={services.title} /></div></div>
+      {steps.map((s, i) => {
+        const icon = s.nodes.find(isMedia);
+        return (
+          <article class="step" data-station={SERVICE_STATIONS[i]} data-night="1">
+            <div class="wrap"><div class="step-text">
+              {icon?.t === 'img' && <Pic src={icon.src} alt={icon.alt} sizes="56px" class="icon" />}
+              <h3 set:html={s.title} />
+              <Nodes nodes={s.nodes.filter((n) => !isMedia(n))} />
+            </div></div>
+          </article>
+        );
+      })}
+    </section>
+  </div>
+
+  <section class="chunk partner">
+    <div class="wrap">
+      <header class="head" data-reveal><h2 set:html={partner.title} /><Nodes nodes={partnerItems.lead} /></header>
+      <div class="partner-photo">{partner.nodes.filter(isMedia).map((n) => n.t === 'img' && <Pic src={n.src} alt={n.alt} sizes="(min-width: 900px) 45vw, 100vw" />)}</div>
+      <div class="partner-list">
+        {partnerItems.items.map((x) => <div data-reveal><h3 set:html={x.title} /><Nodes nodes={x.nodes} /></div>)}
+        <Nodes nodes={partner.nodes.filter((n) => n.t === 'cta')} />
+      </div>
+    </div>
+  </section>
+
+  <section class="chunk area">
+    <div class="wrap">
+      <header class="head" data-reveal><h2 set:html={zone.title} /></header>
+      <div class="body"><Nodes nodes={zone.nodes.filter((n) => n.t === 'p')} />
+        <ul class="towns"><li>78960 Voisins-le-Bretonneux</li><li>76620 Le Havre</li></ul></div>
+      <figure class="map">{zoneImg?.t === 'img' && <Pic src={zoneImg.src} alt={zoneImg.alt} sizes="(min-width: 1300px) 1240px, 100vw" max={1536} />}</figure>
+    </div>
+  </section>
+
+  <section class="chunk advice">
+    <div class="wrap">
+      <header class="head" data-reveal><h2 set:html={advice.title} /><Nodes nodes={[adviceLead]} /></header>
+      <div class="articles">
+        {links.map((l) => {
+          if (l.t !== 'link') return null;
+          const img = l.nodes.find(isMedia);
+          const [title, text] = l.nodes.filter((n) => n.t === 'eyebrow');
+          return (
+            <a href={l.href}>
+              {img?.t === 'img' && <Pic src={img.src} alt={img.alt} sizes="(min-width: 900px) 40vw, 100vw" />}
+              <h3 set:html={title?.t === 'eyebrow' ? title.html : ''} />
+              <p set:html={text?.t === 'eyebrow' ? text.html : ''} />
+            </a>
+          );
+        })}
+      </div>
+      <div class="notes"><Nodes nodes={adviceNotes} /></div>
+    </div>
+  </section>
+
+  <Chunk chunk={reviews} />
+</Base>
